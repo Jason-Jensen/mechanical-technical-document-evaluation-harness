@@ -20,23 +20,25 @@ The detailed sequence, status, evidence, and next action are controlled in `gant
 - **P4.1:** Accepted and integrated through PR #61 at exact `main` `5a4d57e`. Revision `P4.1-DEV-1` at implementation `4cf9fe8` passes 22/22 development scenarios twice on Windows and hosted Linux CI and freezes the D-109 claim boundary.
 - **P4.2:** D-120 completed one accepted eight-attempt official batch with 32/32 outputs. Independent raw verification passed 12/12 control groups and 1,715 checks; protected comparison passed 8/8 exact states and finding sets with 7/7 expected findings, zero false negatives, and zero clean-package false positives. D-121 accepts the exact-family result, closes `NC-002`, and moves `AIR-008` and `AIR-011` to controlled monitoring.
 - **P5.1:** Technically complete at implementation commit `8a40f80`. The terminal-first demonstration passed 5/5 fixed cases, 10/10 audits, 40/40 outputs, exact repeated publication, and exact frozen oracles using development and synthetic evidence only.
+- **D-122:** Accepted on 2026-07-24. P5.1 is accepted at the development/synthetic boundary, PR #74 is integrated at exact `main` `c400224`, and P5.2 definition is authorized.
+- **P5.2:** Defined on `codex/p5.2-bounded-service-offer-definition`. The service offer and hard pilot-entry checklist freeze input caps, deliverables, client/provider responsibilities, professional-practice and data/security prerequisites, qualified-human authority, pricing hypothesis, stop conditions, and a controlled client-correction loop.
 - **G0.1:** D-115 is integrated through PR #67 at exact `main` `540a1f6`. It adopts an internal AI management and quality-control system as the highest-level repository governance. The system is ISO/IEC 42001-aligned at a public-guidance level, NIST-informed, machine validated, and explicitly not a conformity or certification claim.
 - **Time tracking:** Waived prospectively; progress is gate- and evidence-based.
 
 ## Active Gate
 
-D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-121 accepted the bounded P4.2 result and authorized P5.1. Proposed D-122 is now the active owner-review gate. `AIR-003` remains the sole release hold.
+D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-121 accepted the bounded P4.2 result, and D-122 accepted P5.1 and authorized P5.2 definition. Proposed D-123 is now the active owner-review gate. `AIR-003` remains the sole release hold.
 
-- **D-122:** Review whether to accept the completed P5.1 development/synthetic demonstration and authorize P5.2 service-offer and controlled pilot-entry definition. It does not authorize client data, real-world execution, P4.3, release, API, database, frontend, or multimodal work.
+- **D-123:** Review whether to accept the P5.2 service definition and authorize provider readiness plus qualification of one possible pilot using non-confidential fit information only. It does not authorize requesting, receiving, opening, storing, or running a client artifact.
 
 ## Active Work Block
 
-- **WBS:** P5.1 terminal-first demonstration result review
-- **Branch:** `codex/p5.1-terminal-first-demonstration`
-- **Objective:** Make the accepted structured package-assurance workflow directly usable and reviewable from one terminal command without changing evaluator semantics.
-- **Definition of done:** Five fixed cases run twice; all forty audit outputs publish; repeated and oracle results match exactly; terminal, JSON, and Markdown evidence agree; focused and frozen regression checks pass; and D-122 is presented for owner review.
+- **WBS:** P5.2 bounded service-offer and controlled pilot-entry definition
+- **Branch:** `codex/p5.2-bounded-service-offer-definition`
+- **Objective:** Define a commercially understandable but conservative package-consistency service without opening client data or broadening evaluator claims.
+- **Definition of done:** Service scope, input caps, deliverables, pricing hypothesis, professional-practice and data/security prerequisites, client/provider responsibilities, qualified-human authority, stop conditions, improvement loop, and proposed D-123 all agree across controlling records.
 
-Next action: review proposed D-122 and the P5.1 evidence package. P5.2 may begin only after acceptance. P4.3, client-data intake, real-world execution, release, and broader claims remain held.
+Next action: review proposed D-123. Provider-readiness and candidate-pilot qualification may begin only after acceptance. Client artifact intake, real-world execution, P4.3, release, and broader claims remain held.
 
 ## Delivery Sequence
 

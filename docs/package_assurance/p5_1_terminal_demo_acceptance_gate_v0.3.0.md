@@ -6,14 +6,14 @@
 
 **Date:** 2026-07-24
 
-**Status:** Proposed owner review
+**Status:** Accepted / Implemented
 
-## Proposed Decision
+## Accepted Decision
 
 Accept the P5.1 terminal-first demonstration at its bounded development and
 synthetic evidence boundary.
 
-If accepted, D-122 will:
+D-122:
 
 1. accept the five-case, ten-audit, forty-output P5.1 demonstration;
 2. accept the evidence-linked terminal, JSON, and Markdown review experience;
@@ -54,9 +54,9 @@ D-122 would not authorize:
 - conformity, certification, legal-compliance, guaranteed-safety, or
   independent-assurance claims.
 
-## Owner Review Question
+## Owner Acceptance
 
-Does the project owner accept D-122 exactly as bounded above?
-
-Until acceptance, P5.1 remains at owner review and P5.2 is not authorized.
-`AIR-003` and the release hold remain open.
+The project owner accepted D-122 on 2026-07-24. P5.1 is accepted at the
+development/synthetic demonstration boundary, and P5.2 definition is
+authorized. `AIR-003` and the release hold remain open. The acceptance does not
+authorize client artifact intake, real-world execution, P4.3, or release.

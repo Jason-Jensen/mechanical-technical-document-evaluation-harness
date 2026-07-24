@@ -4,7 +4,7 @@
 
 **Date:** 2026-07-24
 
-**Status:** Implementation complete; D-122 owner review required
+**Status:** Accepted by D-122 at the development/synthetic boundary
 
 **Authority:** Accepted D-121
 
@@ -87,8 +87,9 @@ benchmark-acceptance claim.
 - frozen v0.2.0 baseline: 9/9 using `runs/bp51a` and `runs/vp51a`; and
 - portfolio demo: 2/2 at `runs/dp51a`.
 
-Strict release-ready governance remains correctly held by `AIR-003` and
-reports proposed D-122 as pending.
+At the P5.1 pre-acceptance closeout, strict release-ready governance was
+correctly held by `AIR-003` and reported proposed D-122 as pending. D-122 was
+subsequently accepted without removing `AIR-003`.
 
 The controlling `gantt.xlsx` was reopened after export with 18 sheets and zero
 formula errors. Its exact byte count is 332,345 and SHA-256 is
@@ -125,9 +126,9 @@ It does not:
 - establish conformity, certification, legal compliance, guaranteed safety,
   or independent assurance.
 
-## Recommendation
+## Owner Disposition
 
-Accept proposed D-122:
+The project owner accepted D-122 on 2026-07-24:
 
 1. accept P5.1 at the development/synthetic terminal-demonstration boundary;
 2. retain `AIR-003` as the sole release hold;

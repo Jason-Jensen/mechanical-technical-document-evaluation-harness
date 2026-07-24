@@ -15,7 +15,7 @@ holds, and continual improvement mandatory above feature work and schedule.
 
 - **Released and frozen:** v0.2.0 at accepted commit `45336a2`, with 121 tests, baseline 9/9, demo 2/2, and an annotated release tag.
 - **Active release:** v0.3.0 Package Assurance Pilot, a structured Mechanical Package Consistency Audit.
-- **Current gate:** P5.1 is technically complete on branch `codex/p5.1-terminal-first-demonstration`. Its fixed five-case demonstration passed 5/5 cases, 10/10 audits, 40/40 outputs, exact repeated publication, and exact frozen oracles. Proposed D-122 is awaiting owner review before P5.2 may begin. `AIR-003` remains the sole release hold.
+- **Current gate:** P5.1 is integrated through PR #74 at exact `main` `c400224`, and D-122 is accepted. P5.2 now defines the bounded service offer, hard pilot-entry checklist, data/security and human-review boundaries, pricing hypothesis, and correction-driven improvement loop. Proposed D-123 awaits owner review before any provider-readiness or candidate-pilot qualification work. `AIR-003` remains the sole release hold.
 - **AI governance:** D-115 adopts an internal ISO/IEC 42001-aligned and NIST-informed AI management system. It inventories three systems, thirteen risks, twenty controls, eight lifecycle gates, six objectives, two closed nonconformities, and an explicit held release state. This is not an ISO conformity or certification claim.
 - **Implementation boundary:** Eight ordered gates and eleven ordered relationship checks feed the canonical package result with fail-closed completeness, exact state precedence, declared-input fingerprints, schema validation, and immutable persistence. P2.3 is complete for this exact scope. Six unsupported authority/source claims are explicitly deferred and excluded from v0.3.0 release claims.
 
@@ -59,8 +59,12 @@ directory must not already exist.
 
 This is a development and synthetic demonstration. It is not a client-package
 review, engineering sign-off, real-world accuracy claim, or release decision.
-See the [P5.1 result review](docs/package_assurance/p5_1_terminal_demo_review_v0.3.0.md)
-and [proposed D-122 gate](docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md).
+See the [P5.1 result review](docs/package_assurance/p5_1_terminal_demo_review_v0.3.0.md),
+accepted [D-122 gate](docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md),
+[bounded service offer](docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md),
+and [controlled pilot-entry checklist](docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md).
+The service remains an internal definition. Client contact, artifact intake,
+real-world execution, P4.3, and release are not authorized.
 
 ## Current MVP
 
