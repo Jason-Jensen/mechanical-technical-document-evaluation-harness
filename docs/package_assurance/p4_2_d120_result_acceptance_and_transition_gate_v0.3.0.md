@@ -4,7 +4,7 @@
 
 **Date:** 2026-07-24
 
-**Status:** Proposed D-121 owner review
+**Status:** D-121 accepted and implemented
 
 **Predecessor:** D-120 official batch and separated verification complete
 
@@ -38,7 +38,7 @@ remained equal.
 
 ## Recommended Governance Disposition
 
-If D-121 is accepted:
+D-121 implements the following dispositions:
 
 1. Close `NC-002` because D-118 prevention was applied during D-119 authoring
    and demonstrated downstream effectiveness during D-120.
@@ -73,7 +73,7 @@ and completed.
 
 ## Explicit Exclusions
 
-D-121 would not authorize:
+D-121 does not authorize:
 
 - changing evaluator rules, schemas, gates, expected results, or consumed
   evidence;
@@ -86,9 +86,12 @@ D-121 would not authorize:
 - legal-compliance, guaranteed-safety, external-assurance, conformity, or
   certification claims.
 
-## Owner Review Question
+## Owner Acceptance
 
-Does the project owner accept D-121 exactly as bounded above?
+The project owner accepted D-121 on 2026-07-24. `NC-002` is closed,
+`AIR-008` and `AIR-011` move to controlled monitoring, and `AIR-003` remains
+the sole release hold. P4.2 is accepted at the exact-family boundary and P5.1
+terminal-first demonstration work is authorized.
 
-Until acceptance, `NC-002`, `AIR-008`, `AIR-011`, `AIR-003`, and the release
-hold remain open. No P5.1 or P4.3 work is authorized by D-120 alone.
+P4.3, release, qualified-human or real-world execution, multimodal work, and
+all broader claims remain held.

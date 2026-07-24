@@ -164,6 +164,10 @@ external assurance, conformity, or certification.
 
 The project owner accepted D-120 exactly as bounded above on 2026-07-24.
 
-The authorization is permanently consumed. D-121 now controls acceptance of
-the bounded result, nonconformity and risk disposition, and the next work
-block. Release remains held pending that decision.
+The authorization is permanently consumed. The project owner accepted D-121
+on 2026-07-24, accepted the bounded result, closed `NC-002`, moved `AIR-008`
+and `AIR-011` to controlled monitoring, retained `AIR-003` as the sole release
+hold, and authorized P5.1 terminal-first demonstration work.
+
+P4.3, qualified-human or real-world execution, release, multimodal work, and
+broader performance claims remain held.

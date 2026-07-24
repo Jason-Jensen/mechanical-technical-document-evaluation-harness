@@ -4,7 +4,7 @@
 
 **Date:** 2026-07-24
 
-**Status:** D-120 complete; D-121 owner review required
+**Status:** D-120 complete; D-121 accepted
 
 **Authority:** D-120 accepted by the project owner on 2026-07-24
 
@@ -112,9 +112,10 @@ controls during authoring, and D-120 now proves their downstream effectiveness
 on a new family: every intended target was reached and detected with no shared
 authoring blocker.
 
-The evidence supports closing `NC-002` after explicit D-121 owner acceptance.
-It also supports moving `AIR-008` and `AIR-011` from release holds to controlled
-monitoring while retaining all custody, redaction, gate, and claim controls.
+The evidence supports closing `NC-002`. D-121 provides the required explicit
+owner acceptance and moves `AIR-008` and `AIR-011` from release holds to
+controlled monitoring while retaining all custody, redaction, gate, and claim
+controls.
 
 `AIR-003` should remain a release hold. This family is synthetic and the batch
 is Windows-local. A qualified human review and bounded real-world artifact
@@ -149,13 +150,19 @@ The closeout revision passed:
 - portfolio demo: 2/2.
 
 The controlling `gantt.xlsx` was reopened after export, returned zero formula
-error matches, and passed an 18-sheet plus seven-focus-view render review. Its
-SHA-256 is
-`e26acdc305a5722fdabc125ca8ea4f4f978b68d312a7ddbda31f3033df659a7d`.
+error matches, and passed a full 18-sheet contact review plus corrected
+closeout focus views. Its SHA-256 is
+`d485f40ab10a3a79586786ceac6feb8a085b855f93f0c2df18a9777b8de621e7`.
+
+After D-121 acceptance, the focused governance and authoring set passed 36/36
+at `runs/t121b`; the protected-safe full suite passed 354 with one expected
+Windows skip at `runs/f121a`; repository validation passed 5/5; Ruff passed;
+the frozen baseline passed 9/9 using `runs/b121a` and `runs/v121a`; and the
+portfolio demo passed 2/2 at `runs/d121a`.
 
 One final governance-only replay rejected a schema-invalid objective status
-before acceptance and failed 22 tests at `runs/t120g`. The objective retained
-the existing `not_met_release_hold` contract while D-121 is pending; the
+before acceptance and failed 22 tests at `runs/t120g`. During the pending-review
+state, the objective retained the existing `not_met_release_hold` contract; the
 unchanged governance suite then passed 22/22 at `runs/t120h`. Both records are
 preserved. The final combined authoring-and-governance set passed 36/36 at
 `runs/t120i`.
@@ -170,9 +177,12 @@ Both hosted Linux validation jobs pass on PR #73. The D-120 exact-oracle batch
 itself is Windows-local and cannot be replayed in CI without violating the
 consumed one-shot and custody controls.
 
-## Next Decision
+## Accepted Transition
 
-Proposed D-121 accepts or revises this bounded result, dispositions `NC-002`,
-`AIR-008`, and `AIR-011`, preserves the `AIR-003` release hold, and decides
-whether to begin the terminal-first P5.1 demonstration before release
-hardening.
+D-121 accepts this bounded result, closes `NC-002`, moves `AIR-008` and
+`AIR-011` to controlled monitoring, and preserves `AIR-003` as the sole
+release hold. P4.2 is complete and P5.1 terminal-first demonstration work is
+authorized.
+
+P4.3, qualified-human or real-world execution, release, multimodal work, and
+broader performance claims remain held.

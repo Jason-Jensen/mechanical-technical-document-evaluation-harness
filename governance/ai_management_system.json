@@ -594,8 +594,8 @@
       "residual_likelihood": 3,
       "residual_impact": 3,
       "residual_score": 9,
-      "status": "open_treatment",
-      "release_hold": true,
+      "status": "controlled",
+      "release_hold": false,
       "review_trigger": "Any protected path, expected condition, benchmark statistic, or custody asset is exposed before authorization.",
       "evidence_refs": [
         "AGENTS.md",
@@ -714,11 +714,11 @@
         "AIC-018",
         "AIC-019"
       ],
-      "residual_likelihood": 3,
+      "residual_likelihood": 2,
       "residual_impact": 4,
-      "residual_score": 12,
-      "status": "open_treatment",
-      "release_hold": true,
+      "residual_score": 8,
+      "status": "controlled",
+      "release_hold": false,
       "review_trigger": "Unauthorized work, misleading claim, missing decision record, or attempted hold bypass.",
       "evidence_refs": [
         "AGENTS.md",
@@ -1495,8 +1495,8 @@
       "objective": "Obtain a comparable external semantic benchmark before release claims.",
       "measure": "Comparable external scenarios with exact state and finding evaluation.",
       "target": "All authorized external scenarios comparable with accepted metrics.",
-      "current_result": "D-120 produced complete evidence for the first unconfounded official relationship-performance result: all 8 authorized scenarios were comparable, exact state and finding-set agreement was 8/8, all 7 expected findings and protected targets were detected, and the clean package had no false positive. D-121 owner acceptance is still required before the exact-family benchmark objective is marked met. AIR-003 continues to hold release pending qualified-human review and bounded real-world evidence.",
-      "status": "not_met_release_hold",
+      "current_result": "D-121 accepts the first unconfounded official relationship-performance result at its exact-family boundary: all 8 authorized scenarios were comparable, exact state and finding-set agreement was 8/8, all 7 expected findings and protected targets were detected, and the clean package had no false positive. The exact-family benchmark objective is met. AIR-003 continues to hold release pending qualified-human review and bounded real-world evidence.",
+      "status": "met",
       "owner_role_id": "ROLE-OWNER",
       "evidence_refs": [
         "docs/package_assurance/p4_2_external_first_run_result_review_v0.3.0.md",
@@ -1512,7 +1512,7 @@
       "objective": "Convert material failures and corrections into preventive controls and proof.",
       "measure": "Open improvement items with prevention and repeatable proof.",
       "target": "Every material issue recorded; closure only after proof.",
-      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 then achieved 8/8 exact state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, zero clean-package false positives, and exact pre/post identity. This demonstrates downstream corrective-control effectiveness on the exact family. AIR-003, AIR-008, AIR-011, NC-002, and pending D-121 remain open until owner disposition.",
+      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 then achieved 8/8 exact state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, zero clean-package false positives, and exact pre/post identity. D-121 accepts the bounded result, closes NC-002, and moves AIR-008 and AIR-011 to controlled monitoring. AIR-003 remains the qualified-human and real-world release hold.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1549,15 +1549,15 @@
       "nonconformity_id": "NC-002",
       "title": "External benchmark family contract freeze accepted a shared authority-scope defect",
       "severity": "high",
-      "status": "contained",
+      "status": "closed",
       "owner_role_id": "ROLE-MGMT",
       "risk_ids": [
         "AIR-003",
         "AIR-011"
       ],
-      "release_hold": true,
-      "containment": "Preserve all D-116, D-117, and D-120 evidence unchanged; prohibit repair, rerun, or reuse of a consumed family, tuning, any additional external-family execution, P4.3, and release claims; retain the D-116/D-117 family classification as invalid for intended downstream performance and hold the D-120 result at D-121 owner review.",
-      "corrective_action_decision": "D-118 was implemented, D-119 independently proved the corrected authoring controls, and D-120 demonstrated downstream effectiveness on the exact new family with 8/8 state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, and zero clean-package false positives. D-121 proposes owner closure; NC-002 remains contained and release-held until that decision.",
+      "release_hold": false,
+      "containment": "Preserve all D-116, D-117, and D-120 evidence unchanged; prohibit repair, rerun, or reuse of a consumed family, tuning, any additional external-family execution, P4.3, and release claims; retain the D-116/D-117 family classification as invalid for intended downstream performance. D-120 remained held through D-121 owner review and is now accepted only at its exact-family boundary.",
+      "corrective_action_decision": "D-118 was implemented, D-119 independently proved the corrected authoring controls, and D-120 demonstrated downstream effectiveness on the exact new family with 8/8 state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, and zero clean-package false positives. D-121 was accepted by the owner on 2026-07-24 and closes NC-002. All failed evidence and preventive controls remain preserved.",
       "evidence_refs": [
         "docs/package_assurance/p4_2_external_benchmark_d117_result_review_v0.3.0.md",
         "docs/package_assurance/p4_2_external_benchmark_d117_result_evidence_v0.3.0.json",
@@ -1649,16 +1649,10 @@
     "release_authorized": false,
     "release_state": "held",
     "hold_risk_ids": [
-      "AIR-003",
-      "AIR-008",
-      "AIR-011"
+      "AIR-003"
     ],
-    "hold_nonconformity_ids": [
-      "NC-002"
-    ],
-    "pending_decision_ids": [
-      "D-121"
-    ],
+    "hold_nonconformity_ids": [],
+    "pending_decision_ids": [],
     "human_decision_required": true
   }
 }

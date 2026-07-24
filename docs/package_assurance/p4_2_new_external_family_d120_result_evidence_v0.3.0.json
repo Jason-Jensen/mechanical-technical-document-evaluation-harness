@@ -2,12 +2,20 @@
   "schema_version": "0.3.0",
   "evidence_id": "P4.2-D120-NEW-EXTERNAL-FAMILY-RESULT",
   "recorded_date": "2026-07-24",
-  "status": "complete_owner_review_required",
+  "status": "accepted_bounded_result",
   "authority": {
     "decision_id": "D-120",
     "status": "accepted_and_consumed",
     "owner_instruction": "I accept D-120. Keep going.",
     "owner_instruction_date": "2026-07-24"
+  },
+  "owner_disposition": {
+    "decision_id": "D-121",
+    "status": "accepted_and_implemented",
+    "owner_instruction": "I accept D-121, and 120, and everything else you mentioned. Continue everything. Keep working.",
+    "owner_instruction_date": "2026-07-24",
+    "p4_2_status": "accepted",
+    "authorized_next_wbs": "P5.1"
   },
   "repository": {
     "predecessor_pull_request": 72,
@@ -122,27 +130,23 @@
   "corrective_control_effectiveness": {
     "d118_downstream_effectiveness_demonstrated_on_exact_family": true,
     "nonconformity_id": "NC-002",
-    "recommended_disposition": "close_after_d121_owner_acceptance",
+    "recommended_disposition": "closed_by_d121",
     "broad_generalization_supported": false
   },
   "governance": {
     "release_authorized": false,
     "release_hold_risk_ids": [
-      "AIR-003",
-      "AIR-008",
-      "AIR-011"
+      "AIR-003"
     ],
-    "release_hold_nonconformity_ids": [
-      "NC-002"
-    ],
-    "pending_decision_ids": [
-      "D-121"
-    ]
+    "release_hold_nonconformity_ids": [],
+    "pending_decision_ids": []
   },
-  "next_gate": {
+  "transition": {
     "decision_id": "D-121",
-    "status": "proposed_owner_review",
-    "definition": "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md"
+    "status": "accepted_and_implemented",
+    "definition": "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
+    "authorized_next_wbs": "P5.1",
+    "p4_3_authorized": false
   },
   "repository_verification": {
     "status": "passed",
@@ -152,17 +156,17 @@
     "repository_validation": "5/5 passed",
     "ruff": "passed",
     "normal_ai_governance": "passed",
-    "strict_release_ready_governance": "expected hold, exit 2",
+    "strict_release_ready_governance": "expected hold, nonzero exit",
     "publication_sentinel": "4/4 schema-valid outputs",
     "development_benchmark": "22/22 passed",
     "frozen_v0_2_baseline": "9/9 passed with generated evidence under runs/",
     "portfolio_demo": "2/2 passed",
     "controlling_gantt": {
       "path": "gantt.xlsx",
-      "sha256": "e26acdc305a5722fdabc125ca8ea4f4f978b68d312a7ddbda31f3033df659a7d",
-      "byte_count": 330063,
+      "sha256": "d485f40ab10a3a79586786ceac6feb8a085b855f93f0c2df18a9777b8de621e7",
+      "byte_count": 330898,
       "formula_error_matches": 0,
-      "render_review": "18/18 sheets and seven final focus views inspected"
+      "render_review": "18/18 sheets and corrected final focus views inspected"
     },
     "fresh_closeout_review": {
       "status": "findings_corrected",
@@ -183,9 +187,25 @@
       "runs/t120g",
       "runs/t120h",
       "runs/t120i",
-      "runs/t120j"
+      "runs/t120j",
+      "runs/t121b",
+      "runs/f121a",
+      "runs/b121a",
+      "runs/v121a",
+      "runs/d121a"
     ],
     "hosted_current_branch": "PR #73 passed 2/2 validation jobs"
+  },
+  "d121_closeout_verification": {
+    "status": "passed",
+    "normal_ai_governance": "passed with AIR-003 as the sole release hold",
+    "strict_release_ready_governance": "expected hold, nonzero exit",
+    "focused_governance_and_authoring_tests": "36/36 passed at runs/t121b",
+    "protected_safe_full_regression": "354 passed, 1 expected Windows skip at runs/f121a",
+    "repository_validation": "5/5 passed",
+    "ruff": "passed",
+    "frozen_v0_2_baseline": "9/9 passed at runs/b121a with evidence at runs/v121a",
+    "portfolio_demo": "2/2 passed at runs/d121a"
   },
   "claim_boundary": {
     "exact_frozen_family_benchmark_evidence": true,

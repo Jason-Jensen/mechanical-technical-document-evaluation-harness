@@ -2,7 +2,7 @@
 
 **Updated:** 2026-07-24
 **Repository:** `C:\Projects\mechanical-technical-document-evaluation-harness`
-**Current branch:** `codex/p4.2-new-external-family-preparation`
+**Current branch:** `codex/p4.2-new-external-family-official-execution`
 
 ## Executive Summary
 
@@ -30,8 +30,8 @@ Do not rewrite this kernel or alter its protected evidence without an approved i
 ## Active Work
 
 - **Release:** v0.3.0 Package Assurance Pilot
-- **Active WBS:** P4.2 D-119 isolated new-family preparation
-- **Status:** PR #71 integrated D-118 at exact `main` `17830bd`. D-119 is accepted and complete. One new isolated synthetic family passed 8/8 public-contract validations and 7/7 protected target checks; a fresh reviewer reproduced the 322-file freeze, redaction, and exact pre/post identity. Official invocations remain zero; proposed D-120, AIR-003, AIR-008, AIR-011, and NC-002 hold release
+- **Active WBS:** P4.2 D-121 acceptance and P5.1 transition
+- **Status:** D-120 is accepted and permanently consumed. One eight-attempt official batch published 32/32 outputs; independent raw verification passed 12/12 control groups and 1,715 checks; protected comparison passed 8/8 exact states and finding sets with 7/7 expected findings, zero false negatives, and zero clean-package false positives. D-121 accepts the exact-family result, closes `NC-002`, moves `AIR-008` and `AIR-011` to controlled monitoring, and authorizes P5.1. `AIR-003` remains the sole release hold
 - **Implementation state:** Eight ordered gates and eleven ordered relationship checks feed the canonical result and report views through one bounded `audit-package` command. P2.3 is complete for that exact scope; quantity, part/material, BOM-item/drawing, equipment/specification, datasheet-revision, and controlled technical-value reconciliation are excluded from v0.3.0 claims
 
 The highest-level internal project controls are
@@ -39,7 +39,7 @@ The highest-level internal project controls are
 `governance/ai_management_system.json`. The system covers current generative-AI
 project assistance, the deterministic evaluator as an AI-adjacent control, and
 blocked future model capabilities. It defines thirteen risks, twenty controls,
-eight gates, six objectives, one corrective-action record, and qualified-human release
+eight gates, six objectives, two closed corrective-action records, and qualified-human release
 authority. CI validates its schema, relationships, evidence, risk arithmetic,
 minimum controls, and exact release state. It does not establish ISO/IEC 42001
 conformity, certification, legal compliance, or guaranteed AI safety.
@@ -578,9 +578,9 @@ and 7/7 protected-target execution and reachability.
 
 D-120 is the first unconfounded official relationship-performance result in
 the pilot. It demonstrates D-118 corrective-control effectiveness on this
-exact frozen synthetic family only. D-121 proposes owner acceptance, closure
-of `NC-002`, controlled monitoring for `AIR-008` and `AIR-011`, continued
-`AIR-003` release hold, and P5.1 terminal-demonstration work before P4.3.
+exact frozen synthetic family only. D-121 accepts the result, closes `NC-002`,
+moves `AIR-008` and `AIR-011` to controlled monitoring, keeps `AIR-003` as the
+sole release hold, and authorizes P5.1 terminal-demonstration work before P4.3.
 
 ## Intended Outcome
 
@@ -626,13 +626,14 @@ Files under `docs/archive/` and dated modernization records are historical prove
 PR #72 is integrated at exact `main` `22ed0a5`. D-120 is accepted, permanently
 consumed, and complete on
 `codex/p4.2-new-external-family-official-execution`. The exact-family result,
-independent raw verification, and protected comparison all pass. Proposed
-D-121 is the next owner decision.
+independent raw verification, and protected comparison all pass. D-121 is
+accepted and P5.1 is authorized after PR #73 integration.
 
 Do not access or import the isolated family, raw evidence, protected targets,
 or expected values; repair, rerun, or reuse a consumed family; tune evaluator
-behavior; begin P5.1 or P4.3; or make a release, engineering-correctness, or
-broader performance claim before D-121.
+behavior; begin P4.3 or qualified-human/real-world execution; or make a
+release, engineering-correctness, or broader performance claim. P5.1 is
+limited to approved development and synthetic evidence.
 
 Reusable lessons, prevention actions, and proof are controlled in
 `docs/quality/improvement_register.md`.
