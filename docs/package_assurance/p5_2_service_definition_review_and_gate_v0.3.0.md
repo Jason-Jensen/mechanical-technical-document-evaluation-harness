@@ -6,7 +6,7 @@
 
 **Date:** 2026-07-24
 
-**Status:** Proposed owner review
+**Status:** Accepted / Implemented
 
 **Authority:** Accepted D-122
 
@@ -80,12 +80,12 @@ proof, governance review, and a separate accepted change.
 This converts client review into controlled learning without using confidential
 client content as hidden training data.
 
-## Proposed D-123
+## Accepted D-123
 
 Accept P5.2 at the service-definition boundary and authorize one provider
 readiness and candidate-pilot qualification block.
 
-If accepted, D-123 will authorize:
+D-123 authorizes:
 
 1. completion of the provider-side legal, professional-practice, insurance,
    contract, privacy, security, incident, retention, and deletion readiness
@@ -97,7 +97,7 @@ If accepted, D-123 will authorize:
 5. a dry run of secure transfer and deletion controls using synthetic data;
 6. exact readiness evidence and a proposed D-124 execution-entry decision.
 
-D-123 will not authorize:
+D-123 does not authorize:
 
 - requesting, receiving, opening, or storing a client artifact;
 - real-world package validation or semantic execution;
@@ -140,10 +140,11 @@ D-123 will not authorize:
   reopened after export with zero formula errors and all affected views
   visually reviewed.
 
-## Owner Review Question
+## Owner Acceptance
 
-Does the project owner accept D-123 exactly as bounded above?
+The project owner accepted D-123 on 2026-07-24. P5.2 is accepted at the
+internal service-definition boundary, and P5.3 provider-readiness work is
+authorized exactly as bounded above.
 
-Until acceptance, client contact, client artifact intake, real-world execution,
-P4.3, and release remain unauthorized. `AIR-003` remains the sole release-risk
-hold.
+Client artifact intake, real-world execution, P4.3, and release remain
+unauthorized. `AIR-003` remains the sole release-risk hold.

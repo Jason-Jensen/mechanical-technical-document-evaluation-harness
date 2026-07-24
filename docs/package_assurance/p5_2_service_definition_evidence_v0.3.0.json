@@ -2,14 +2,14 @@
   "schema_version": "0.3.0",
   "evidence_id": "P5.2-SERVICE-DEFINITION",
   "recorded_date": "2026-07-24",
-  "status": "complete_owner_review_required",
+  "status": "accepted",
   "authority": {
-    "decision_id": "D-122",
+    "decision_id": "D-123",
     "status": "accepted",
     "owner_instruction_date": "2026-07-24"
   },
   "repository": {
-    "integrated_main_commit": "c400224",
+    "integrated_main_commit": "323563c4ae241845126eb912380453a39d569865",
     "branch": "codex/p5.2-bounded-service-offer-definition",
     "definition_commit": "ad96a2a7686c233980404b044ec7de34d1fb5a9d",
     "pull_request": 75
@@ -131,7 +131,7 @@
       "AIR-003"
     ],
     "pending_decision_ids": [
-      "D-123"
+      "D-124"
     ]
   },
   "controlling_gantt": {
@@ -145,8 +145,8 @@
   },
   "next_gate": {
     "decision_id": "D-123",
-    "status": "proposed_owner_review",
-    "authorized_if_accepted": "provider readiness and one candidate pilot qualification without client artifact transfer or execution"
+    "status": "accepted_2026-07-24",
+    "authorized_transition": "P5.3 provider readiness and one candidate qualification without client artifact transfer or execution"
   },
   "release_state": {
     "release_authorized": false,
@@ -154,7 +154,7 @@
       "AIR-003"
     ],
     "pending_decision_ids": [
-      "D-123"
+      "D-124"
     ]
   }
 }

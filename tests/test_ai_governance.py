@@ -77,7 +77,7 @@ def test_repository_ai_management_system_is_valid_and_release_held() -> None:
     assert summary.release_state == "held"
     assert summary.hold_risk_ids == ("AIR-003",)
     assert summary.hold_nonconformity_ids == ()
-    assert summary.pending_decision_ids == ("D-123",)
+    assert summary.pending_decision_ids == ("D-124",)
     assert summary.release_ready is False
 
     system = _load_system()
@@ -115,7 +115,7 @@ def test_governance_cli_reports_valid_held_state() -> None:
     assert "RELEASE: HELD" in result.stdout
     assert "risks=AIR-003" in result.stdout
     assert "nonconformities=none" in result.stdout
-    assert "pending=D-123" in result.stdout
+    assert "pending=D-124" in result.stdout
 
 
 def test_release_ready_mode_fails_while_mandatory_holds_remain() -> None:

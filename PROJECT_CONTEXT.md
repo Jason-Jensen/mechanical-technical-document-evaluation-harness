@@ -2,7 +2,7 @@
 
 **Updated:** 2026-07-24
 **Repository:** `C:\Projects\mechanical-technical-document-evaluation-harness`
-**Current branch:** `codex/p5.2-bounded-service-offer-definition`
+**Current branch:** `codex/p5.3-provider-readiness`
 
 ## Executive Summary
 
@@ -30,8 +30,8 @@ Do not rewrite this kernel or alter its protected evidence without an approved i
 ## Active Work
 
 - **Release:** v0.3.0 Package Assurance Pilot
-- **Active WBS:** P5.2 bounded service-offer and controlled pilot-entry definition
-- **Status:** P5.1 is integrated through PR #74 at exact `main` `c400224`, and D-122 is accepted. P5.2 defines the service boundary, pilot-entry checklist, client/provider responsibilities, professional-practice and data/security prerequisites, qualified-human authority, pricing hypothesis, stop conditions, and correction-driven improvement loop. Proposed D-123 awaits owner review. `AIR-003` remains the sole release hold
+- **Active WBS:** P5.3 provider readiness
+- **Status:** D-123 is accepted and P5.2 is integrated through PR #75 at exact `main` `323563c`. P5.3 has completed a provider-readiness assessment and a synthetic custody rehearsal. The rehearsal passed its local mechanics, but the provider remains `not_ready`; D-124 is defined and blocked. `AIR-003` remains the sole release hold
 - **Implementation state:** Eight ordered gates and eleven ordered relationship checks feed the canonical result and report views through one bounded `audit-package` command. P2.3 is complete for that exact scope; quantity, part/material, BOM-item/drawing, equipment/specification, datasheet-revision, and controlled technical-value reconciliation are excluded from v0.3.0 claims
 
 The highest-level internal project controls are
@@ -596,9 +596,19 @@ and a findings walkthrough. It is reviewed after three pilots and is not a
 public quote. Client corrections enter a controlled improvement loop; original
 results remain immutable, possible high-severity false negatives stop work,
 and product changes require rights-safe synthetic reproduction and regression
-proof. Proposed D-123 would authorize provider readiness and non-confidential
-qualification of one possible pilot only. Client artifact transfer and
-real-world execution remain separately gated.
+proof. D-123 accepts this definition and authorizes provider readiness plus
+non-confidential qualification of one possible pilot only. It does not
+authorize client contact, artifact transfer, or real-world execution.
+
+P5.3 separates successful technical rehearsal from provider readiness. A
+synthetic-only custody dry run proved a private external workspace, active
+malware protection and scanning, incoming/execution hash parity, read-only
+execution copies, and logical workspace deletion. It did not prove encrypted
+transfer, encryption at rest, backup/restore, incident response, or physical
+erasure. Professional-practice classification, provider business and insurance
+facts, competent agreement review, named control owners, a candidate, and a
+client-designated qualified reviewer also remain unresolved. The provider is
+therefore `not_ready`, and D-124 is blocked.
 
 ## Intended Outcome
 
@@ -641,17 +651,19 @@ Files under `docs/archive/` and dated modernization records are historical prove
 
 ## Current Authorized Action
 
-PR #74 is integrated at exact `main` `c400224`. D-122 is accepted, and P5.2
-definition is complete on `codex/p5.2-bounded-service-offer-definition`.
-Proposed D-123 is the current owner-review gate.
+PR #75 is integrated at exact `main` `323563c`. D-123 is accepted. P5.3
+provider-readiness work is active on `codex/p5.3-provider-readiness`.
+D-124 is defined but blocked and is not ready for owner review.
 
 Do not access or import the isolated family, raw evidence, protected targets,
 or expected values; repair, rerun, or reuse a consumed family; tune evaluator
 behavior; begin P4.3, client artifact intake, real-world execution, public
 service delivery, or release; or make an engineering-correctness or broader
-performance claim. D-123 must be accepted before provider-readiness or
-candidate-pilot qualification begins, and a later exact gate is required
-before any client artifact is transferred or run.
+performance claim. Before D-124 can be offered for acceptance, every provider,
+security, professional-practice, insurance, agreement, candidate, rights,
+technical-fit, qualified-review, and closeout condition in the P5.3 gate must
+pass. A later accepted D-124 is required before any client artifact is
+transferred or run.
 
 Reusable lessons, prevention actions, and proof are controlled in
 `docs/quality/improvement_register.md`.
