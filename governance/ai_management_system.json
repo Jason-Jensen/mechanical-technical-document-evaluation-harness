@@ -422,6 +422,9 @@
         "docs/package_assurance/p4_2_new_external_family_preparation_review_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_preparation_evidence_v0.3.0.json",
         "docs/package_assurance/p4_2_new_external_family_execution_gate_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
+        "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
         "docs/governance/internal_audit_2026-07-22.md"
       ]
     },
@@ -601,7 +604,10 @@
         "docs/package_assurance/p4_2_benchmark_authoring_corrective_action_review_v0.3.0.md",
         "docs/package_assurance/p4_2_benchmark_authoring_control_procedure_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_preparation_review_v0.3.0.md",
-        "docs/package_assurance/p4_2_new_external_family_preparation_evidence_v0.3.0.json"
+        "docs/package_assurance/p4_2_new_external_family_preparation_evidence_v0.3.0.json",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
+        "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md"
       ]
     },
     {
@@ -723,6 +729,9 @@
         "docs/package_assurance/p4_2_benchmark_authoring_control_procedure_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_preparation_review_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_execution_gate_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
+        "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
         "docs/governance/internal_audit_d117_benchmark_authoring_2026-07-23.md"
       ]
     },
@@ -1452,7 +1461,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "D-119 independently reproduces 8/8 public-contract validations, 7/7 protected target reachability, a 322-file read-only freeze, exact pre/post identity, redaction, and zero official invocations. Authoring-control and governance tests pass 36/36 locally; protected-safe full regression passes 354 with one expected Windows skip at 88.02% coverage. Repository validation 5/5, Ruff, the four-output sentinel, development benchmark 22/22, frozen baseline 9/9, and demo 2/2 pass. Both hosted Linux validation jobs pass on PR #72.",
+      "current_result": "D-120 completes one controlled eight-attempt batch, independent raw verification, and separate protected comparison with exact frozen identities. Authoring-control and governance tests pass 36/36 locally; protected-safe full regression passes 354 with one expected Windows skip at 88.02% coverage. Repository validation 5/5, Ruff, normal governance, the four-output sentinel, development benchmark 22/22, frozen baseline 9/9, and demo 2/2 pass. Both predecessor hosted Linux jobs pass on PR #72; current-branch hosted validation awaits its pull request.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1466,7 +1475,7 @@
       "objective": "Maintain reproducible evidence for every accepted material claim.",
       "measure": "Accepted claims with traceable and reproducible evidence.",
       "target": "100 percent",
-      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence. D-117 proves complete one-shot publication and fail-closed authority checking, but its family is invalid for intended downstream performance claims. D-119 independently proves the D-118 authoring controls on one new isolated synthetic family, but official benchmark performance remains untested.",
+      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence and D-117 remains consumed fail-closed evidence. D-120 completed one eight-attempt official batch with complete publication, independently reproduced raw evidence, and separate protected comparison. The exact family achieved 8/8 state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, and zero clean-package false positives. Broader real-world and release claims remain excluded.",
       "status": "met",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1476,6 +1485,8 @@
         "docs/package_assurance/p4_2_external_benchmark_d117_result_review_v0.3.0.md",
         "docs/package_assurance/p4_2_external_benchmark_d117_result_evidence_v0.3.0.json",
         "docs/package_assurance/p4_2_benchmark_authoring_corrective_action_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
         "docs/quality/improvement_register.md"
       ]
     },
@@ -1484,14 +1495,16 @@
       "objective": "Obtain a comparable external semantic benchmark before release claims.",
       "measure": "Comparable external scenarios with exact state and finding evaluation.",
       "target": "All authorized external scenarios comparable with accepted metrics.",
-      "current_result": "D-117 produced 8 file-comparable results, but a shared benchmark-authoring authority defect blocked all intended downstream targets. D-119 independently verifies the corrected controls on a new isolated family with zero official invocations. No unconfounded official external relationship-performance result is available; the release objective remains not met.",
+      "current_result": "D-120 produced complete evidence for the first unconfounded official relationship-performance result: all 8 authorized scenarios were comparable, exact state and finding-set agreement was 8/8, all 7 expected findings and protected targets were detected, and the clean package had no false positive. D-121 owner acceptance is still required before the exact-family benchmark objective is marked met. AIR-003 continues to hold release pending qualified-human review and bounded real-world evidence.",
       "status": "not_met_release_hold",
       "owner_role_id": "ROLE-OWNER",
       "evidence_refs": [
         "docs/package_assurance/p4_2_external_first_run_result_review_v0.3.0.md",
         "docs/package_assurance/p4_2_external_benchmark_recovery_freeze_review_v0.3.0.md",
         "docs/package_assurance/p4_2_external_benchmark_d117_result_review_v0.3.0.md",
-        "docs/package_assurance/p4_2_benchmark_authoring_corrective_action_review_v0.3.0.md"
+        "docs/package_assurance/p4_2_benchmark_authoring_corrective_action_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json"
       ]
     },
     {
@@ -1499,7 +1512,7 @@
       "objective": "Convert material failures and corrections into preventive controls and proof.",
       "measure": "Open improvement items with prevention and repeatable proof.",
       "target": "Every material issue recorded; closure only after proof.",
-      "current_result": "D-119 proves the D-118 public-contract and target-reachability controls on a new isolated family, preserves three rejected revisions, and independently reproduces freeze and redaction evidence. AIR-003, AIR-008, AIR-011, NC-002, and pending D-120 remain open.",
+      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 then achieved 8/8 exact state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, zero clean-package false positives, and exact pre/post identity. This demonstrates downstream corrective-control effectiveness on the exact family. AIR-003, AIR-008, AIR-011, NC-002, and pending D-121 remain open until owner disposition.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1543,8 +1556,8 @@
         "AIR-011"
       ],
       "release_hold": true,
-      "containment": "Preserve all D-116 and D-117 evidence unchanged; prohibit repair, rerun, reuse, tuning, new external-family execution, P4.3, and release claims; classify the consumed family as invalid for intended downstream performance.",
-      "corrective_action_decision": "D-118 was accepted and implemented. D-119 independently proves the public-contract and separated target-reachability controls on a genuinely new isolated family. NC-002 remains contained until D-120 official execution, protected comparison, and owner closure review demonstrate downstream effectiveness.",
+      "containment": "Preserve all D-116, D-117, and D-120 evidence unchanged; prohibit repair, rerun, or reuse of a consumed family, tuning, any additional external-family execution, P4.3, and release claims; retain the D-116/D-117 family classification as invalid for intended downstream performance and hold the D-120 result at D-121 owner review.",
+      "corrective_action_decision": "D-118 was implemented, D-119 independently proved the corrected authoring controls, and D-120 demonstrated downstream effectiveness on the exact new family with 8/8 state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, and zero clean-package false positives. D-121 proposes owner closure; NC-002 remains contained and release-held until that decision.",
       "evidence_refs": [
         "docs/package_assurance/p4_2_external_benchmark_d117_result_review_v0.3.0.md",
         "docs/package_assurance/p4_2_external_benchmark_d117_result_evidence_v0.3.0.json",
@@ -1555,6 +1568,9 @@
         "docs/package_assurance/p4_2_new_external_family_preparation_review_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_preparation_evidence_v0.3.0.json",
         "docs/package_assurance/p4_2_new_external_family_execution_gate_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
+        "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
+        "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
         "docs/governance/internal_audit_d117_benchmark_authoring_2026-07-23.md",
         "docs/quality/improvement_register.md"
       ]
@@ -1623,6 +1639,9 @@
     "docs/package_assurance/p4_2_new_external_family_preparation_review_v0.3.0.md",
     "docs/package_assurance/p4_2_new_external_family_preparation_evidence_v0.3.0.json",
     "docs/package_assurance/p4_2_new_external_family_execution_gate_v0.3.0.md",
+    "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
+    "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
+    "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
     "scripts/run_benchmark_authoring_control_proof.py",
     "scripts/run_package_assurance_publication_sentinel.py"
   ],
@@ -1638,7 +1657,7 @@
       "NC-002"
     ],
     "pending_decision_ids": [
-      "D-120"
+      "D-121"
     ],
     "human_decision_required": true
   }

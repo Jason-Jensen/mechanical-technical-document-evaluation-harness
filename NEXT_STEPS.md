@@ -18,22 +18,23 @@ The detailed sequence, status, evidence, and next action are controlled in `gant
 - **P3.3:** Accepted and integrated through PR #40 at exact `main` commit `e4080fd`; exact-main verification is green.
 - **P2.3:** Complete. D-107 accepted check 11 and PR #59 merged it at exact `main` `69c0d1b`. D-108 explicitly defers the six unsupported authority/source claims and limits v0.3.0 to the eleven proven relationship checks.
 - **P4.1:** Accepted and integrated through PR #61 at exact `main` `5a4d57e`. Revision `P4.1-DEV-1` at implementation `4cf9fe8` passes 22/22 development scenarios twice on Windows and hosted Linux CI and freezes the D-109 claim boundary.
-- **P4.2:** PR #71 merged D-118 at exact `main` `17830bd`. D-119 is accepted and complete on `codex/p4.2-new-external-family-preparation`: one new isolated synthetic family passed 8/8 public validations and 7/7 protected targets, and a fresh reviewer reproduced the 322-file freeze and redaction. Official invocations remain zero. Proposed D-120 controls the one-shot official batch.
 - **G0.1:** D-115 is integrated through PR #67 at exact `main` `540a1f6`. It adopts an internal AI management and quality-control system as the highest-level repository governance. The system is ISO/IEC 42001-aligned at a public-guidance level, NIST-informed, machine validated, and explicitly not a conformity or certification claim.
 - **Time tracking:** Waived prospectively; progress is gate- and evidence-based.
 
 ## Active Gate
 
-D-115 is the active governance overlay. D-113 and D-117 are consumed evidence. D-119 proves the D-118 authoring controls on one new isolated family without changing evaluator semantics. `AIR-003`, `AIR-008`, `AIR-011`, `NC-002`, and proposed D-120 hold release.
+D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-120 proves the D-118 corrective controls through one exact-family official batch without changing evaluator semantics. `AIR-003`, `AIR-008`, `AIR-011`, `NC-002`, and proposed D-121 hold release.
+
+- **P4.2:** PR #72 merged D-119 at exact `main` `22ed0a5`. D-120 is accepted, consumed, and complete on `codex/p4.2-new-external-family-official-execution`: one eight-attempt official batch published 32/32 outputs, independent raw verification passed 12/12 control groups and 1,715 checks, and protected comparison passed 8/8 exact states and finding sets with 7/7 expected findings, zero false negatives, and zero clean-package false positives. P4.2 remains at 99% until proposed D-121 controls result acceptance and transition.
 
 ## Active Work Block
 
-- **WBS:** P4.2 D-119 isolated new-family preparation
-- **Branch:** `codex/p4.2-new-external-family-preparation`
-- **Objective:** Prove the D-118 authoring controls on one genuinely new family while keeping all packages, targets, results, and authoring records outside Git and implementer access.
-- **Definition of done:** Rights and custody pass; 8/8 public validations and all protected targets pass; rejected revisions are preserved; a fresh reviewer reproduces the read-only freeze and redaction; official invocations remain zero; and D-120 returns for owner review.
+- **WBS:** P4.2 D-120 official execution and result review
+- **Branch:** `codex/p4.2-new-external-family-official-execution`
+- **Objective:** Execute the exact frozen family once per package, preserve immutable raw evidence, verify it without oracle access, perform one separate protected comparison, and return a bounded owner decision.
+- **Definition of done:** One authorization is consumed; 8/8 attempts publish four outputs; raw evidence is frozen; independent raw verification and protected comparison pass or preserve immutable failure; governance and Gantt records agree; regression checks pass; and D-121 returns for owner review.
 
-Next action: review and merge PR #72, whose two hosted validation jobs pass, then accept or revise proposed D-120. No official benchmark execution, evaluator tuning, P4.3, release, or performance claim is authorized before D-120 acceptance.
+Next action: review proposed D-121 after the closeout PR passes hosted checks. The recommendation is to accept the exact-family result, close `NC-002`, move `AIR-008` and `AIR-011` to controlled monitoring, keep `AIR-003` as the release hold, and begin P5.1 terminal-first demonstration work. P4.3, release, and broader claims remain held.
 
 ## Delivery Sequence
 

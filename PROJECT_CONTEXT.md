@@ -561,6 +561,27 @@ comparison, and owner closure review. The controlling records are
 and proposed
 `docs/package_assurance/p4_2_new_external_family_execution_gate_v0.3.0.md`.
 
+PR #72 integrated D-119 at exact `main`
+`22ed0a5771848b3a3737023dfe101ecee0f83f05`. The owner then accepted D-120.
+One write-once authorization was consumed for exactly eight official package
+attempts against evaluator commit `17830bd`. All eight attempts completed once
+and published the required four outputs. The 82-file raw set is frozen at
+aggregate `fa3be63d...f451`.
+
+A fresh oracle-blind verifier passed 12/12 control groups and 1,715 atomic
+checks, reproduced all 32 schema-valid outputs and the raw aggregate, accessed
+zero protected paths and oracle values, and made no semantic invocation or
+evidence mutation. A separate protected comparison then passed 8/8 exact
+package states, 8/8 exact finding sets, 7/7 expected-finding detection, zero
+false negatives, zero unexpected findings, zero clean-package false positives,
+and 7/7 protected-target execution and reachability.
+
+D-120 is the first unconfounded official relationship-performance result in
+the pilot. It demonstrates D-118 corrective-control effectiveness on this
+exact frozen synthetic family only. D-121 proposes owner acceptance, closure
+of `NC-002`, controlled monitoring for `AIR-008` and `AIR-011`, continued
+`AIR-003` release hold, and P5.1 terminal-demonstration work before P4.3.
+
 ## Intended Outcome
 
 The pilot audits structured relationships among:
@@ -602,15 +623,16 @@ Files under `docs/archive/` and dated modernization records are historical prove
 
 ## Current Authorized Action
 
-PR #71 is integrated at exact `main` `17830bd`. D-119 is accepted and complete
-on `codex/p4.2-new-external-family-preparation`; integration PR #72 passes both
-hosted validation jobs. Review and merge PR #72, then accept or revise proposed
-D-120 separately.
+PR #72 is integrated at exact `main` `22ed0a5`. D-120 is accepted, permanently
+consumed, and complete on
+`codex/p4.2-new-external-family-official-execution`. The exact-family result,
+independent raw verification, and protected comparison all pass. Proposed
+D-121 is the next owner decision.
 
-Do not access or import the isolated family, repair or reuse a consumed family,
-edit protected expectations or raw evidence, tune evaluator behavior, restore
-protected-fixture CI, begin P4.3, or make a release or performance claim.
-Official execution remains prohibited until D-120 is accepted.
+Do not access or import the isolated family, raw evidence, protected targets,
+or expected values; repair, rerun, or reuse a consumed family; tune evaluator
+behavior; begin P5.1 or P4.3; or make a release, engineering-correctness, or
+broader performance claim before D-121.
 
 Reusable lessons, prevention actions, and proof are controlled in
 `docs/quality/improvement_register.md`.
