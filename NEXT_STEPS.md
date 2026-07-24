@@ -19,23 +19,24 @@ The detailed sequence, status, evidence, and next action are controlled in `gant
 - **P2.3:** Complete. D-107 accepted check 11 and PR #59 merged it at exact `main` `69c0d1b`. D-108 explicitly defers the six unsupported authority/source claims and limits v0.3.0 to the eleven proven relationship checks.
 - **P4.1:** Accepted and integrated through PR #61 at exact `main` `5a4d57e`. Revision `P4.1-DEV-1` at implementation `4cf9fe8` passes 22/22 development scenarios twice on Windows and hosted Linux CI and freezes the D-109 claim boundary.
 - **P4.2:** D-120 completed one accepted eight-attempt official batch with 32/32 outputs. Independent raw verification passed 12/12 control groups and 1,715 checks; protected comparison passed 8/8 exact states and finding sets with 7/7 expected findings, zero false negatives, and zero clean-package false positives. D-121 accepts the exact-family result, closes `NC-002`, and moves `AIR-008` and `AIR-011` to controlled monitoring.
+- **P5.1:** Technically complete at implementation commit `8a40f80`. The terminal-first demonstration passed 5/5 fixed cases, 10/10 audits, 40/40 outputs, exact repeated publication, and exact frozen oracles using development and synthetic evidence only.
 - **G0.1:** D-115 is integrated through PR #67 at exact `main` `540a1f6`. It adopts an internal AI management and quality-control system as the highest-level repository governance. The system is ISO/IEC 42001-aligned at a public-guidance level, NIST-informed, machine validated, and explicitly not a conformity or certification claim.
 - **Time tracking:** Waived prospectively; progress is gate- and evidence-based.
 
 ## Active Gate
 
-D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-120 proves the D-118 corrective controls through one exact-family official batch without changing evaluator semantics. D-121 accepts that bounded result. `AIR-003` remains the sole release hold.
+D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-121 accepted the bounded P4.2 result and authorized P5.1. Proposed D-122 is now the active owner-review gate. `AIR-003` remains the sole release hold.
 
-- **P5.1:** Authorized by D-121 as the next bounded work block. It will make the accepted structured-data workflow directly usable from a terminal with approved development and synthetic evidence. It does not authorize real-world, P4.3, release, API, database, frontend, or multimodal work.
+- **D-122:** Review whether to accept the completed P5.1 development/synthetic demonstration and authorize P5.2 service-offer and controlled pilot-entry definition. It does not authorize client data, real-world execution, P4.3, release, API, database, frontend, or multimodal work.
 
 ## Active Work Block
 
-- **WBS:** P4.2 D-121 acceptance and integration
-- **Branch:** `codex/p4.2-new-external-family-official-execution`
-- **Objective:** Record D-121 consistently, close P4.2 without changing its evidence, merge PR #73, and transition to P5.1.
-- **Definition of done:** Governance, evidence, and Gantt records agree; regression checks pass; PR #73 is merged; and a P5.1 capability branch is created.
+- **WBS:** P5.1 terminal-first demonstration result review
+- **Branch:** `codex/p5.1-terminal-first-demonstration`
+- **Objective:** Make the accepted structured package-assurance workflow directly usable and reviewable from one terminal command without changing evaluator semantics.
+- **Definition of done:** Five fixed cases run twice; all forty audit outputs publish; repeated and oracle results match exactly; terminal, JSON, and Markdown evidence agree; focused and frozen regression checks pass; and D-122 is presented for owner review.
 
-Next action: merge PR #73 after D-121 closeout checks, create the P5.1 branch, freeze the terminal-demo acceptance contract, and implement the bounded demonstration. P4.3, release, and broader claims remain held.
+Next action: review proposed D-122 and the P5.1 evidence package. P5.2 may begin only after acceptance. P4.3, client-data intake, real-world execution, release, and broader claims remain held.
 
 ## Delivery Sequence
 

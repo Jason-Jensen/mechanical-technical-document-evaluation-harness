@@ -77,7 +77,7 @@ def test_repository_ai_management_system_is_valid_and_release_held() -> None:
     assert summary.release_state == "held"
     assert summary.hold_risk_ids == ("AIR-003",)
     assert summary.hold_nonconformity_ids == ()
-    assert summary.pending_decision_ids == ()
+    assert summary.pending_decision_ids == ("D-122",)
     assert summary.release_ready is False
 
     system = _load_system()
@@ -115,7 +115,7 @@ def test_governance_cli_reports_valid_held_state() -> None:
     assert "RELEASE: HELD" in result.stdout
     assert "risks=AIR-003" in result.stdout
     assert "nonconformities=none" in result.stdout
-    assert "pending=none" in result.stdout
+    assert "pending=D-122" in result.stdout
 
 
 def test_release_ready_mode_fails_while_mandatory_holds_remain() -> None:
@@ -216,14 +216,14 @@ def test_release_hold_list_must_match_risk_register(tmp_path: Path) -> None:
 def test_pending_decision_alone_keeps_release_held(tmp_path: Path) -> None:
     def mutate(system: dict[str, Any]) -> None:
         _remove_risk_and_nonconformity_holds(system)
-        system["release_status"]["pending_decision_ids"] = ["D-122"]
+        system["release_status"]["pending_decision_ids"] = ["D-123"]
 
     root = _copy_system(tmp_path, mutate)
     summary = validate_ai_management_system(root)
 
     assert summary.hold_risk_ids == ()
     assert summary.hold_nonconformity_ids == ()
-    assert summary.pending_decision_ids == ("D-122",)
+    assert summary.pending_decision_ids == ("D-123",)
     assert summary.release_ready is False
 
 
