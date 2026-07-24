@@ -78,6 +78,7 @@ benchmark-acceptance claim.
   `runs/tp51d`;
 - final focused governance, authoring-control, terminal-demo, and
   development-benchmark tests: 45/45 at `runs/tp51e`;
+- hosted Linux CI: PR #74 initial revision `9ff1a38` passed 2/2 jobs;
 - protected-safe full regression: 358 passed with one expected Windows skip
   at 88.01% coverage using `runs/fp51b`;
 - repository validation: 5/5;
@@ -90,8 +91,8 @@ Strict release-ready governance remains correctly held by `AIR-003` and
 reports proposed D-122 as pending.
 
 The controlling `gantt.xlsx` was reopened after export with 18 sheets and zero
-formula errors. Its exact byte count is 332,167 and SHA-256 is
-`8781f7ef1752ddaae7814a948c1848470916fac7a37576a2d3c2c0a87ac23ee5`.
+formula errors. Its exact byte count is 332,345 and SHA-256 is
+`462450c78161330f55998937dd0f28f5f5501258ae52d4b53521b9c1b61e9e04`.
 All sheets and the new D-122, WB-034, EV-207, and EV-208 rows were visually
 reviewed.
 

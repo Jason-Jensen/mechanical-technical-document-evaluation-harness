@@ -15,8 +15,8 @@
   },
   "controlling_gantt": {
     "path": "gantt.xlsx",
-    "sha256": "8781f7ef1752ddaae7814a948c1848470916fac7a37576a2d3c2c0a87ac23ee5",
-    "byte_count": 332167,
+    "sha256": "462450c78161330f55998937dd0f28f5f5501258ae52d4b53521b9c1b61e9e04",
+    "byte_count": 332345,
     "sheet_count": 18,
     "formula_error_count": 0,
     "all_sheets_visually_reviewed": true
@@ -104,6 +104,7 @@
   "verification": {
     "focused_terminal_and_development_benchmark_tests": "9/9 passed at runs/tp51d",
     "final_focused_governance_authoring_terminal_and_benchmark_tests": "45/45 passed at runs/tp51e",
+    "hosted_linux_ci": "PR #74 initial revision 9ff1a38 passed 2/2 jobs",
     "protected_safe_full_regression": "358 passed, 1 expected Windows skip at 88.01% coverage using runs/fp51b",
     "repository_validation": "5/5 passed",
     "ruff": "passed",

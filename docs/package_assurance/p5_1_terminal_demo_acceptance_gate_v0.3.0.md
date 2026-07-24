@@ -33,6 +33,7 @@ If accepted, D-122 will:
 - exact repetitions and exact frozen oracles;
 - focused terminal and benchmark tests 9/9, followed by final focused
   governance, authoring, terminal, and benchmark tests 45/45;
+- PR #74 initial revision `9ff1a38` hosted Linux CI 2/2 jobs passed;
 - protected-safe full regression 358 passed with one expected skip at 88.01%
   coverage;
 - repository validation 5/5;

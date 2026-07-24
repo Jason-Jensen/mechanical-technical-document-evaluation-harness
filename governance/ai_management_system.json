@@ -1461,7 +1461,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "P5.1 final local verification passes 45/45 focused governance, authoring-control, terminal-demo, and development-benchmark tests. Protected-safe full regression passes 358 with one expected Windows skip at 88.01% coverage. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. Strict governance correctly retains AIR-003 and proposed D-122.",
+      "current_result": "P5.1 final local verification passes 45/45 focused governance, authoring-control, terminal-demo, and development-benchmark tests. PR #74 initial revision 9ff1a38 passes 2/2 hosted Linux CI jobs. Protected-safe full regression passes 358 with one expected Windows skip at 88.01% coverage. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. Strict governance correctly retains AIR-003 and proposed D-122.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
