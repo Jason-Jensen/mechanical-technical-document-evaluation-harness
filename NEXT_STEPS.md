@@ -18,22 +18,24 @@ The detailed sequence, status, evidence, and next action are controlled in `gant
 - **P3.3:** Accepted and integrated through PR #40 at exact `main` commit `e4080fd`; exact-main verification is green.
 - **P2.3:** Complete. D-107 accepted check 11 and PR #59 merged it at exact `main` `69c0d1b`. D-108 explicitly defers the six unsupported authority/source claims and limits v0.3.0 to the eleven proven relationship checks.
 - **P4.1:** Accepted and integrated through PR #61 at exact `main` `5a4d57e`. Revision `P4.1-DEV-1` at implementation `4cf9fe8` passes 22/22 development scenarios twice on Windows and hosted Linux CI and freezes the D-109 claim boundary.
-- **P4.2:** PR #71 merged D-118 at exact `main` `17830bd`. D-119 is accepted and complete on `codex/p4.2-new-external-family-preparation`: one new isolated synthetic family passed 8/8 public validations and 7/7 protected targets, and a fresh reviewer reproduced the 322-file freeze and redaction. Official invocations remain zero. Proposed D-120 controls the one-shot official batch.
+- **P4.2:** D-120 completed one accepted eight-attempt official batch with 32/32 outputs. Independent raw verification passed 12/12 control groups and 1,715 checks; protected comparison passed 8/8 exact states and finding sets with 7/7 expected findings, zero false negatives, and zero clean-package false positives. D-121 accepts the exact-family result, closes `NC-002`, and moves `AIR-008` and `AIR-011` to controlled monitoring.
 - **G0.1:** D-115 is integrated through PR #67 at exact `main` `540a1f6`. It adopts an internal AI management and quality-control system as the highest-level repository governance. The system is ISO/IEC 42001-aligned at a public-guidance level, NIST-informed, machine validated, and explicitly not a conformity or certification claim.
 - **Time tracking:** Waived prospectively; progress is gate- and evidence-based.
 
 ## Active Gate
 
-D-115 is the active governance overlay. D-113 and D-117 are consumed evidence. D-119 proves the D-118 authoring controls on one new isolated family without changing evaluator semantics. `AIR-003`, `AIR-008`, `AIR-011`, `NC-002`, and proposed D-120 hold release.
+D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-120 proves the D-118 corrective controls through one exact-family official batch without changing evaluator semantics. D-121 accepts that bounded result. `AIR-003` remains the sole release hold.
+
+- **P5.1:** Authorized by D-121 as the next bounded work block. It will make the accepted structured-data workflow directly usable from a terminal with approved development and synthetic evidence. It does not authorize real-world, P4.3, release, API, database, frontend, or multimodal work.
 
 ## Active Work Block
 
-- **WBS:** P4.2 D-119 isolated new-family preparation
-- **Branch:** `codex/p4.2-new-external-family-preparation`
-- **Objective:** Prove the D-118 authoring controls on one genuinely new family while keeping all packages, targets, results, and authoring records outside Git and implementer access.
-- **Definition of done:** Rights and custody pass; 8/8 public validations and all protected targets pass; rejected revisions are preserved; a fresh reviewer reproduces the read-only freeze and redaction; official invocations remain zero; and D-120 returns for owner review.
+- **WBS:** P4.2 D-121 acceptance and integration
+- **Branch:** `codex/p4.2-new-external-family-official-execution`
+- **Objective:** Record D-121 consistently, close P4.2 without changing its evidence, merge PR #73, and transition to P5.1.
+- **Definition of done:** Governance, evidence, and Gantt records agree; regression checks pass; PR #73 is merged; and a P5.1 capability branch is created.
 
-Next action: review and merge PR #72, whose two hosted validation jobs pass, then accept or revise proposed D-120. No official benchmark execution, evaluator tuning, P4.3, release, or performance claim is authorized before D-120 acceptance.
+Next action: merge PR #73 after D-121 closeout checks, create the P5.1 branch, freeze the terminal-demo acceptance contract, and implement the bounded demonstration. P4.3, release, and broader claims remain held.
 
 ## Delivery Sequence
 

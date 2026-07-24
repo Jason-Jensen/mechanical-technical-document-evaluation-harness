@@ -1,0 +1,219 @@
+{
+  "schema_version": "0.3.0",
+  "evidence_id": "P4.2-D120-NEW-EXTERNAL-FAMILY-RESULT",
+  "recorded_date": "2026-07-24",
+  "status": "accepted_bounded_result",
+  "authority": {
+    "decision_id": "D-120",
+    "status": "accepted_and_consumed",
+    "owner_instruction": "I accept D-120. Keep going.",
+    "owner_instruction_date": "2026-07-24"
+  },
+  "owner_disposition": {
+    "decision_id": "D-121",
+    "status": "accepted_and_implemented",
+    "owner_instruction": "I accept D-121, and 120, and everything else you mentioned. Continue everything. Keep working.",
+    "owner_instruction_date": "2026-07-24",
+    "p4_2_status": "accepted",
+    "authorized_next_wbs": "P5.1"
+  },
+  "repository": {
+    "predecessor_pull_request": 72,
+    "integrated_main_commit": "22ed0a5771848b3a3737023dfe101ecee0f83f05",
+    "branch": "codex/p4.2-new-external-family-official-execution"
+  },
+  "bindings": {
+    "family_opaque_token": "FAM-3178CBE96B77B3E6A998154C",
+    "evaluator_commit": "17830bd3aecfe6b51f6f8d983a67129757208b1c",
+    "family_content_aggregate_sha256": "69228bf06f9f1fd3035473082572e1e14b94ee3662bbcc136473f9cc19bbf69f",
+    "inventory_set_aggregate_sha256": "39aa558fe14310b0f2a8be0968f097c03fc8ab28b3c00d51d016096e12f6afaf",
+    "authoring_result_set_aggregate_sha256": "0b0e2f44a293b2a349375c60cc04fa2ca1b02a62c97a891c08793c7cfdd75bb3",
+    "producer_handoff_sha256": "6a89ba93934e42573a984573144d1f5dfde0efde89a99da01942663ecfc623e2",
+    "preparation_reviewer_handoff_sha256": "37f2e735a53c2da71830cdccdf7738b98c6a1513908b5922d3272c88e3bf916c",
+    "preparation_tree_sha256": "9a986402e1a162829c1d43ab27e0be241b24647f2bacdc9c87cc3c5e534862f8"
+  },
+  "preconditions": {
+    "status": "passed",
+    "manifest_validation": "passed",
+    "zero_official_attempts_before_authorization": true,
+    "execution_manifest_sha256": "8c742c6dc1b073f50b8ef3d3fbb6908e4905c9fe26462db71723f03b786c87fd",
+    "source_tree_aggregate_sha256": "77ee622242eddacc085ca92eb48fe36547f8a947764123081ca4322f3ba87447",
+    "authorization_record_sha256": "e2bb12fd8f6c8df06aa1737729d71eadfe14e24012bc0b6283f816c4d756ab5e",
+    "authorization_consumption_sha256": "fee847994fd9c390c3fe1aa8d0b3e55a4060436367ea3359b8f5b0087da49486"
+  },
+  "one_shot_execution": {
+    "official_batch_count": 1,
+    "authorization_consumption_count": 1,
+    "planned_attempt_count": 8,
+    "completed_attempt_count": 8,
+    "complete_four_output_publication_count": 8,
+    "published_output_count": 32,
+    "retry_count": 0,
+    "resume_count": 0,
+    "repair_count": 0,
+    "overwrite_count": 0,
+    "second_authorization_use_count": 0,
+    "publication_failure_count": 0,
+    "tool_failure_count": 0
+  },
+  "raw_evidence": {
+    "file_count": 82,
+    "inventory_sha256": "e6300863a62f5841453aab4b485246cea5436a9a0ff1d18d33dbb8a49300c31d",
+    "aggregate_sha256": "fa3be63d141c922fd446fef940872a6417375c4e8c2d9e44ccf48030f381f451",
+    "freeze_status": "passed",
+    "pre_post_identity_equal": true,
+    "execution_public_handoff_sha256": "2a4e2068bd1c483cf862e959fe67baf655f88c00040a56d5214ef533be97eefc"
+  },
+  "oracle_blind_actuals": {
+    "package_state_counts": {
+      "automatic_pass": 1,
+      "automatic_fail": 7
+    },
+    "finding_count": 7,
+    "finding_code_counts": {
+      "BOM_EQUIPMENT_DRAWING_REFERENCE_MISSING": 1,
+      "BOM_ITEM_EQUIPMENT_RECIPROCITY_FAILED": 1,
+      "DRAWING_DOCUMENT_FILE_RECIPROCITY_FAILED": 1,
+      "DRAWING_FILE_REFERENCE_MISMATCH": 1,
+      "DRAWING_METADATA_MISSING": 1,
+      "DRAWING_REVISION_MISMATCH": 1,
+      "SPECIFICATION_REVISION_MISMATCH": 1
+    },
+    "packages_with_zero_findings": 1,
+    "packages_with_one_finding": 7
+  },
+  "independent_raw_verification": {
+    "status": "passed",
+    "control_groups_passed": 12,
+    "control_groups_total": 12,
+    "atomic_checks": 1715,
+    "attempts_verified": 8,
+    "complete_publication_sets": 8,
+    "schema_valid_outputs": 32,
+    "raw_aggregate_reproduced": true,
+    "static_pre_post_identical": true,
+    "protected_paths_accessed": 0,
+    "oracle_values_loaded": 0,
+    "semantic_attempts_executed": 0,
+    "accepted_evidence_sha256": "23f7c40b75113b298eb7c56c8aee92d081f2b13dbfeda2f03620a5422bc6c688",
+    "public_handoff_sha256": "7237272120235fa1bab24b9d239544fe73ac2e5f992389e35a5fa5bd503e5c2d"
+  },
+  "protected_comparison": {
+    "comparison_id": "CMP-D120-7DF5B18C44C4EE58",
+    "status": "passed",
+    "completed_packages": 8,
+    "comparable_packages": 8,
+    "not_evaluable_packages": 0,
+    "exact_package_state_matches": 8,
+    "exact_package_state_total": 8,
+    "exact_finding_set_matches": 8,
+    "exact_finding_set_total": 8,
+    "exact_combined_matches": 8,
+    "exact_combined_total": 8,
+    "expected_finding_true_positives": 7,
+    "expected_finding_total": 7,
+    "false_negatives": 0,
+    "unexpected_findings": 0,
+    "clean_package_false_positives": 0,
+    "clean_package_count": 1,
+    "protected_targets_executed": 7,
+    "protected_targets_reachable": 7,
+    "protected_target_total": 7,
+    "unintended_shared_blockers": 0,
+    "publication_failures": 0,
+    "schema_failures": 0,
+    "tool_failures": 0,
+    "all_pre_post_identities_equal": true,
+    "public_handoff_sha256": "79941cdffcd67637be20d02e392c99b7f8c0ef33c2fde83bfe027d1e48cba50e",
+    "protected_values_published": false
+  },
+  "corrective_control_effectiveness": {
+    "d118_downstream_effectiveness_demonstrated_on_exact_family": true,
+    "nonconformity_id": "NC-002",
+    "recommended_disposition": "closed_by_d121",
+    "broad_generalization_supported": false
+  },
+  "governance": {
+    "release_authorized": false,
+    "release_hold_risk_ids": [
+      "AIR-003"
+    ],
+    "release_hold_nonconformity_ids": [],
+    "pending_decision_ids": []
+  },
+  "transition": {
+    "decision_id": "D-121",
+    "status": "accepted_and_implemented",
+    "definition": "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
+    "authorized_next_wbs": "P5.1",
+    "p4_3_authorized": false
+  },
+  "repository_verification": {
+    "status": "passed",
+    "authoring_and_governance_tests": "36/36 passed",
+    "protected_safe_full_regression": "354 passed, 1 expected Windows skip",
+    "coverage_percent": 88.02,
+    "repository_validation": "5/5 passed",
+    "ruff": "passed",
+    "normal_ai_governance": "passed",
+    "strict_release_ready_governance": "expected hold, nonzero exit",
+    "publication_sentinel": "4/4 schema-valid outputs",
+    "development_benchmark": "22/22 passed",
+    "frozen_v0_2_baseline": "9/9 passed with generated evidence under runs/",
+    "portfolio_demo": "2/2 passed",
+    "controlling_gantt": {
+      "path": "gantt.xlsx",
+      "sha256": "d485f40ab10a3a79586786ceac6feb8a085b855f93f0c2df18a9777b8de621e7",
+      "byte_count": 330898,
+      "formula_error_matches": 0,
+      "render_review": "18/18 sheets and corrected final focus views inspected"
+    },
+    "fresh_closeout_review": {
+      "status": "findings_corrected",
+      "public_findings": 4,
+      "corrected_findings": 4,
+      "protected_content_accessed": false,
+      "workbook_reviewed_separately": true
+    },
+    "generated_artifacts": [
+      "runs/t120a",
+      "runs/t120b",
+      "runs/s120a",
+      "runs/b120a",
+      "runs/v120a",
+      "runs/d120a",
+      "runs/t120e",
+      "runs/t120f",
+      "runs/t120g",
+      "runs/t120h",
+      "runs/t120i",
+      "runs/t120j",
+      "runs/t121b",
+      "runs/f121a",
+      "runs/b121a",
+      "runs/v121a",
+      "runs/d121a"
+    ],
+    "hosted_current_branch": "PR #73 passed 2/2 validation jobs"
+  },
+  "d121_closeout_verification": {
+    "status": "passed",
+    "normal_ai_governance": "passed with AIR-003 as the sole release hold",
+    "strict_release_ready_governance": "expected hold, nonzero exit",
+    "focused_governance_and_authoring_tests": "36/36 passed at runs/t121b",
+    "protected_safe_full_regression": "354 passed, 1 expected Windows skip at runs/f121a",
+    "repository_validation": "5/5 passed",
+    "ruff": "passed",
+    "frozen_v0_2_baseline": "9/9 passed at runs/b121a with evidence at runs/v121a",
+    "portfolio_demo": "2/2 passed at runs/d121a"
+  },
+  "claim_boundary": {
+    "exact_frozen_family_benchmark_evidence": true,
+    "real_world_generalization_claim": false,
+    "engineering_correctness_claim": false,
+    "release_claim": false,
+    "independent_external_assurance_claim": false,
+    "iso_iec_42001_conformity_claim": false,
+    "certification_claim": false
+  }
+}

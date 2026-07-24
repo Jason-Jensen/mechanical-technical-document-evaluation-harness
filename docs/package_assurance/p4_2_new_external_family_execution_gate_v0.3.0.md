@@ -4,22 +4,23 @@
 
 **Date:** 2026-07-24
 
-**Status:** Proposed D-120 owner review
+**Status:** D-120 accepted and consumed; result review complete
 
 **Predecessor:** D-119 isolated preparation and static review complete
 
-## Proposed Decision D-120
+## Decision D-120
 
 Authorize one controlled official benchmark batch for the exact D-119 family,
 followed by immutable raw freeze, oracle-blind raw verification, one separate
 protected comparison, and bounded owner review.
 
-D-120 would convert the already quality-controlled family into official
-benchmark evidence. It would not authorize retry, tuning, release, or P4.3.
+D-120 was accepted and converted the already quality-controlled family into
+one bounded official evidence set. It did not authorize retry, tuning, release,
+or P4.3.
 
 ## Exact Public Binding
 
-The proposed authorization is limited to:
+The consumed authorization was limited to:
 
 - evaluator commit
   `17830bd3aecfe6b51f6f8d983a67129757208b1c`;
@@ -35,7 +36,7 @@ The proposed authorization is limited to:
   and
 - the independent-review handoff hash recorded by the completed D-119 review.
 
-Any identity mismatch voids D-120 before execution.
+Any identity mismatch would have voided D-120 before execution.
 
 ## Preconditions
 
@@ -60,7 +61,7 @@ outside Git and outside evaluator-implementer access.
 
 ## Authorized Execution
 
-If D-120 is accepted and every precondition passes, it authorizes only:
+As accepted, and only after every precondition passed, D-120 authorized:
 
 1. consume one write-once authorization record;
 2. invoke the exact frozen evaluator once for each of the eight frozen
@@ -117,7 +118,7 @@ retry.
 
 ## Explicit Exclusions
 
-D-120 would not authorize:
+D-120 did not authorize:
 
 - editing, repairing, or regenerating the family or evaluator;
 - using authoring-preflight results for performance claims;
@@ -132,9 +133,41 @@ D-120 would not authorize:
 - engineering correctness, code compliance, independent external assurance,
   ISO/IEC 42001 conformity, or certification claims.
 
-## Owner Review Question
+## Consumed Result
 
-Does the project owner accept D-120 exactly as bounded above?
+Every precondition passed. One write-once authorization was consumed for one
+official batch containing exactly eight package attempts. All eight processes
+completed, all eight published the required four outputs, and no retry,
+resume, repair, overwrite, or second authorization use occurred.
 
-Until acceptance, official benchmark invocations remain zero and
-`AIR-003`, `AIR-008`, `AIR-011`, `NC-002`, and the release hold remain open.
+The frozen raw set contains 82 files at SHA-256
+`fa3be63d141c922fd446fef940872a6417375c4e8c2d9e44ccf48030f381f451`.
+A fresh oracle-blind verifier passed 12/12 control groups and 1,715 atomic
+checks with 32/32 schema-valid outputs, zero protected-path access, zero
+oracle values loaded, and no evidence mutation.
+
+The separate protected comparison passed:
+
+- 8/8 exact package states;
+- 8/8 exact finding sets;
+- 7/7 expected finding true positives and zero false negatives;
+- zero unexpected findings and zero clean-package false positives;
+- 7/7 protected targets executed and reachable; and
+- zero publication, schema, tool, or unintended shared-blocker failures.
+
+These results demonstrate D-118 corrective-control effectiveness on this exact
+frozen synthetic family and Windows-local batch. They do not establish broader
+generalization, engineering correctness, release readiness, independent
+external assurance, conformity, or certification.
+
+## Owner Decision
+
+The project owner accepted D-120 exactly as bounded above on 2026-07-24.
+
+The authorization is permanently consumed. The project owner accepted D-121
+on 2026-07-24, accepted the bounded result, closed `NC-002`, moved `AIR-008`
+and `AIR-011` to controlled monitoring, retained `AIR-003` as the sole release
+hold, and authorized P5.1 terminal-first demonstration work.
+
+P4.3, qualified-human or real-world execution, release, multimodal work, and
+broader performance claims remain held.

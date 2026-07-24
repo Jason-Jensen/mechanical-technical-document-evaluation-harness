@@ -75,10 +75,25 @@ def test_repository_ai_management_system_is_valid_and_release_held() -> None:
     assert summary.gate_count == 8
     assert summary.release_authorized is False
     assert summary.release_state == "held"
-    assert summary.hold_risk_ids == ("AIR-003", "AIR-008", "AIR-011")
-    assert summary.hold_nonconformity_ids == ("NC-002",)
-    assert summary.pending_decision_ids == ("D-120",)
+    assert summary.hold_risk_ids == ("AIR-003",)
+    assert summary.hold_nonconformity_ids == ()
+    assert summary.pending_decision_ids == ()
     assert summary.release_ready is False
+
+    system = _load_system()
+    risks = {item["risk_id"]: item for item in system["risks"]}
+    assert risks["AIR-008"]["status"] == "controlled"
+    assert risks["AIR-008"]["release_hold"] is False
+    assert risks["AIR-011"]["status"] == "controlled"
+    assert risks["AIR-011"]["residual_score"] == 8
+    assert risks["AIR-011"]["release_hold"] is False
+    nc_002 = next(
+        item
+        for item in system["nonconformities"]
+        if item["nonconformity_id"] == "NC-002"
+    )
+    assert nc_002["status"] == "closed"
+    assert nc_002["release_hold"] is False
 
 
 def test_governance_cli_reports_valid_held_state() -> None:
@@ -98,9 +113,9 @@ def test_governance_cli_reports_valid_held_state() -> None:
     assert result.returncode == 0
     assert "PASS AIMS-MEWA-001" in result.stdout
     assert "RELEASE: HELD" in result.stdout
-    assert "risks=AIR-003,AIR-008,AIR-011" in result.stdout
-    assert "nonconformities=NC-002" in result.stdout
-    assert "pending=D-120" in result.stdout
+    assert "risks=AIR-003" in result.stdout
+    assert "nonconformities=none" in result.stdout
+    assert "pending=none" in result.stdout
 
 
 def test_release_ready_mode_fails_while_mandatory_holds_remain() -> None:
@@ -201,13 +216,14 @@ def test_release_hold_list_must_match_risk_register(tmp_path: Path) -> None:
 def test_pending_decision_alone_keeps_release_held(tmp_path: Path) -> None:
     def mutate(system: dict[str, Any]) -> None:
         _remove_risk_and_nonconformity_holds(system)
+        system["release_status"]["pending_decision_ids"] = ["D-122"]
 
     root = _copy_system(tmp_path, mutate)
     summary = validate_ai_management_system(root)
 
     assert summary.hold_risk_ids == ()
     assert summary.hold_nonconformity_ids == ()
-    assert summary.pending_decision_ids == ("D-120",)
+    assert summary.pending_decision_ids == ("D-122",)
     assert summary.release_ready is False
 
 
@@ -346,7 +362,7 @@ def test_high_residual_risk_requires_hold_or_authorized_acceptance(
     def mutate(system: dict[str, Any]) -> None:
         risk = next(item for item in system["risks"] if item["risk_id"] == "AIR-003")
         risk["release_hold"] = False
-        system["release_status"]["hold_risk_ids"] = ["AIR-008", "AIR-011"]
+        system["release_status"]["hold_risk_ids"] = []
 
     root = _copy_system(tmp_path, mutate)
 
