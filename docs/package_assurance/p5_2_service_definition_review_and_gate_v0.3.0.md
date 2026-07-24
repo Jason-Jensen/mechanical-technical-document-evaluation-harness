@@ -132,8 +132,11 @@ D-123 will not authorize:
   `runs/p52-portfolio-demo-report.md`; and
 - normal governance: passed with `AIR-003` and D-123 retained; strict
   release-ready validation: correctly blocked; and
-- controlling `gantt.xlsx`: 18 sheets, 335,072 bytes, SHA-256
-  `0fe22465dd232cb9c6be0e0cfa0b64a54b9429828e3895e7d3032a652fc780b0`,
+- hosted Linux CI: PR #75 initial revision
+  `ad96a2a7686c233980404b044ec7de34d1fb5a9d` passed 2/2 jobs in runs
+  `30133055414` and `30133070483`; and
+- controlling `gantt.xlsx`: 18 sheets, 335,480 bytes, SHA-256
+  `c85632608f0b071fc6fcc958c80c3388cde09a4c8d65d77614f4446fd9c51fc9`,
   reopened after export with zero formula errors and all affected views
   visually reviewed.
 

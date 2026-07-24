@@ -10,7 +10,9 @@
   },
   "repository": {
     "integrated_main_commit": "c400224",
-    "branch": "codex/p5.2-bounded-service-offer-definition"
+    "branch": "codex/p5.2-bounded-service-offer-definition",
+    "definition_commit": "ad96a2a7686c233980404b044ec7de34d1fb5a9d",
+    "pull_request": 75
   },
   "defined_artifacts": [
     "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
@@ -114,6 +116,15 @@
       "failed": 0,
       "report_path": "runs/p52-portfolio-demo-report.md"
     },
+    "hosted_linux_ci": {
+      "revision": "ad96a2a7686c233980404b044ec7de34d1fb5a9d",
+      "passed": 2,
+      "failed": 0,
+      "run_ids": [
+        30133055414,
+        30133070483
+      ]
+    },
     "normal_governance": "passed_release_held",
     "strict_release_ready_governance": "blocked_as_required",
     "hold_risk_ids": [
@@ -125,8 +136,8 @@
   },
   "controlling_gantt": {
     "path": "gantt.xlsx",
-    "sha256": "0fe22465dd232cb9c6be0e0cfa0b64a54b9429828e3895e7d3032a652fc780b0",
-    "bytes": 335072,
+    "sha256": "c85632608f0b071fc6fcc958c80c3388cde09a4c8d65d77614f4446fd9c51fc9",
+    "bytes": 335480,
     "worksheet_count": 18,
     "formula_error_count": 0,
     "reopened_after_export": true,
