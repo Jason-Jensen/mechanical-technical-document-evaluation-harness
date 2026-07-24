@@ -1,0 +1,135 @@
+{
+  "schema_version": "0.3.0",
+  "evidence_id": "P5.1-TERMINAL-DEMO-RESULT",
+  "recorded_date": "2026-07-24",
+  "status": "complete_owner_review_required",
+  "authority": {
+    "decision_id": "D-121",
+    "status": "accepted_and_implemented",
+    "definition": "docs/package_assurance/p5_1_terminal_demo_definition_v0.3.0.md"
+  },
+  "repository": {
+    "integrated_main_commit": "87c2283efd4756673fcf5c415ca5edbf98ecaf3d",
+    "branch": "codex/p5.1-terminal-first-demonstration",
+    "implementation_commit": "8a40f80ed1b70dce322761194775e478baeb9a9b"
+  },
+  "controlling_gantt": {
+    "path": "gantt.xlsx",
+    "sha256": "8781f7ef1752ddaae7814a948c1848470916fac7a37576a2d3c2c0a87ac23ee5",
+    "byte_count": 332167,
+    "sheet_count": 18,
+    "formula_error_count": 0,
+    "all_sheets_visually_reviewed": true
+  },
+  "implementation": {
+    "demo_id": "P5.1-TERMINAL-DEMO-1",
+    "source_benchmark_revision": "P4.1-DEV-1",
+    "public_command": ".\\.venv\\Scripts\\python.exe scripts\\run_package_assurance_terminal_demo.py --output <new-directory>",
+    "fixed_case_count": 5,
+    "clean_case_count": 1,
+    "fault_case_count": 4,
+    "repeat_count": 2,
+    "evaluator_semantics_changed": false,
+    "accepted_schema_or_oracle_changed": false,
+    "protected_or_held_out_inputs_used": false,
+    "files": [
+      "src/mech_eval_harness/package_assurance/terminal_demo.py",
+      "scripts/run_package_assurance_terminal_demo.py",
+      "tests/test_package_assurance_terminal_demo.py",
+      "docs/package_assurance/p5_1_terminal_demo_definition_v0.3.0.md"
+    ]
+  },
+  "acceptance_run": {
+    "output_root": "runs/p51-acceptance-a",
+    "evaluator_commit": "8a40f80ed1b70dce322761194775e478baeb9a9b",
+    "status": "passed",
+    "scenario_pass_count": 5,
+    "scenario_count": 5,
+    "audit_run_count": 10,
+    "published_output_count": 40,
+    "published_output_bytes": 1170310,
+    "published_output_aggregate_sha256": "7f87c97d77736c9c3d066c3e6959b1e43ec167a5425cbd9ef26f0326b0bde26d",
+    "all_repetitions_identical": true,
+    "all_exact_oracles_matched": true,
+    "all_scenario_checks_passed": true,
+    "producer_hidden_expected_assets_excluded": true,
+    "source_benchmark_mode": "acceptance_subset",
+    "source_benchmark_status": "unscored",
+    "benchmark_acceptance_claim_created": false,
+    "state_sequence": [
+      "automatic_pass",
+      "automatic_fail",
+      "automatic_fail",
+      "missing_authoritative_information",
+      "extraction_or_tool_failure"
+    ],
+    "finding_code_sequence": [
+      [],
+      [
+        "DRAWING_REVISION_MISMATCH"
+      ],
+      [
+        "BOM_EQUIPMENT_DRAWING_REFERENCE_MISSING"
+      ],
+      [
+        "EQUIPMENT_DATASHEET_AUTHORITY_MISSING"
+      ],
+      [
+        "SOURCE_FILE_MISSING"
+      ]
+    ],
+    "reports": {
+      "terminal_json": {
+        "path": "runs/p51-acceptance-a/terminal_demo_report.json",
+        "byte_count": 22698,
+        "sha256": "8bbfefe90fb9b8e940537b0a78a9b6c1e89ae7c2b3a6206d5ac7eceb0493a29a"
+      },
+      "terminal_markdown": {
+        "path": "runs/p51-acceptance-a/terminal_demo_report.md",
+        "byte_count": 7531,
+        "sha256": "95e68e552ee7dae4a0fcb462286d7fcc8f799b9f94ba73706bb30d168869a1f2"
+      },
+      "benchmark_json": {
+        "path": "runs/p51-acceptance-a/audit_evidence/benchmark_report.json",
+        "byte_count": 21239,
+        "sha256": "0fe8880f8f08a17dfc9299eb71fa46622596479db979c1dd6d803ea1ac6707e2"
+      },
+      "benchmark_markdown": {
+        "path": "runs/p51-acceptance-a/audit_evidence/benchmark_report.md",
+        "byte_count": 1300,
+        "sha256": "605638baa70e554a4091c0db9b1545b82dbf932a1f6b400118dade05a72418eb"
+      }
+    }
+  },
+  "verification": {
+    "focused_terminal_and_development_benchmark_tests": "9/9 passed at runs/tp51d",
+    "final_focused_governance_authoring_terminal_and_benchmark_tests": "45/45 passed at runs/tp51e",
+    "protected_safe_full_regression": "358 passed, 1 expected Windows skip at 88.01% coverage using runs/fp51b",
+    "repository_validation": "5/5 passed",
+    "ruff": "passed",
+    "normal_ai_governance": "passed with AIR-003 and pending D-122 reported",
+    "strict_release_ready_governance": "expected refusal with AIR-003 and pending D-122",
+    "frozen_v0_2_baseline": "9/9 passed at runs/bp51a with evidence at runs/vp51a",
+    "portfolio_demo": "2/2 passed at runs/dp51a"
+  },
+  "review_loop": {
+    "public_command_environment_defect_found": true,
+    "human_readable_evidence_parity_defect_found": true,
+    "defects_corrected_before_acceptance_run": 2,
+    "corrective_record": "IMP-041"
+  },
+  "claim_boundary": {
+    "development_and_synthetic_only": true,
+    "engineering_signoff_claim": false,
+    "real_world_accuracy_claim": false,
+    "release_claim": false,
+    "independent_external_assurance_claim": false,
+    "iso_iec_42001_conformity_claim": false,
+    "certification_claim": false
+  },
+  "next_gate": {
+    "decision_id": "D-122",
+    "status": "proposed_owner_review",
+    "definition": "docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md"
+  }
+}

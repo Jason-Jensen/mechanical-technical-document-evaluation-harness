@@ -1461,12 +1461,14 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "D-120 completes one controlled eight-attempt batch, independent raw verification, and separate protected comparison with exact frozen identities. Authoring-control and governance tests pass 36/36 locally; protected-safe full regression passes 354 with one expected Windows skip at 88.02% coverage. Repository validation 5/5, Ruff, normal governance, the four-output sentinel, development benchmark 22/22, frozen baseline 9/9, and demo 2/2 pass. Both hosted Linux validation jobs pass on PR #73.",
+      "current_result": "P5.1 final local verification passes 45/45 focused governance, authoring-control, terminal-demo, and development-benchmark tests. Protected-safe full regression passes 358 with one expected Windows skip at 88.01% coverage. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. Strict governance correctly retains AIR-003 and proposed D-122.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
         "src/mech_eval_harness/ai_governance.py",
         "tests/test_ai_governance.py",
+        "tests/test_package_assurance_terminal_demo.py",
+        "tests/test_package_development_benchmark.py",
         ".github/workflows/ci.yml"
       ]
     },
@@ -1475,7 +1477,7 @@
       "objective": "Maintain reproducible evidence for every accepted material claim.",
       "measure": "Accepted claims with traceable and reproducible evidence.",
       "target": "100 percent",
-      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence and D-117 remains consumed fail-closed evidence. D-120 completed one eight-attempt official batch with complete publication, independently reproduced raw evidence, and separate protected comparison. The exact family achieved 8/8 state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, and zero clean-package false positives. Broader real-world and release claims remain excluded.",
+      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 then demonstrates the accepted workflow on five fixed development and synthetic cases: 5/5 cases, 10/10 audits, 40/40 outputs, exact repetitions, and exact frozen oracles. Proposed D-122 remains an owner-review gate; client, real-world, engineering-correctness, and release claims remain excluded.",
       "status": "met",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1487,6 +1489,9 @@
         "docs/package_assurance/p4_2_benchmark_authoring_corrective_action_review_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
+        "docs/package_assurance/p5_1_terminal_demo_definition_v0.3.0.md",
+        "docs/package_assurance/p5_1_terminal_demo_review_v0.3.0.md",
+        "docs/package_assurance/p5_1_terminal_demo_result_evidence_v0.3.0.json",
         "docs/quality/improvement_register.md"
       ]
     },
@@ -1512,7 +1517,7 @@
       "objective": "Convert material failures and corrections into preventive controls and proof.",
       "measure": "Open improvement items with prevention and repeatable proof.",
       "target": "Every material issue recorded; closure only after proof.",
-      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 then achieved 8/8 exact state and finding-set agreement, 7/7 expected-finding detection, zero false negatives, zero clean-package false positives, and exact pre/post identity. D-121 accepts the bounded result, closes NC-002, and moves AIR-008 and AIR-011 to controlled monitoring. AIR-003 remains the qualified-human and real-world release hold.",
+      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. During P5.1, the review loop found and corrected a nonworking public Python command and missing evidence parity between Markdown and JSON before acceptance. IMP-041 now requires exact public-command execution and terminal/JSON/Markdown evidence review. AIR-003 remains the qualified-human and real-world release hold.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1652,7 +1657,9 @@
       "AIR-003"
     ],
     "hold_nonconformity_ids": [],
-    "pending_decision_ids": [],
+    "pending_decision_ids": [
+      "D-122"
+    ],
     "human_decision_required": true
   }
 }

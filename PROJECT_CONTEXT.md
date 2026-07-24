@@ -2,7 +2,7 @@
 
 **Updated:** 2026-07-24
 **Repository:** `C:\Projects\mechanical-technical-document-evaluation-harness`
-**Current branch:** `codex/p4.2-new-external-family-official-execution`
+**Current branch:** `codex/p5.1-terminal-first-demonstration`
 
 ## Executive Summary
 
@@ -30,8 +30,8 @@ Do not rewrite this kernel or alter its protected evidence without an approved i
 ## Active Work
 
 - **Release:** v0.3.0 Package Assurance Pilot
-- **Active WBS:** P4.2 D-121 acceptance and P5.1 transition
-- **Status:** D-120 is accepted and permanently consumed. One eight-attempt official batch published 32/32 outputs; independent raw verification passed 12/12 control groups and 1,715 checks; protected comparison passed 8/8 exact states and finding sets with 7/7 expected findings, zero false negatives, and zero clean-package false positives. D-121 accepts the exact-family result, closes `NC-002`, moves `AIR-008` and `AIR-011` to controlled monitoring, and authorizes P5.1. `AIR-003` remains the sole release hold
+- **Active WBS:** P5.1 terminal-first demonstration result review
+- **Status:** P5.1 is technically complete at implementation commit `8a40f80`. The fixed demonstration passed 5/5 cases, 10/10 audits, 40/40 outputs, exact repeatability, and exact frozen oracles using development and synthetic evidence only. Proposed D-122 awaits owner review before P5.2 may begin. `AIR-003` remains the sole release hold
 - **Implementation state:** Eight ordered gates and eleven ordered relationship checks feed the canonical result and report views through one bounded `audit-package` command. P2.3 is complete for that exact scope; quantity, part/material, BOM-item/drawing, equipment/specification, datasheet-revision, and controlled technical-value reconciliation are excluded from v0.3.0 claims
 
 The highest-level internal project controls are
@@ -623,17 +623,18 @@ Files under `docs/archive/` and dated modernization records are historical prove
 
 ## Current Authorized Action
 
-PR #72 is integrated at exact `main` `22ed0a5`. D-120 is accepted, permanently
-consumed, and complete on
-`codex/p4.2-new-external-family-official-execution`. The exact-family result,
-independent raw verification, and protected comparison all pass. D-121 is
-accepted and P5.1 is authorized after PR #73 integration.
+PR #73 is integrated at exact `main`
+`87c2283efd4756673fcf5c415ca5edbf98ecaf3d`. D-121 is accepted and P5.1
+is implemented on `codex/p5.1-terminal-first-demonstration`. The acceptance
+run passed 5/5 fixed cases, 10/10 audits, 40/40 outputs, exact repeated
+publication, and exact frozen oracles. Proposed D-122 is the current owner
+review gate. P5.2 is not authorized until that decision is accepted.
 
 Do not access or import the isolated family, raw evidence, protected targets,
 or expected values; repair, rerun, or reuse a consumed family; tune evaluator
-behavior; begin P4.3 or qualified-human/real-world execution; or make a
-release, engineering-correctness, or broader performance claim. P5.1 is
-limited to approved development and synthetic evidence.
+behavior; begin P4.3, P5.2, qualified-human/real-world execution, or client-data
+intake; or make a release, engineering-correctness, or broader performance
+claim. P5.1 remains limited to approved development and synthetic evidence.
 
 Reusable lessons, prevention actions, and proof are controlled in
 `docs/quality/improvement_register.md`.

@@ -15,7 +15,7 @@ holds, and continual improvement mandatory above feature work and schedule.
 
 - **Released and frozen:** v0.2.0 at accepted commit `45336a2`, with 121 tests, baseline 9/9, demo 2/2, and an annotated release tag.
 - **Active release:** v0.3.0 Package Assurance Pilot, a structured Mechanical Package Consistency Audit.
-- **Current gate:** D-120 is accepted and permanently consumed. One eight-attempt official batch published 32/32 outputs; independent raw verification passed 12/12 control groups and 1,715 checks; protected comparison passed 8/8 exact states and finding sets with 7/7 expected findings, zero false negatives, and zero clean-package false positives. D-121 accepts that exact-family result, closes `NC-002`, moves `AIR-008` and `AIR-011` to controlled monitoring, and authorizes P5.1 terminal-first demonstration work. `AIR-003` remains the sole release hold.
+- **Current gate:** P5.1 is technically complete on branch `codex/p5.1-terminal-first-demonstration`. Its fixed five-case demonstration passed 5/5 cases, 10/10 audits, 40/40 outputs, exact repeated publication, and exact frozen oracles. Proposed D-122 is awaiting owner review before P5.2 may begin. `AIR-003` remains the sole release hold.
 - **AI governance:** D-115 adopts an internal ISO/IEC 42001-aligned and NIST-informed AI management system. It inventories three systems, thirteen risks, twenty controls, eight lifecycle gates, six objectives, two closed nonconformities, and an explicit held release state. This is not an ISO conformity or certification claim.
 - **Implementation boundary:** Eight ordered gates and eleven ordered relationship checks feed the canonical package result with fail-closed completeness, exact state precedence, declared-input fingerprints, schema validation, and immutable persistence. P2.3 is complete for this exact scope. Six unsupported authority/source claims are explicitly deferred and excluded from v0.3.0 release claims.
 
@@ -43,6 +43,25 @@ The controlling P2.3 closeout is the [completion and claim boundary](docs/packag
 
 P4.1 revision `P4.1-DEV-1` generates 22 development scenarios from the accepted clean pump-skid baseline and runs each twice through the real four-output audit. The exact-commit acceptance run at implementation `4cf9fe8` passed 22/22 scenarios and covered all eight gate failures and all eleven relationship-check failures with exact normalized output hashes. Full regression passes 319 tests with one expected Windows skip at 88.57% coverage; validation 5/5, Ruff, frozen baseline 9/9, demo 2/2, and both hosted Linux CI jobs also pass. D-109 accepts the bounded claim that four states have genuine full-package scenarios while two states have router/exit coverage only. The [D-117 result review](docs/package_assurance/p4_2_external_benchmark_d117_result_review_v0.3.0.md), [D-118 corrective-action review](docs/package_assurance/p4_2_benchmark_authoring_corrective_action_review_v0.3.0.md), accepted [D-119 preparation review](docs/package_assurance/p4_2_new_external_family_preparation_review_v0.3.0.md), [D-120 execution gate](docs/package_assurance/p4_2_new_external_family_execution_gate_v0.3.0.md), and accepted [D-121 transition gate](docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md) preserve the benchmark history and authorize the bounded P5.1 demonstration.
 
+## Try the package assurance demo
+
+From the repository root, use the repository virtual environment and a new
+output directory:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\run_package_assurance_terminal_demo.py --output "runs/p51-demo-$((Get-Date).ToString('yyyyMMdd-HHmmssfff'))"
+```
+
+The command runs one clean package and four controlled synthetic faults twice.
+It prints the release state, hold status, findings, evidence, and repeatability,
+then preserves the terminal report and all four audit outputs. The output
+directory must not already exist.
+
+This is a development and synthetic demonstration. It is not a client-package
+review, engineering sign-off, real-world accuracy claim, or release decision.
+See the [P5.1 result review](docs/package_assurance/p5_1_terminal_demo_review_v0.3.0.md)
+and [proposed D-122 gate](docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md).
+
 ## Current MVP
 
 The repository currently provides:
@@ -57,7 +76,8 @@ The repository currently provides:
 - a reproducible harness-verification baseline;
 - a machine-validated AI management, risk, control, audit, and release-hold system;
 - a command-line interface;
-- 121 automated tests;
+- 358 passing active regression tests with one expected Windows skip, while
+  the frozen v0.2.0 baseline retains its original 121 tests;
 - GitHub Actions CI on pushes and pull requests.
 
 The harness does not call an AI model. Candidate artifacts may be produced by a human, script, model, or agent outside the harness and then submitted for evaluation.
