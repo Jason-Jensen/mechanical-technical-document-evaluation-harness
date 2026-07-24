@@ -2,7 +2,7 @@
   "schema_version": "0.3.0",
   "evidence_id": "P5.1-TERMINAL-DEMO-RESULT",
   "recorded_date": "2026-07-24",
-  "status": "complete_owner_review_required",
+  "status": "accepted",
   "authority": {
     "decision_id": "D-121",
     "status": "accepted_and_implemented",
@@ -108,8 +108,8 @@
     "protected_safe_full_regression": "358 passed, 1 expected Windows skip at 88.01% coverage using runs/fp51b",
     "repository_validation": "5/5 passed",
     "ruff": "passed",
-    "normal_ai_governance": "passed with AIR-003 and pending D-122 reported",
-    "strict_release_ready_governance": "expected refusal with AIR-003 and pending D-122",
+    "normal_ai_governance": "P5.1 pre-acceptance run passed with AIR-003 and pending D-122 reported",
+    "strict_release_ready_governance": "P5.1 pre-acceptance run correctly refused release with AIR-003 and pending D-122",
     "frozen_v0_2_baseline": "9/9 passed at runs/bp51a with evidence at runs/vp51a",
     "portfolio_demo": "2/2 passed at runs/dp51a"
   },
@@ -130,7 +130,8 @@
   },
   "next_gate": {
     "decision_id": "D-122",
-    "status": "proposed_owner_review",
-    "definition": "docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md"
+    "status": "accepted_2026-07-24",
+    "definition": "docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md",
+    "authorized_transition": "P5.2 bounded service-offer and controlled pilot-entry definition only"
   }
 }

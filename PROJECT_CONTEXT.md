@@ -2,7 +2,7 @@
 
 **Updated:** 2026-07-24
 **Repository:** `C:\Projects\mechanical-technical-document-evaluation-harness`
-**Current branch:** `codex/p5.1-terminal-first-demonstration`
+**Current branch:** `codex/p5.2-bounded-service-offer-definition`
 
 ## Executive Summary
 
@@ -30,8 +30,8 @@ Do not rewrite this kernel or alter its protected evidence without an approved i
 ## Active Work
 
 - **Release:** v0.3.0 Package Assurance Pilot
-- **Active WBS:** P5.1 terminal-first demonstration result review
-- **Status:** P5.1 is technically complete at implementation commit `8a40f80`. The fixed demonstration passed 5/5 cases, 10/10 audits, 40/40 outputs, exact repeatability, and exact frozen oracles using development and synthetic evidence only. Proposed D-122 awaits owner review before P5.2 may begin. `AIR-003` remains the sole release hold
+- **Active WBS:** P5.2 bounded service-offer and controlled pilot-entry definition
+- **Status:** P5.1 is integrated through PR #74 at exact `main` `c400224`, and D-122 is accepted. P5.2 defines the service boundary, pilot-entry checklist, client/provider responsibilities, professional-practice and data/security prerequisites, qualified-human authority, pricing hypothesis, stop conditions, and correction-driven improvement loop. Proposed D-123 awaits owner review. `AIR-003` remains the sole release hold
 - **Implementation state:** Eight ordered gates and eleven ordered relationship checks feed the canonical result and report views through one bounded `audit-package` command. P2.3 is complete for that exact scope; quantity, part/material, BOM-item/drawing, equipment/specification, datasheet-revision, and controlled technical-value reconciliation are excluded from v0.3.0 claims
 
 The highest-level internal project controls are
@@ -582,6 +582,24 @@ exact frozen synthetic family only. D-121 accepts the result, closes `NC-002`,
 moves `AIR-008` and `AIR-011` to controlled monitoring, keeps `AIR-003` as the
 sole release hold, and authorizes P5.1 terminal-demonstration work before P4.3.
 
+PR #74 integrated P5.1 at exact `main` `c400224`. D-122 then accepted the
+development/synthetic demonstration and authorized P5.2 definition. The P5.2
+service offer is limited to one small structured package, the accepted eight
+gates and eleven checks, four evidence outputs, a client-designated qualified
+reviewer, and no engineering sign-off. Its controlled intake checklist blocks
+artifact access until professional-practice, rights, confidentiality, privacy,
+security, incident, retention, and deletion prerequisites are evidenced.
+
+The internal pricing hypothesis is CAD 1,500 for one package, including
+preflight, one original audit, one corrected-package re-audit, four outputs,
+and a findings walkthrough. It is reviewed after three pilots and is not a
+public quote. Client corrections enter a controlled improvement loop; original
+results remain immutable, possible high-severity false negatives stop work,
+and product changes require rights-safe synthetic reproduction and regression
+proof. Proposed D-123 would authorize provider readiness and non-confidential
+qualification of one possible pilot only. Client artifact transfer and
+real-world execution remain separately gated.
+
 ## Intended Outcome
 
 The pilot audits structured relationships among:
@@ -623,18 +641,17 @@ Files under `docs/archive/` and dated modernization records are historical prove
 
 ## Current Authorized Action
 
-PR #73 is integrated at exact `main`
-`87c2283efd4756673fcf5c415ca5edbf98ecaf3d`. D-121 is accepted and P5.1
-is implemented on `codex/p5.1-terminal-first-demonstration`. The acceptance
-run passed 5/5 fixed cases, 10/10 audits, 40/40 outputs, exact repeated
-publication, and exact frozen oracles. Proposed D-122 is the current owner
-review gate. P5.2 is not authorized until that decision is accepted.
+PR #74 is integrated at exact `main` `c400224`. D-122 is accepted, and P5.2
+definition is complete on `codex/p5.2-bounded-service-offer-definition`.
+Proposed D-123 is the current owner-review gate.
 
 Do not access or import the isolated family, raw evidence, protected targets,
 or expected values; repair, rerun, or reuse a consumed family; tune evaluator
-behavior; begin P4.3, P5.2, qualified-human/real-world execution, or client-data
-intake; or make a release, engineering-correctness, or broader performance
-claim. P5.1 remains limited to approved development and synthetic evidence.
+behavior; begin P4.3, client artifact intake, real-world execution, public
+service delivery, or release; or make an engineering-correctness or broader
+performance claim. D-123 must be accepted before provider-readiness or
+candidate-pilot qualification begins, and a later exact gate is required
+before any client artifact is transferred or run.
 
 Reusable lessons, prevention actions, and proof are controlled in
 `docs/quality/improvement_register.md`.

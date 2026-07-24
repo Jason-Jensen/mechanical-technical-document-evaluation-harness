@@ -1,0 +1,149 @@
+{
+  "schema_version": "0.3.0",
+  "evidence_id": "P5.2-SERVICE-DEFINITION",
+  "recorded_date": "2026-07-24",
+  "status": "complete_owner_review_required",
+  "authority": {
+    "decision_id": "D-122",
+    "status": "accepted",
+    "owner_instruction_date": "2026-07-24"
+  },
+  "repository": {
+    "integrated_main_commit": "c400224",
+    "branch": "codex/p5.2-bounded-service-offer-definition"
+  },
+  "defined_artifacts": [
+    "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
+    "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+    "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md"
+  ],
+  "service_boundary": {
+    "one_package": true,
+    "structured_json_csv_only": true,
+    "accepted_gate_count": 8,
+    "accepted_relationship_check_count": 11,
+    "client_artifact_access_authorized": false,
+    "real_world_execution_authorized": false,
+    "engineering_signoff": false,
+    "pdf_or_cad_content_extraction": false,
+    "api_database_frontend_or_saas": false,
+    "generative_ai_on_client_artifacts": false
+  },
+  "required_controls": {
+    "professional_practice_classification": true,
+    "rights_and_data_authorization": true,
+    "named_client_package_owner": true,
+    "named_client_qualified_reviewer": true,
+    "signed_scope_and_confidentiality_terms": true,
+    "encrypted_transfer_and_storage": true,
+    "least_privilege_access": true,
+    "incident_and_deletion_process": true,
+    "pinned_evaluator_and_environment": true,
+    "immutable_results_and_correction_history": true
+  },
+  "commercial_hypothesis_cad": {
+    "preflight_fee": 350,
+    "preflight_credited_if_accepted": true,
+    "fixed_pilot_total": 1500,
+    "additional_hourly_rate": 225,
+    "standard_business_days_after_complete_intake": 5,
+    "rush_service_offered": false,
+    "pricing_review_after_completed_pilots": 3,
+    "status": "internal_hypothesis_not_public_quote"
+  },
+  "improvement_loop": {
+    "preserve_original_results": true,
+    "record_every_client_correction": true,
+    "stop_on_possible_high_severity_false_negative": true,
+    "direct_tuning_on_client_content_prohibited": true,
+    "synthetic_reproduction_before_rule_change": true,
+    "prevention_control_and_regression_proof_required": true
+  },
+  "public_research_inputs": [
+    {
+      "topic": "professional practice and permit boundary",
+      "url": "https://www.apega.ca/enforcement/rights"
+    },
+    {
+      "topic": "corporate permit to practice",
+      "url": "https://www.apega.ca/apply/permit-to-practice/"
+    },
+    {
+      "topic": "outsourced professional work responsibility",
+      "url": "https://www.apega.ca/about-apega/publications/standards-guidelines/relying-on-the-work-of-others-and-outsourcing"
+    },
+    {
+      "topic": "Alberta private-sector privacy",
+      "url": "https://oipc.ab.ca/resource/pipa-on-a-page/"
+    },
+    {
+      "topic": "Canadian small-organization cyber controls",
+      "url": "https://www.cyber.gc.ca/en/guidance/baseline-cyber-security-controls-small-and-medium-organizations"
+    },
+    {
+      "topic": "Alberta consulting rate context",
+      "url": "https://cea.ca/advocacy-publications/index.html"
+    },
+    {
+      "topic": "2026 Canadian consulting rate context",
+      "url": "https://acec-bc.ca/2026_acec-bc_fee-guideline_final_web_v1/"
+    }
+  ],
+  "verification": {
+    "focused_governance_tests": {
+      "passed": 22,
+      "failed": 0
+    },
+    "protected_safe_full_regression": {
+      "passed": 364,
+      "failed": 0,
+      "skipped": 1
+    },
+    "repository_validation": {
+      "passed": 5,
+      "failed": 0
+    },
+    "ruff": "passed",
+    "frozen_v0_2_baseline": {
+      "passed": 9,
+      "failed": 0,
+      "evidence_dir": "runs/p52-baseline-evidence"
+    },
+    "portfolio_demo": {
+      "passed": 2,
+      "failed": 0,
+      "report_path": "runs/p52-portfolio-demo-report.md"
+    },
+    "normal_governance": "passed_release_held",
+    "strict_release_ready_governance": "blocked_as_required",
+    "hold_risk_ids": [
+      "AIR-003"
+    ],
+    "pending_decision_ids": [
+      "D-123"
+    ]
+  },
+  "controlling_gantt": {
+    "path": "gantt.xlsx",
+    "sha256": "0fe22465dd232cb9c6be0e0cfa0b64a54b9429828e3895e7d3032a652fc780b0",
+    "bytes": 335072,
+    "worksheet_count": 18,
+    "formula_error_count": 0,
+    "reopened_after_export": true,
+    "affected_sheets_visually_reviewed": true
+  },
+  "next_gate": {
+    "decision_id": "D-123",
+    "status": "proposed_owner_review",
+    "authorized_if_accepted": "provider readiness and one candidate pilot qualification without client artifact transfer or execution"
+  },
+  "release_state": {
+    "release_authorized": false,
+    "hold_risk_ids": [
+      "AIR-003"
+    ],
+    "pending_decision_ids": [
+      "D-123"
+    ]
+  }
+}

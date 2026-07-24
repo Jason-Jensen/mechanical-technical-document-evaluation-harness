@@ -340,7 +340,8 @@
       "evidence_refs": [
         "docs/governance/ai_management_system_policy_v0.3.0.md",
         "docs/governance/ai_impact_assessment_v0.3.0.md",
-        "docs/package_assurance/workflow_contract_v0.3.0.md"
+        "docs/package_assurance/workflow_contract_v0.3.0.md",
+        "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md"
       ]
     },
     {
@@ -425,7 +426,9 @@
         "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
         "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
-        "docs/governance/internal_audit_2026-07-22.md"
+        "docs/governance/internal_audit_2026-07-22.md",
+        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md",
+        "docs/package_assurance/p5_2_service_definition_evidence_v0.3.0.json"
       ]
     },
     {
@@ -494,7 +497,9 @@
       "review_trigger": "New data class, client material, personal data, restricted source, or external service.",
       "evidence_refs": [
         "docs/governance/ai_management_system_policy_v0.3.0.md",
-        "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md"
+        "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
       ]
     },
     {
@@ -529,7 +534,8 @@
       "review_trigger": "Credential use, external action, new tool permission, hosted execution, or security event.",
       "evidence_refs": [
         "AGENTS.md",
-        "docs/governance/ai_management_system_policy_v0.3.0.md"
+        "docs/governance/ai_management_system_policy_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
       ]
     },
     {
@@ -644,7 +650,9 @@
       "review_trigger": "Any output, interface, report, or claim that obscures the human approval boundary.",
       "evidence_refs": [
         "docs/governance/ai_management_system_policy_v0.3.0.md",
-        "README.md"
+        "README.md",
+        "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
       ]
     },
     {
@@ -806,7 +814,8 @@
       "review_trigger": "External pilot, new affected group, prioritization model, user-interface change, or stakeholder complaint.",
       "evidence_refs": [
         "docs/governance/ai_impact_assessment_v0.3.0.md",
-        "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md"
+        "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md"
       ]
     }
   ],
@@ -968,7 +977,9 @@
       "evidence_refs": [
         "docs/governance/ai_management_system_policy_v0.3.0.md",
         "README.md",
-        "AGENTS.md"
+        "AGENTS.md",
+        "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
       ]
     },
     {
@@ -1014,7 +1025,8 @@
       "failure_action": "stop_work",
       "evidence_refs": [
         "docs/governance/ai_management_system_policy_v0.3.0.md",
-        "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md"
+        "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
       ]
     },
     {
@@ -1036,7 +1048,8 @@
       "failure_action": "stop_work",
       "evidence_refs": [
         "AGENTS.md",
-        "docs/governance/ai_management_system_policy_v0.3.0.md"
+        "docs/governance/ai_management_system_policy_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
       ]
     },
     {
@@ -1121,7 +1134,9 @@
       "evidence_refs": [
         "README.md",
         "docs/package_assurance/p4_2_external_first_run_result_review_v0.3.0.md",
-        "docs/governance/ai_management_system_policy_v0.3.0.md"
+        "docs/governance/ai_management_system_policy_v0.3.0.md",
+        "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
+        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md"
       ]
     },
     {
@@ -1198,7 +1213,8 @@
       "evidence_refs": [
         "docs/quality/improvement_register.md",
         "docs/governance/ai_quality_control_manual_v0.3.0.md",
-        "docs/package_assurance/p4_2_external_first_run_result_review_v0.3.0.md"
+        "docs/package_assurance/p4_2_external_first_run_result_review_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
       ]
     },
     {
@@ -1270,7 +1286,8 @@
       "evidence_refs": [
         "docs/governance/management_review_2026-07-22.md",
         "docs/quality/improvement_register.md",
-        "gantt.xlsx"
+        "gantt.xlsx",
+        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md"
       ]
     },
     {
@@ -1461,7 +1478,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "P5.1 final local verification passes 45/45 focused governance, authoring-control, terminal-demo, and development-benchmark tests. PR #74 initial revision 9ff1a38 passes 2/2 hosted Linux CI jobs. Protected-safe full regression passes 358 with one expected Windows skip at 88.01% coverage. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. Strict governance correctly retains AIR-003 and proposed D-122.",
+      "current_result": "P5.1 final local verification passes 45/45 focused governance, authoring-control, terminal-demo, and development-benchmark tests, and PR #74 passes 2/2 hosted Linux CI jobs. P5.2 definition closeout passes 22/22 focused governance tests and 364 protected-safe regression tests with one expected Windows skip. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. Strict governance correctly retains AIR-003 and proposed D-123.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1477,7 +1494,7 @@
       "objective": "Maintain reproducible evidence for every accepted material claim.",
       "measure": "Accepted claims with traceable and reproducible evidence.",
       "target": "100 percent",
-      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 then demonstrates the accepted workflow on five fixed development and synthetic cases: 5/5 cases, 10/10 audits, 40/40 outputs, exact repetitions, and exact frozen oracles. Proposed D-122 remains an owner-review gate; client, real-world, engineering-correctness, and release claims remain excluded.",
+      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 demonstrates the accepted workflow on five fixed development and synthetic cases: 5/5 cases, 10/10 audits, 40/40 outputs, exact repetitions, and exact frozen oracles. D-122 accepts that demonstration and authorizes P5.2 definition. P5.2 defines but does not authorize the client service or artifact intake. Proposed D-123 remains an owner-review gate; client artifacts, real-world execution, engineering-correctness, and release claims remain excluded.",
       "status": "met",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1492,6 +1509,9 @@
         "docs/package_assurance/p5_1_terminal_demo_definition_v0.3.0.md",
         "docs/package_assurance/p5_1_terminal_demo_review_v0.3.0.md",
         "docs/package_assurance/p5_1_terminal_demo_result_evidence_v0.3.0.json",
+        "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_2_service_definition_evidence_v0.3.0.json",
         "docs/quality/improvement_register.md"
       ]
     },
@@ -1517,7 +1537,7 @@
       "objective": "Convert material failures and corrections into preventive controls and proof.",
       "measure": "Open improvement items with prevention and repeatable proof.",
       "target": "Every material issue recorded; closure only after proof.",
-      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. During P5.1, the review loop found and corrected a nonworking public Python command and missing evidence parity between Markdown and JSON before acceptance. IMP-041 now requires exact public-command execution and terminal/JSON/Markdown evidence review. AIR-003 remains the qualified-human and real-world release hold.",
+      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. During P5.1, the review loop found and corrected a nonworking public Python command and missing evidence parity between Markdown and JSON before acceptance. IMP-041 preserves those controls. P5.2 adds IMP-042: client readiness, correction classification, immutable original results, high-severity false-negative stops, and rights-safe synthetic reproduction before product changes. AIR-003 remains the qualified-human and real-world release hold.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1647,6 +1667,12 @@
     "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
     "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
     "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
+    "docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md",
+    "docs/package_assurance/p5_1_terminal_demo_result_evidence_v0.3.0.json",
+    "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
+    "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+    "docs/package_assurance/p5_2_service_definition_evidence_v0.3.0.json",
+    "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md",
     "scripts/run_benchmark_authoring_control_proof.py",
     "scripts/run_package_assurance_publication_sentinel.py"
   ],
@@ -1658,7 +1684,7 @@
     ],
     "hold_nonconformity_ids": [],
     "pending_decision_ids": [
-      "D-122"
+      "D-123"
     ],
     "human_decision_required": true
   }
