@@ -159,8 +159,8 @@
     "portfolio_demo": "2/2 passed",
     "controlling_gantt": {
       "path": "gantt.xlsx",
-      "sha256": "aea98c187c76110fc9efec2d27c09e8dea40c4ffe77a99dde759fdaf6d8393ab",
-      "byte_count": 330050,
+      "sha256": "e26acdc305a5722fdabc125ca8ea4f4f978b68d312a7ddbda31f3033df659a7d",
+      "byte_count": 330063,
       "formula_error_matches": 0,
       "render_review": "18/18 sheets and seven final focus views inspected"
     },
@@ -185,7 +185,7 @@
       "runs/t120i",
       "runs/t120j"
     ],
-    "hosted_current_branch": "pending pull request"
+    "hosted_current_branch": "PR #73 passed 2/2 validation jobs"
   },
   "claim_boundary": {
     "exact_frozen_family_benchmark_evidence": true,

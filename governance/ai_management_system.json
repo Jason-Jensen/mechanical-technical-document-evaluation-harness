@@ -1461,7 +1461,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "D-120 completes one controlled eight-attempt batch, independent raw verification, and separate protected comparison with exact frozen identities. Authoring-control and governance tests pass 36/36 locally; protected-safe full regression passes 354 with one expected Windows skip at 88.02% coverage. Repository validation 5/5, Ruff, normal governance, the four-output sentinel, development benchmark 22/22, frozen baseline 9/9, and demo 2/2 pass. Both predecessor hosted Linux jobs pass on PR #72; current-branch hosted validation awaits its pull request.",
+      "current_result": "D-120 completes one controlled eight-attempt batch, independent raw verification, and separate protected comparison with exact frozen identities. Authoring-control and governance tests pass 36/36 locally; protected-safe full regression passes 354 with one expected Windows skip at 88.02% coverage. Repository validation 5/5, Ruff, normal governance, the four-output sentinel, development benchmark 22/22, frozen baseline 9/9, and demo 2/2 pass. Both hosted Linux validation jobs pass on PR #73.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [

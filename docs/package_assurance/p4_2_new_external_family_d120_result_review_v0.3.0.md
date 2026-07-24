@@ -151,7 +151,7 @@ The closeout revision passed:
 The controlling `gantt.xlsx` was reopened after export, returned zero formula
 error matches, and passed an 18-sheet plus seven-focus-view render review. Its
 SHA-256 is
-`aea98c187c76110fc9efec2d27c09e8dea40c4ffe77a99dde759fdaf6d8393ab`.
+`e26acdc305a5722fdabc125ca8ea4f4f978b68d312a7ddbda31f3033df659a7d`.
 
 One final governance-only replay rejected a schema-invalid objective status
 before acceptance and failed 22 tests at `runs/t120g`. The objective retained
@@ -166,9 +166,9 @@ and the affected combined focused set passed 36/36 at `runs/t120j`. The
 reviewer accessed no protected content; the workbook was separately reopened,
 formula-scanned, and visually reviewed by the primary closeout.
 
-The current branch's hosted validation remains pending its pull request. The
-D-120 exact-oracle batch itself is Windows-local and cannot be replayed in CI
-without violating the consumed one-shot and custody controls.
+Both hosted Linux validation jobs pass on PR #73. The D-120 exact-oracle batch
+itself is Windows-local and cannot be replayed in CI without violating the
+consumed one-shot and custody controls.
 
 ## Next Decision
 

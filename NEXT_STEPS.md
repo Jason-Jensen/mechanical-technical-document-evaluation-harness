@@ -34,7 +34,7 @@ D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence
 - **Objective:** Execute the exact frozen family once per package, preserve immutable raw evidence, verify it without oracle access, perform one separate protected comparison, and return a bounded owner decision.
 - **Definition of done:** One authorization is consumed; 8/8 attempts publish four outputs; raw evidence is frozen; independent raw verification and protected comparison pass or preserve immutable failure; governance and Gantt records agree; regression checks pass; and D-121 returns for owner review.
 
-Next action: review proposed D-121 after the closeout PR passes hosted checks. The recommendation is to accept the exact-family result, close `NC-002`, move `AIR-008` and `AIR-011` to controlled monitoring, keep `AIR-003` as the release hold, and begin P5.1 terminal-first demonstration work. P4.3, release, and broader claims remain held.
+Next action: review PR #73 and proposed D-121; both hosted validation jobs pass. The recommendation is to accept the exact-family result, close `NC-002`, move `AIR-008` and `AIR-011` to controlled monitoring, keep `AIR-003` as the release hold, and begin P5.1 terminal-first demonstration work. P4.3, release, and broader claims remain held.
 
 ## Delivery Sequence
 
