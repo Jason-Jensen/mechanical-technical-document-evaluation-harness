@@ -1524,7 +1524,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "P5.3 is integrated through PR #76 at exact main 04eb41b. D-125 is implemented at d4971f82e4cee6573e2fc534eef3929c8b0a2fab as the P5.4 local synthetic presentation adapter. Local P5.4 verification passes 6/6 focused tests, 15/15 integrated explorer/demo tests, 374 protected-safe regression tests with one expected Windows skip at 87.36 percent coverage, repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, portfolio demo 2/2, terminal package demo 5/5, and the publication sentinel. Strict governance correctly retains AIR-003 and blocked D-124. P5.4 hosted CI and owner review remain pending.",
+      "current_result": "P5.3 is integrated through PR #76 at exact main 04eb41b. D-125 is implemented at d4971f82e4cee6573e2fc534eef3929c8b0a2fab as the P5.4 local synthetic presentation adapter. Local P5.4 verification passes 6/6 focused tests, 15/15 integrated explorer/demo tests, 374 protected-safe regression tests with one expected Windows skip at 87.36 percent coverage, repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, portfolio demo 2/2, terminal package demo 5/5, and the publication sentinel. PR #77 revision a98d65e60b62b8c6172fcebc74da8f1e4a2093d9 passes 2/2 hosted Linux jobs in runs 30141190994 and 30141216565. Strict governance correctly retains AIR-003 and blocked D-124. P5.4 owner review remains pending.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [

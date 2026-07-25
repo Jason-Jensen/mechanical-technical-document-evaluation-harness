@@ -6,7 +6,7 @@
 
 **Authority:** D-125
 
-**Status:** Local verification passed; hosted CI and owner review pending
+**Status:** Local and hosted verification passed; owner review pending
 
 **Implementation:** `d4971f82e4cee6573e2fc534eef3929c8b0a2fab`
 
@@ -93,7 +93,7 @@ a general accessibility-conformance claim.
 | Desktop and mobile live review | Pass |
 | Protected-safe full regression | Pass |
 | Frozen baseline and demonstrations | Pass |
-| Hosted Linux CI | In progress |
+| Hosted Linux CI | Pass |
 | Owner acceptance | Pending |
 
 ## Verification
@@ -115,6 +115,9 @@ a general accessibility-conformance claim.
 - Frozen portfolio demonstration: 2/2 under `runs/d54e022946`.
 - P5.1 terminal demonstration: 5/5 cases, 10 audits, and 40 outputs under
   `runs/p54d022951`.
+- PR #77 revision `a98d65e60b62b8c6172fcebc74da8f1e4a2093d9`:
+  both hosted Linux `Validate and test` jobs passed in Actions runs
+  `30141190994` and `30141216565`.
 
 The first full replay is preserved at `runs/t54f022551`. It failed two new
 explorer tests because their pytest path repeated the long test name and
@@ -143,7 +146,7 @@ correction.
 
 ## Review Decision
 
-After hosted CI evidence is recorded, the owner may review proposed D-126:
+Hosted CI evidence is recorded. The owner may now review proposed D-126:
 
 > Accept P5.4 as an internal loopback-only synthetic demonstration and preserve
 > its fixed-scenario, registered-file, immutable-result, and human-authority

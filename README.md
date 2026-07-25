@@ -15,7 +15,7 @@ holds, and continual improvement mandatory above feature work and schedule.
 
 - **Released and frozen:** v0.2.0 at accepted commit `45336a2`, with 121 tests, baseline 9/9, demo 2/2, and an annotated release tag.
 - **Active release:** v0.3.0 Package Assurance Pilot, a structured Mechanical Package Consistency Audit.
-- **Current gate:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. The loopback-only local Audit Explorer is implemented at `d4971f8` and locally verified over the five accepted development and synthetic scenarios. D-126, hosted CI, and owner review remain pending. The provider remains `not_ready`; D-124 is blocked and `AIR-003` remains the sole release hold.
+- **Current gate:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. The loopback-only local Audit Explorer is implemented at `d4971f8` and passes local verification plus 2/2 hosted Linux jobs on PR #77. D-126 and owner review remain pending. The provider remains `not_ready`; D-124 is blocked and `AIR-003` remains the sole release hold.
 - **AI governance:** D-115 adopts an internal ISO/IEC 42001-aligned and NIST-informed AI management system. It inventories three systems, thirteen risks, twenty controls, eight lifecycle gates, six objectives, two closed nonconformities, and an explicit held release state. This is not an ISO conformity or certification claim.
 - **Implementation boundary:** Eight ordered gates and eleven ordered relationship checks feed the canonical package result with fail-closed completeness, exact state precedence, declared-input fingerprints, schema validation, and immutable persistence. P2.3 is complete for this exact scope. Six unsupported authority/source claims are explicitly deferred and excluded from v0.3.0 release claims.
 

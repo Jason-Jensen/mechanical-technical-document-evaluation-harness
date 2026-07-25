@@ -2,12 +2,13 @@
   "evidence_id": "P5.4-LOCAL-AUDIT-EXPLORER-1",
   "version": "0.3.0",
   "date": "2026-07-24",
-  "status": "local_verification_passed",
+  "status": "hosted_verification_passed_owner_review_pending",
   "authority_decision_id": "D-125",
   "proposed_acceptance_decision_id": "D-126",
   "branch": "codex/p5.4-local-audit-explorer",
   "base_commit": "04eb41b",
   "implementation_commit": "d4971f82e4cee6573e2fc534eef3929c8b0a2fab",
+  "review_handoff_commit": "a98d65e60b62b8c6172fcebc74da8f1e4a2093d9",
   "scope": {
     "scenario_count": 5,
     "scenario_source": "P5.1-TERMINAL-DEMO-1",
@@ -100,8 +101,16 @@
     "evaluator_semantics_changed": false,
     "qualified_human_boundary_visible": true
   },
+  "hosted_verification": {
+    "pull_request": 77,
+    "revision": "a98d65e60b62b8c6172fcebc74da8f1e4a2093d9",
+    "result": "2/2 Validate and test jobs passed",
+    "run_ids": [
+      30141190994,
+      30141216565
+    ]
+  },
   "pending_verification": [
-    "hosted Linux CI",
     "owner review"
   ],
   "review_status": {

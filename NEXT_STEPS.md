@@ -25,7 +25,7 @@ The detailed sequence, status, evidence, and next action are controlled in `gant
 - **P5.2:** Accepted and integrated. The service offer and hard pilot-entry checklist freeze input caps, deliverables, client/provider responsibilities, professional-practice and data/security prerequisites, qualified-human authority, pricing hypothesis, stop conditions, and a controlled client-correction loop.
 - **P5.3:** Provider-readiness assessment complete with mandatory holds. The synthetic custody rehearsal passes private-workspace, antivirus, scan, hash-parity, read-only-copy, and logical-deletion mechanics, but the provider remains `not_ready`. D-124 is defined and blocked.
 - **D-125:** Accepted on 2026-07-24. P5.4 may add one loopback-only local presentation adapter over exactly the five accepted P5.1 synthetic scenarios, without arbitrary package intake, client data, public hosting, or evaluator changes.
-- **P5.4:** Implementation `d4971f8` is locally verified and review ready. D-126 is proposed but not accepted; hosted Linux CI and owner review remain.
+- **P5.4:** Implementation `d4971f8` and review handoff `a98d65e` pass local verification and 2/2 hosted Linux jobs on PR #77. D-126 is proposed but not accepted; owner review remains.
 - **G0.1:** D-115 is integrated through PR #67 at exact `main` `540a1f6`. It adopts an internal AI management and quality-control system as the highest-level repository governance. The system is ISO/IEC 42001-aligned at a public-guidance level, NIST-informed, machine validated, and explicitly not a conformity or certification claim.
 - **Time tracking:** Waived prospectively; progress is gate- and evidence-based.
 
@@ -41,10 +41,10 @@ D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence
 - **WBS:** P5.4 local audit explorer
 - **Branch:** `codex/p5.4-local-audit-explorer`
 - **Objective:** Give the owner a useful local dashboard for running the accepted five synthetic scenarios and inspecting exact inputs, control outcomes, findings, and immutable outputs.
-- **Definition of done:** The loopback server, fixed scenario runner, stored-result dashboard, registered evidence browser, fail-closed file access, focused tests, desktop/mobile review, regression proof, governance update, hosted CI, and owner review are complete. Everything except hosted CI and owner review is now complete.
+- **Definition of done:** The loopback server, fixed scenario runner, stored-result dashboard, registered evidence browser, fail-closed file access, focused tests, desktop/mobile review, regression proof, governance update, hosted CI, and owner review are complete. Only owner review remains.
 
-Next action: publish the verified branch, record hosted Linux CI, then review
-one clean and one held scenario and decide proposed D-126. Any public synthetic
+Next action: review one clean and one held scenario and decide proposed D-126.
+Any public synthetic
 demonstration remains a separate later decision. Provider-readiness evidence and a
 non-confidential candidate are still required before D-124 can be offered for
 acceptance. Client contact, artifact intake, real-world execution, P4.3,
