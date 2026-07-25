@@ -1,0 +1,185 @@
+{
+  "schema_version": "0.3.0",
+  "evidence_id": "P5.3-PROVIDER-READINESS",
+  "recorded_date": "2026-07-24",
+  "status": "complete_with_mandatory_holds",
+  "authority": {
+    "decision_id": "D-123",
+    "status": "accepted",
+    "owner_instruction_date": "2026-07-24"
+  },
+  "repository": {
+    "integrated_main_commit": "323563c4ae241845126eb912380453a39d569865",
+    "branch": "codex/p5.3-provider-readiness",
+    "evaluator_behavior_changed": false,
+    "client_artifact_accessed": false,
+    "protected_artifact_accessed": false
+  },
+  "defined_artifacts": [
+    "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+    "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
+    "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md",
+    "scripts/run_pilot_custody_dry_run.py",
+    "tests/test_pilot_custody_dry_run.py"
+  ],
+  "provider_readiness": {
+    "overall_state": "not_ready",
+    "checks": {
+      "PE-01": "pass",
+      "PE-02": "clarification_required",
+      "PE-03": "clarification_required",
+      "PE-04": "clarification_required",
+      "PE-05": "clarification_required",
+      "PE-06": "clarification_required",
+      "PE-07": "fail",
+      "PE-08": "clarification_required",
+      "PE-09": "pass",
+      "PE-10": "pass"
+    }
+  },
+  "synthetic_custody_dry_run": {
+    "run_id": "CUSTODY-20260724T232827Z-90ef946d",
+    "status": "passed_with_holds",
+    "provider_readiness": "not_ready",
+    "client_or_protected_data_used": false,
+    "semantic_evaluator_execution": false,
+    "evidence": {
+      "summary_path": "runs/p53-pilot-custody-dry-run/CUSTODY-20260724T232827Z-90ef946d/custody_summary.json",
+      "summary_sha256": "1f7233fed269407e3470f893cf17d840725bae7ccec3aa0e2d55d22d333815d7",
+      "report_path": "runs/p53-pilot-custody-dry-run/CUSTODY-20260724T232827Z-90ef946d/custody_report.md",
+      "report_sha256": "73ecd56c0cfc9b1d4e7b5cb05c5ac6b37c0b67876679bb82e5807fd8a68cdf80"
+    },
+    "passed_controls": [
+      "external workspace outside Git",
+      "private Windows ACL",
+      "active Microsoft Defender protections",
+      "custom malware scan",
+      "incoming and read-only execution-copy hash parity",
+      "logical workspace deletion"
+    ],
+    "unproved_controls": [
+      "approved encrypted transfer",
+      "verified encryption at rest",
+      "encrypted backup and restoration",
+      "named incident process and exercise",
+      "physical or cryptographic erasure"
+    ]
+  },
+  "candidate_qualification": {
+    "candidate_id": "NOT-NOMINATED",
+    "non_confidential_screen_status": "not_started",
+    "qualified_reviewer_available": "not_established",
+    "artifact_request_authorized": false,
+    "semantic_execution_authorized": false
+  },
+  "mandatory_holds": [
+    "professional-practice classification",
+    "provider legal entity and business position",
+    "licence, Permit to Practice, and Responsible Member applicability",
+    "professional liability and cyber insurance",
+    "competently reviewed and signed agreement",
+    "named security, incident, custody, and backup owners",
+    "approved encrypted transfer and verified encrypted storage",
+    "tested backup, restoration, retention, and deletion",
+    "named candidate and qualified client reviewer",
+    "signed client rights and technical-fit records",
+    "final pinned execution revision"
+  ],
+  "public_control_sources": [
+    {
+      "topic": "right to practise",
+      "url": "https://www.apega.ca/enforcement/rights"
+    },
+    {
+      "topic": "Permit to Practice",
+      "url": "https://www.apega.ca/apply/permit-to-practice/"
+    },
+    {
+      "topic": "Responsible Member",
+      "url": "https://www.apega.ca/members/responsible-members"
+    },
+    {
+      "topic": "outsourcing and professional responsibility",
+      "url": "https://www.apega.ca/about-apega/publications/standards-guidelines/relying-on-the-work-of-others-and-outsourcing"
+    },
+    {
+      "topic": "Alberta private-sector privacy",
+      "url": "https://oipc.ab.ca/resource/pipa-on-a-page/"
+    },
+    {
+      "topic": "Alberta PIPA breach notification",
+      "url": "https://oipc.ab.ca/wp-content/uploads/2024/04/Guidance-for-Notifying-the-OIPC-about-a-Privacy-Breach-Under-PIPA-April-2024.pdf"
+    },
+    {
+      "topic": "baseline cybersecurity controls",
+      "url": "https://www.cyber.gc.ca/en/guidance/baseline-cyber-security-controls-small-and-medium-organizations"
+    },
+    {
+      "topic": "current cybersecurity hygiene",
+      "url": "https://www.cyber.gc.ca/en/guidance/cyber-security-hygiene-best-practices-your-organization-itsap10102"
+    }
+  ],
+  "verification": {
+    "focused_governance_and_custody_tests": {
+      "passed": 32,
+      "failed": 0
+    },
+    "focused_ruff": "passed",
+    "full_regression": {
+      "passed": 374,
+      "skipped": 1,
+      "failed": 0,
+      "basetemp": "runs/f53b"
+    },
+    "repository_validation": {
+      "passed": 5,
+      "failed": 0
+    },
+    "frozen_baseline": {
+      "passed": 9,
+      "failed": 0,
+      "evidence_dir": "runs/b53a",
+      "runs_root": "runs/b53r"
+    },
+    "portfolio_demo": {
+      "passed": 2,
+      "failed": 0,
+      "runs_dir": "runs/d53a",
+      "report_path": "runs/d53a-report.md"
+    },
+    "normal_governance": "passed_with_release_hold",
+    "strict_governance": "expected_failure_air_003_and_d_124",
+    "workbook_validation": {
+      "status": "passed",
+      "path": "gantt.xlsx",
+      "sheet_count": 18,
+      "formula_error_matches": 0,
+      "sha256": "d501bab2e51de9270f58ac00be05001bebba14c7c539d49852dc3e45ec7e9a48"
+    },
+    "hosted_linux_ci": {
+      "status": "passed",
+      "pull_request": 76,
+      "verified_commit": "a389fb1",
+      "workflow_runs": [
+        30135095964,
+        30135116552
+      ],
+      "jobs_passed": 2,
+      "jobs_failed": 0
+    }
+  },
+  "next_gate": {
+    "decision_id": "D-124",
+    "status": "blocked_not_ready",
+    "definition": "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md"
+  },
+  "release_state": {
+    "release_authorized": false,
+    "hold_risk_ids": [
+      "AIR-003"
+    ],
+    "pending_decision_ids": [
+      "D-124"
+    ]
+  }
+}

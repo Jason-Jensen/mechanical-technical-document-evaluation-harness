@@ -15,7 +15,7 @@ holds, and continual improvement mandatory above feature work and schedule.
 
 - **Released and frozen:** v0.2.0 at accepted commit `45336a2`, with 121 tests, baseline 9/9, demo 2/2, and an annotated release tag.
 - **Active release:** v0.3.0 Package Assurance Pilot, a structured Mechanical Package Consistency Audit.
-- **Current gate:** P5.1 is integrated through PR #74 at exact `main` `c400224`, and D-122 is accepted. P5.2 now defines the bounded service offer, hard pilot-entry checklist, data/security and human-review boundaries, pricing hypothesis, and correction-driven improvement loop. Proposed D-123 awaits owner review before any provider-readiness or candidate-pilot qualification work. `AIR-003` remains the sole release hold.
+- **Current gate:** D-123 is accepted and P5.2 is integrated through PR #75 at exact `main` `323563c`. P5.3 finds the provider `not_ready` for client intake: the synthetic custody rehearsal passed its local mechanics, but professional-practice, insurance, contract, named-owner, encrypted-transfer/storage, backup/restore, incident, deletion, candidate, and qualified-reviewer controls remain unresolved. D-124 is defined but blocked and not ready for acceptance. `AIR-003` remains the sole release hold.
 - **AI governance:** D-115 adopts an internal ISO/IEC 42001-aligned and NIST-informed AI management system. It inventories three systems, thirteen risks, twenty controls, eight lifecycle gates, six objectives, two closed nonconformities, and an explicit held release state. This is not an ISO conformity or certification claim.
 - **Implementation boundary:** Eight ordered gates and eleven ordered relationship checks feed the canonical package result with fail-closed completeness, exact state precedence, declared-input fingerprints, schema validation, and immutable persistence. P2.3 is complete for this exact scope. Six unsupported authority/source claims are explicitly deferred and excluded from v0.3.0 release claims.
 
@@ -62,9 +62,11 @@ review, engineering sign-off, real-world accuracy claim, or release decision.
 See the [P5.1 result review](docs/package_assurance/p5_1_terminal_demo_review_v0.3.0.md),
 accepted [D-122 gate](docs/package_assurance/p5_1_terminal_demo_acceptance_gate_v0.3.0.md),
 [bounded service offer](docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md),
-and [controlled pilot-entry checklist](docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md).
+[controlled pilot-entry checklist](docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md),
+and [provider-readiness assessment](docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md).
 The service remains an internal definition. Client contact, artifact intake,
-real-world execution, P4.3, and release are not authorized.
+real-world execution, P4.3, and release are not authorized; D-124 remains
+blocked until every documented provider and candidate control passes.
 
 ## Current MVP
 
@@ -80,7 +82,7 @@ The repository currently provides:
 - a reproducible harness-verification baseline;
 - a machine-validated AI management, risk, control, audit, and release-hold system;
 - a command-line interface;
-- 358 passing active regression tests with one expected Windows skip, while
+- 374 passing active regression tests with one expected Windows skip, while
   the frozen v0.2.0 baseline retains its original 121 tests;
 - GitHub Actions CI on pushes and pull requests.
 

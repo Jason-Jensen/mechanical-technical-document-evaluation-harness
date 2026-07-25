@@ -4,9 +4,9 @@
 
 **Date:** 2026-07-24
 
-**Status:** Defined for owner review; no client intake authorized
+**Status:** Accepted by D-123; provider not ready and no client intake authorized
 
-**Authority:** Accepted D-122
+**Authority:** Accepted D-123
 
 ## 1. Decision Rule
 

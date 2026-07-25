@@ -499,7 +499,9 @@
         "docs/governance/ai_management_system_policy_v0.3.0.md",
         "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md",
         "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
-        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md"
       ]
     },
     {
@@ -535,7 +537,9 @@
       "evidence_refs": [
         "AGENTS.md",
         "docs/governance/ai_management_system_policy_v0.3.0.md",
-        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json"
       ]
     },
     {
@@ -652,7 +656,9 @@
         "docs/governance/ai_management_system_policy_v0.3.0.md",
         "README.md",
         "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
-        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
+        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md"
       ]
     },
     {
@@ -740,7 +746,9 @@
         "docs/package_assurance/p4_2_new_external_family_d120_result_review_v0.3.0.md",
         "docs/package_assurance/p4_2_new_external_family_d120_result_evidence_v0.3.0.json",
         "docs/package_assurance/p4_2_d120_result_acceptance_and_transition_gate_v0.3.0.md",
-        "docs/governance/internal_audit_d117_benchmark_authoring_2026-07-23.md"
+        "docs/governance/internal_audit_d117_benchmark_authoring_2026-07-23.md",
+        "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md"
       ]
     },
     {
@@ -1026,7 +1034,9 @@
       "evidence_refs": [
         "docs/governance/ai_management_system_policy_v0.3.0.md",
         "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md",
-        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
+        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md"
       ]
     },
     {
@@ -1049,7 +1059,10 @@
       "evidence_refs": [
         "AGENTS.md",
         "docs/governance/ai_management_system_policy_v0.3.0.md",
-        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json",
+        "scripts/run_pilot_custody_dry_run.py"
       ]
     },
     {
@@ -1214,7 +1227,9 @@
         "docs/quality/improvement_register.md",
         "docs/governance/ai_quality_control_manual_v0.3.0.md",
         "docs/package_assurance/p4_2_external_first_run_result_review_v0.3.0.md",
-        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md"
       ]
     },
     {
@@ -1287,7 +1302,9 @@
         "docs/governance/management_review_2026-07-22.md",
         "docs/quality/improvement_register.md",
         "gantt.xlsx",
-        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md"
+        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md",
+        "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md"
       ]
     },
     {
@@ -1310,7 +1327,10 @@
       "failure_action": "hold_release",
       "evidence_refs": [
         "AGENTS.md",
-        "docs/governance/ai_quality_control_manual_v0.3.0.md"
+        "docs/governance/ai_quality_control_manual_v0.3.0.md",
+        "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
+        "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json",
+        "scripts/run_pilot_custody_dry_run.py"
       ]
     },
     {
@@ -1478,12 +1498,13 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "P5.1 final local verification passes 45/45 focused governance, authoring-control, terminal-demo, and development-benchmark tests, and PR #74 passes 2/2 hosted Linux CI jobs. P5.2 definition closeout passes 22/22 focused governance tests and 364 protected-safe regression tests with one expected Windows skip. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. PR #75 initial revision ad96a2a passes 2/2 hosted Linux CI jobs. Strict governance correctly retains AIR-003 and proposed D-123.",
+      "current_result": "P5.2 is integrated through PR #75 at exact main 323563c and D-123 is accepted. P5.3 closeout passes 32/32 focused governance and custody tests and 374 protected-safe regression tests with one expected Windows skip. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. PR #76 initial revision a389fb1 passes 2/2 hosted Linux CI jobs. Strict governance correctly retains AIR-003 and blocked D-124.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
         "src/mech_eval_harness/ai_governance.py",
         "tests/test_ai_governance.py",
+        "tests/test_pilot_custody_dry_run.py",
         "tests/test_package_assurance_terminal_demo.py",
         "tests/test_package_development_benchmark.py",
         ".github/workflows/ci.yml"
@@ -1494,7 +1515,7 @@
       "objective": "Maintain reproducible evidence for every accepted material claim.",
       "measure": "Accepted claims with traceable and reproducible evidence.",
       "target": "100 percent",
-      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 demonstrates the accepted workflow on five fixed development and synthetic cases: 5/5 cases, 10/10 audits, 40/40 outputs, exact repetitions, and exact frozen oracles. D-122 accepts that demonstration and authorizes P5.2 definition. P5.2 defines but does not authorize the client service or artifact intake. Proposed D-123 remains an owner-review gate; client artifacts, real-world execution, engineering-correctness, and release claims remain excluded.",
+      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 demonstrates the accepted workflow on five fixed development and synthetic cases: 5/5 cases, 10/10 audits, 40/40 outputs, exact repetitions, and exact frozen oracles. D-122 accepts that demonstration. D-123 accepts the P5.2 service definition and authorizes P5.3 readiness work without client contact or artifact access. P5.3 records a passed synthetic custody rehearsal separately from the provider's `not_ready` state. D-124 is blocked; client artifacts, real-world execution, engineering-correctness, and release claims remain excluded.",
       "status": "met",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1512,6 +1533,9 @@
         "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
         "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
         "docs/package_assurance/p5_2_service_definition_evidence_v0.3.0.json",
+        "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json",
+        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md",
         "docs/quality/improvement_register.md"
       ]
     },
@@ -1537,7 +1561,7 @@
       "objective": "Convert material failures and corrections into preventive controls and proof.",
       "measure": "Open improvement items with prevention and repeatable proof.",
       "target": "Every material issue recorded; closure only after proof.",
-      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. During P5.1, the review loop found and corrected a nonworking public Python command and missing evidence parity between Markdown and JSON before acceptance. IMP-041 preserves those controls. P5.2 adds IMP-042: client readiness, correction classification, immutable original results, high-severity false-negative stops, and rights-safe synthetic reproduction before product changes. AIR-003 remains the qualified-human and real-world release hold.",
+      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. During P5.1, the review loop found and corrected a nonworking public Python command and missing evidence parity between Markdown and JSON before acceptance; IMP-041 preserves those controls. P5.2 adds IMP-042 for gated client readiness and controlled corrections. P5.3 adds IMP-043 so a successful synthetic custody rehearsal cannot be mistaken for provider readiness; the provider remains `not_ready` and D-124 remains blocked. AIR-003 remains the qualified-human and real-world release hold.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1673,8 +1697,13 @@
     "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
     "docs/package_assurance/p5_2_service_definition_evidence_v0.3.0.json",
     "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md",
+    "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
+    "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
+    "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md",
+    "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json",
     "scripts/run_benchmark_authoring_control_proof.py",
-    "scripts/run_package_assurance_publication_sentinel.py"
+    "scripts/run_package_assurance_publication_sentinel.py",
+    "scripts/run_pilot_custody_dry_run.py"
   ],
   "release_status": {
     "release_authorized": false,
@@ -1684,7 +1713,7 @@
     ],
     "hold_nonconformity_ids": [],
     "pending_decision_ids": [
-      "D-123"
+      "D-124"
     ],
     "human_decision_required": true
   }

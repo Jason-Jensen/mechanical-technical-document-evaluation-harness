@@ -4,9 +4,9 @@
 
 **Date:** 2026-07-24
 
-**Status:** Defined for owner review; not authorized for client delivery
+**Status:** Accepted internal service definition; not authorized for client delivery
 
-**Authority:** Accepted D-122
+**Authority:** Accepted D-123
 
 ## 1. Service in Plain Language
 
