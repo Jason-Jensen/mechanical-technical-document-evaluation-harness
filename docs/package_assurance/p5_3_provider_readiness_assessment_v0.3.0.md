@@ -35,7 +35,7 @@ Overall result: `not_ready`
 | `PE-06` | `clarification_required` | The project owner is known. Named human security, incident, evidence-custody, and backup/restore responsibilities still require assignment and acknowledgment. |
 | `PE-07` | `fail` | Private ACL, active antivirus, custom scan, hash parity, read-only copying, and logical deletion passed on synthetic data. Encrypted storage, approved encrypted transfer, backup/restore, incident exercise, and defensible deletion remain unproved. |
 | `PE-08` | `clarification_required` | The accepted evaluator and 8-gate/11-check scope are known, but the final pilot execution commit and environment cannot be pinned before readiness work is integrated. |
-| `PE-09` | `pass` | P5.3 focused tests pass 32/32; protected-safe regression passes 374 tests with one expected Windows skip; repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. Hosted CI remains required before integration. |
+| `PE-09` | `pass` | P5.3 focused tests pass 32/32; protected-safe regression passes 374 tests with one expected Windows skip; repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. PR #76 initial revision `a389fb1` passed 2/2 hosted Linux CI jobs. |
 | `PE-10` | `pass` | Governance passes normally and continues to hold release on `AIR-003`; D-124 is not ready for acceptance. |
 
 One `fail` or `clarification_required` result keeps client intake closed.

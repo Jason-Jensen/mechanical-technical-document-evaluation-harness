@@ -154,9 +154,19 @@
       "path": "gantt.xlsx",
       "sheet_count": 18,
       "formula_error_matches": 0,
-      "sha256": "55ff35b3c6fb7320f8b0048aee8db68b78862639a7de2b6d6a7f7210f5801b94"
+      "sha256": "d501bab2e51de9270f58ac00be05001bebba14c7c539d49852dc3e45ec7e9a48"
     },
-    "hosted_linux_ci": "pending_pull_request"
+    "hosted_linux_ci": {
+      "status": "passed",
+      "pull_request": 76,
+      "verified_commit": "a389fb1",
+      "workflow_runs": [
+        30135095964,
+        30135116552
+      ],
+      "jobs_passed": 2,
+      "jobs_failed": 0
+    }
   },
   "next_gate": {
     "decision_id": "D-124",

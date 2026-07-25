@@ -1498,7 +1498,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "P5.2 is integrated through PR #75 at exact main 323563c and D-123 is accepted. P5.3 local closeout passes 32/32 focused governance and custody tests and 374 protected-safe regression tests with one expected Windows skip. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. Strict governance correctly retains AIR-003 and blocked D-124. Hosted Linux CI remains pending until the P5.3 pull request.",
+      "current_result": "P5.2 is integrated through PR #75 at exact main 323563c and D-123 is accepted. P5.3 closeout passes 32/32 focused governance and custody tests and 374 protected-safe regression tests with one expected Windows skip. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. PR #76 initial revision a389fb1 passes 2/2 hosted Linux CI jobs. Strict governance correctly retains AIR-003 and blocked D-124.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
