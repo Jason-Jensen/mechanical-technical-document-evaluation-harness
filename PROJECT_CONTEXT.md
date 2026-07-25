@@ -31,7 +31,7 @@ Do not rewrite this kernel or alter its protected evidence without an approved i
 
 - **Release:** v0.3.0 Package Assurance Pilot
 - **Active WBS:** P5.4 local audit explorer
-- **Status:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. D-125 authorizes a loopback-only, synthetic local presentation adapter over the five accepted P5.1 scenarios. D-124 remains blocked, the provider remains `not_ready`, and `AIR-003` remains the sole release hold
+- **Status:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. P5.4 implementation `d4971f8` is locally verified and review ready under D-125. Hosted Linux CI and owner review of proposed D-126 remain. D-124 is blocked, the provider remains `not_ready`, and `AIR-003` remains the sole release hold
 - **Implementation state:** Eight ordered gates and eleven ordered relationship checks feed the canonical result and report views through one bounded `audit-package` command. P2.3 is complete for that exact scope; quantity, part/material, BOM-item/drawing, equipment/specification, datasheet-revision, and controlled technical-value reconciliation are excluded from v0.3.0 claims
 
 The highest-level internal project controls are
@@ -659,10 +659,10 @@ Files under `docs/archive/` and dated modernization records are historical prove
 
 ## Current Authorized Action
 
-PR #76 is integrated at exact `main` `04eb41b`. D-125 is accepted for
-implementation. P5.4 local Audit Explorer work is active on
-`codex/p5.4-local-audit-explorer`. D-124 remains blocked and is not ready for
-owner review.
+PR #76 is integrated at exact `main` `04eb41b`. D-125 is implemented at
+`d4971f8` on `codex/p5.4-local-audit-explorer`. P5.4 is locally verified and
+review ready; hosted Linux CI and owner review of proposed D-126 remain.
+D-124 remains blocked and is not ready for owner review.
 
 Do not access or import the isolated family, raw evidence, protected targets,
 or expected values; repair, rerun, or reuse a consumed family; tune evaluator

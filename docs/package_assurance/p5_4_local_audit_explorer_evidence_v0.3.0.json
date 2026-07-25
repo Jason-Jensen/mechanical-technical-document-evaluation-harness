@@ -7,7 +7,7 @@
   "proposed_acceptance_decision_id": "D-126",
   "branch": "codex/p5.4-local-audit-explorer",
   "base_commit": "04eb41b",
-  "implementation_commit": null,
+  "implementation_commit": "d4971f82e4cee6573e2fc534eef3929c8b0a2fab",
   "scope": {
     "scenario_count": 5,
     "scenario_source": "P5.1-TERMINAL-DEMO-1",
@@ -67,7 +67,7 @@
     "repository_validation": "5/5 passed",
     "ruff": "passed",
     "normal_governance": "passed; release held by AIR-003; D-124 pending",
-    "strict_governance": "expected exit 2 with AIR-003 hold",
+    "strict_governance": "expected nonzero exit 1 with AIR-003 hold",
     "publication_sentinel": "passed; 4 outputs; 193-character runs path; runs/package-assurance-publication-sentinel/SENTINEL-20260725T022912Z-5b6ed722/sentinel_summary.json",
     "frozen_baseline": "9/9 passed; runs/b54e022939",
     "portfolio_demo": "2/2 passed; runs/d54e022946/report.md",

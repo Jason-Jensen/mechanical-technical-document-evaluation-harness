@@ -8,6 +8,8 @@
 
 **Status:** Local verification passed; hosted CI and owner review pending
 
+**Implementation:** `d4971f82e4cee6573e2fc534eef3929c8b0a2fab`
+
 ## Executive Result
 
 P5.4 adds a useful local dashboard over the accepted structured package audit.
@@ -105,7 +107,8 @@ a general accessibility-conformance claim.
 - Ruff: passed.
 - Normal AI governance: passed; release remains held only by `AIR-003` with
   D-124 pending.
-- Strict release governance: expected exit 2 because the release hold remains.
+- Strict release governance: expected nonzero exit 1 because the release hold
+  remains.
 - Publication sentinel: passed with four outputs at the 193-character runs
   path.
 - Frozen v0.2.0 baseline: 9/9 under `runs/b54e022939`.
