@@ -4,7 +4,7 @@
 
 **Version:** 0.3.0
 
-**Date:** 2026-07-22
+**Date:** 2026-07-24
 
 ## 1. Scope and Systems
 
@@ -50,6 +50,8 @@ No current output is authorized to make an autonomous safety-critical decision.
 | Inability to reproduce or contest a result | Model/provider/environment changes or missing evidence | Versioned changes, fingerprints, stable paths, preservation, challenge route |
 | Misleading performance claim | Contaminated benchmark or tool failure reported as semantic accuracy | Isolated custody, failed-run preservation, separate failure states, claim boundary |
 | Unequal or inaccessible treatment | Review priority or future model behavior disadvantages a group | Stakeholder review requirement, fairness/accessibility assessment before external use |
+| Evidence exposure or mutation through a review interface | Arbitrary paths, old runs, external content, or write actions enter a presentation layer | Fixed synthetic scenarios, in-memory run registry, containment and allowlists, read-only views, loopback binding |
+| Stored evidence is presented incorrectly | A user interface recomputes, hides, or reinterprets the evaluator state or hold | UI derives from the immutable result, displays control counts and evidence, and keeps the human boundary visible |
 
 ## 5. System Decisions
 
@@ -64,9 +66,28 @@ verified through tests, evidence inspection, and human review.
 
 The package evaluator is not represented as AI. Its deterministic behavior,
 explicit result states, immutable outputs, and independent execution reduce
-AI-producer risk. D-114 corrected the D-113 publication-layer defect with
-development-only proof, but benchmark and release claims remain held until a
-new independent external benchmark is separately authorized and completed.
+AI-producer risk. D-120 supplies accepted exact-family synthetic benchmark
+evidence. D-125 authorizes a loopback-only local presentation adapter over the
+five accepted development scenarios. The adapter does not change evaluator
+semantics, accept client data, or authorize release.
+
+### P5.4 local presentation change
+
+The local Audit Explorer adds an internal review surface for the project owner,
+maintainers, and supervised demonstration reviewers. It introduces no new data
+class, affected external group, engineering authority, or evaluator rule. Its
+benefit is easier inspection of state, holds, control outcomes, findings,
+staged inputs, and the four immutable outputs.
+
+Reasonably foreseeable harms are automation bias, evidence being shown without
+its limitation, local-file disclosure through path traversal, mutation of
+source or prior evidence, and an inaccessible or misleading layout. D-125
+controls these through fixed scenario identifiers, loopback and same-origin
+serving, no upload or path input, a current-process run registry, file
+containment and allowlists, read-only source views, exact stored-result fields,
+visible human authority, focused security tests, and desktop/mobile browser
+review. This is internal usability evidence, not a broad accessibility,
+security-certification, or external stakeholder claim.
 
 ### AIS-003: prohibited pending a new gate
 
@@ -79,7 +100,7 @@ review, benchmark, monitoring plan, and owner decision.
 
 Current internal development use is acceptable only with the recorded controls
 and human authority. External release is not acceptable while `AIR-003` and the
-pending D-116 independent-benchmark recovery decision remain open.
+blocked D-124 qualified-human and real-world gate remain open.
 
 The assessment is reviewed after any material system, provider, data,
 deployment, affected-party, incident, or regulatory change and before every

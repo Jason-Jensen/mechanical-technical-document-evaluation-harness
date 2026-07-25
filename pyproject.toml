@@ -24,6 +24,9 @@ mech-eval = "mech_eval_harness.cli:main"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+"mech_eval_harness.package_assurance" = ["explorer_static/*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"

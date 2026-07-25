@@ -24,26 +24,28 @@ The detailed sequence, status, evidence, and next action are controlled in `gant
 - **D-123:** Accepted on 2026-07-24. P5.2 is accepted and integrated through PR #75 at exact `main` `323563c`; provider readiness and non-confidential candidate qualification are authorized without client contact or artifact access.
 - **P5.2:** Accepted and integrated. The service offer and hard pilot-entry checklist freeze input caps, deliverables, client/provider responsibilities, professional-practice and data/security prerequisites, qualified-human authority, pricing hypothesis, stop conditions, and a controlled client-correction loop.
 - **P5.3:** Provider-readiness assessment complete with mandatory holds. The synthetic custody rehearsal passes private-workspace, antivirus, scan, hash-parity, read-only-copy, and logical-deletion mechanics, but the provider remains `not_ready`. D-124 is defined and blocked.
+- **D-125:** Accepted on 2026-07-24. P5.4 may add one loopback-only local presentation adapter over exactly the five accepted P5.1 synthetic scenarios, without arbitrary package intake, client data, public hosting, or evaluator changes.
 - **G0.1:** D-115 is integrated through PR #67 at exact `main` `540a1f6`. It adopts an internal AI management and quality-control system as the highest-level repository governance. The system is ISO/IEC 42001-aligned at a public-guidance level, NIST-informed, machine validated, and explicitly not a conformity or certification claim.
 - **Time tracking:** Waived prospectively; progress is gate- and evidence-based.
 
 ## Active Gate
 
-D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-123 accepted P5.2 and authorized P5.3 provider-readiness work. D-124 is the next decision, but it is blocked and not ready for owner acceptance. `AIR-003` remains the sole release hold.
+D-115 is the active governance overlay. D-113 and D-117 remain consumed evidence. D-125 authorizes P5.4 local presentation work. D-124 remains blocked and is not ready for owner acceptance. `AIR-003` remains the sole release hold.
 
 - **D-124:** When every provider, security, professional-practice, candidate, rights, technical-fit, qualified-review, and verification condition passes, review whether to authorize one controlled intake and one bounded execution of one named structured package. No condition currently authorizes client contact or artifact access.
+- **D-125:** Run and inspect only fixed synthetic scenarios through a loopback-only, read-only explorer. Public deployment and client-package access require separate later decisions.
 
 ## Active Work Block
 
-- **WBS:** P5.3 provider readiness
-- **Branch:** `codex/p5.3-provider-readiness`
-- **Objective:** Determine whether the provider can safely and lawfully offer the bounded pilot, prove the controls that can be tested without client data, and define an exact candidate screen and intake gate.
-- **Definition of done:** Provider controls are assessed without invention, the engagement/intake/closeout template is usable for competent review, the synthetic custody rehearsal is repeatable, candidate qualification and D-124 are precisely bounded, and all unresolved conditions remain mandatory holds.
+- **WBS:** P5.4 local audit explorer
+- **Branch:** `codex/p5.4-local-audit-explorer`
+- **Objective:** Give the owner a useful local dashboard for running the accepted five synthetic scenarios and inspecting exact inputs, control outcomes, findings, and immutable outputs.
+- **Definition of done:** The loopback server, fixed scenario runner, stored-result dashboard, registered evidence browser, fail-closed file access, focused tests, desktop/mobile review, regression proof, governance update, and owner review are complete.
 
-Next action: obtain and evidence the provider facts listed in the P5.3
-assessment, then nominate one possible candidate using non-confidential
-information only. D-124 cannot be offered for acceptance until every readiness
-condition passes. Client contact, artifact intake, real-world execution, P4.3,
+Next action: complete and review P5.4, then decide separately whether to pursue
+a public synthetic demonstration. Provider-readiness evidence and a
+non-confidential candidate are still required before D-124 can be offered for
+acceptance. Client contact, artifact intake, real-world execution, P4.3,
 release, and broader claims remain held.
 
 ## Delivery Sequence
@@ -56,6 +58,9 @@ release, and broader claims remain held.
 
 ## Hard Stops
 
-Do not add PDF/CAD extraction, redline editing, agent orchestration, API/database/frontend layers, observability, RAG, hosted deployment, reward models, or RL during v0.3.0.
+Do not add PDF/CAD extraction, redline editing, agent orchestration, external
+APIs, databases, observability, RAG, hosted deployment, reward models, or RL
+during v0.3.0. D-125 permits only the bounded local presentation adapter
+described above; it does not authorize a broader frontend or service layer.
 
 Do not alter protected goldens, held-out packages, acceptance criteria, or failed-run evidence merely to obtain a pass.

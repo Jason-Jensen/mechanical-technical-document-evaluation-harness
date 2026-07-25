@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Mechanical Package Audit Explorer</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">JE</span>
+        <span class="brand-name">Jensen Engineering</span>
+        <span class="brand-product">Workflow Assurance</span>
+      </div>
+      <div class="environment">
+        <span class="environment-dot" aria-hidden="true"></span>
+        Local synthetic environment
+      </div>
+    </header>
+
+    <main>
+      <section class="page-heading" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Mechanical Package Consistency Audit</p>
+          <h1 id="page-title">Audit Explorer</h1>
+          <p class="page-summary">
+            Run a reviewed pump-skid scenario and inspect the exact package
+            inputs, control outcomes, findings, and immutable audit evidence.
+          </p>
+        </div>
+        <dl class="scope-facts">
+          <div>
+            <dt>Engine</dt>
+            <dd>8 gates / 11 checks</dd>
+          </div>
+          <div>
+            <dt>Mode</dt>
+            <dd>Deterministic</dd>
+          </div>
+          <div>
+            <dt>Authority</dt>
+            <dd>Qualified human</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="boundary-band" aria-label="Demonstration boundary">
+        <strong>Demonstration boundary</strong>
+        <span>
+          Development and synthetic evidence only. This explorer does not
+          approve engineering work or authorize release.
+        </span>
+      </section>
+
+      <section class="run-console" aria-labelledby="scenario-heading">
+        <div class="scenario-control">
+          <label id="scenario-heading" for="scenario-select">Audit scenario</label>
+          <select id="scenario-select" disabled>
+            <option>Loading reviewed scenarios...</option>
+          </select>
+        </div>
+        <div class="scenario-question">
+          <span class="field-label">Review question</span>
+          <p id="review-question">Connecting to the local evaluator...</p>
+        </div>
+        <button id="run-button" class="primary-action" type="button" disabled>
+          Run audit
+        </button>
+      </section>
+
+      <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+      <section id="welcome-state" class="welcome-state" aria-labelledby="welcome-title">
+        <div class="workflow-preview" aria-hidden="true">
+          <span>Package manifest</span>
+          <i></i>
+          <span>Mandatory gates</span>
+          <i></i>
+          <span>Relationship checks</span>
+          <i></i>
+          <span>Immutable result</span>
+        </div>
+        <h2 id="welcome-title">Ready for a controlled audit</h2>
+        <p>
+          The selected scenario will run twice through the real evaluator.
+          Both repetitions must match the reviewed outcome before evidence is
+          shown here.
+        </p>
+      </section>
+
+      <div id="result-view" hidden>
+        <section class="result-header" aria-labelledby="result-title">
+          <div>
+            <p class="eyebrow">Latest immutable run</p>
+            <h2 id="result-title">Audit result</h2>
+            <p id="result-subtitle" class="result-subtitle"></p>
+          </div>
+          <div id="state-badge" class="state-badge">Pending</div>
+        </section>
+
+        <section class="metrics" aria-label="Audit result summary">
+          <article class="metric">
+            <span class="metric-label">Package state</span>
+            <strong id="metric-state">-</strong>
+          </article>
+          <article class="metric">
+            <span class="metric-label">Release decision</span>
+            <strong id="metric-hold">-</strong>
+          </article>
+          <article class="metric">
+            <span class="metric-label">Findings</span>
+            <strong id="metric-findings">-</strong>
+          </article>
+          <article class="metric">
+            <span class="metric-label">Repeatability</span>
+            <strong id="metric-repeatability">-</strong>
+          </article>
+        </section>
+
+        <section class="human-boundary" aria-labelledby="human-boundary-title">
+          <div class="boundary-symbol" aria-hidden="true">H</div>
+          <div>
+            <h3 id="human-boundary-title">Human decision remains required</h3>
+            <p id="state-reason"></p>
+          </div>
+        </section>
+
+        <section class="audit-grid">
+          <div class="audit-section controls-section">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Control execution</p>
+                <h3>Audit pipeline</h3>
+              </div>
+              <span id="control-summary" class="section-stat"></span>
+            </div>
+            <div class="control-columns">
+              <div>
+                <h4>Mandatory gates</h4>
+                <div id="gate-list" class="control-list"></div>
+              </div>
+              <div>
+                <h4>Relationship checks</h4>
+                <div id="check-list" class="control-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="audit-section run-section">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Execution record</p>
+                <h3>Run identity</h3>
+              </div>
+            </div>
+            <dl id="run-metadata" class="metadata-list"></dl>
+          </div>
+        </section>
+
+        <section class="audit-section findings-section" aria-labelledby="findings-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Evidence-linked exceptions</p>
+              <h3 id="findings-title">Findings</h3>
+            </div>
+            <span id="finding-summary" class="section-stat"></span>
+          </div>
+          <div id="findings-content"></div>
+        </section>
+
+        <section class="audit-section evidence-section" aria-labelledby="evidence-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Registered run files</p>
+              <h3 id="evidence-title">Evidence explorer</h3>
+            </div>
+            <span id="file-summary" class="section-stat"></span>
+          </div>
+          <div class="evidence-layout">
+            <aside class="file-browser" aria-label="Audit files">
+              <div class="file-tabs" role="tablist" aria-label="Evidence scope">
+                <button
+                  id="inputs-tab"
+                  class="file-tab is-active"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                >
+                  Inputs
+                </button>
+                <button
+                  id="outputs-tab"
+                  class="file-tab"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  Outputs
+                </button>
+              </div>
+              <div id="file-list" class="file-list"></div>
+            </aside>
+            <div class="file-viewer">
+              <div class="viewer-heading">
+                <div>
+                  <strong id="viewer-path">Select a file</strong>
+                  <span id="viewer-details"></span>
+                </div>
+                <span id="viewer-type" class="file-type"></span>
+              </div>
+              <pre id="viewer-content" tabindex="0">No file selected.</pre>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span>Local Audit Explorer v0.3.0</span>
+      <span>D-125 presentation adapter</span>
+      <span>No client artifacts</span>
+    </footer>
+  </body>
+</html>

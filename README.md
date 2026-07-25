@@ -15,7 +15,7 @@ holds, and continual improvement mandatory above feature work and schedule.
 
 - **Released and frozen:** v0.2.0 at accepted commit `45336a2`, with 121 tests, baseline 9/9, demo 2/2, and an annotated release tag.
 - **Active release:** v0.3.0 Package Assurance Pilot, a structured Mechanical Package Consistency Audit.
-- **Current gate:** D-123 is accepted and P5.2 is integrated through PR #75 at exact `main` `323563c`. P5.3 finds the provider `not_ready` for client intake: the synthetic custody rehearsal passed its local mechanics, but professional-practice, insurance, contract, named-owner, encrypted-transfer/storage, backup/restore, incident, deletion, candidate, and qualified-reviewer controls remain unresolved. D-124 is defined but blocked and not ready for acceptance. `AIR-003` remains the sole release hold.
+- **Current gate:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. D-125 authorizes a loopback-only local Audit Explorer over the five accepted development and synthetic scenarios. The provider remains `not_ready`; D-124 is blocked and `AIR-003` remains the sole release hold.
 - **AI governance:** D-115 adopts an internal ISO/IEC 42001-aligned and NIST-informed AI management system. It inventories three systems, thirteen risks, twenty controls, eight lifecycle gates, six objectives, two closed nonconformities, and an explicit held release state. This is not an ISO conformity or certification claim.
 - **Implementation boundary:** Eight ordered gates and eleven ordered relationship checks feed the canonical package result with fail-closed completeness, exact state precedence, declared-input fingerprints, schema validation, and immutable persistence. P2.3 is complete for this exact scope. Six unsupported authority/source claims are explicitly deferred and excluded from v0.3.0 release claims.
 
@@ -45,7 +45,24 @@ P4.1 revision `P4.1-DEV-1` generates 22 development scenarios from the accepted 
 
 ## Try the package assurance demo
 
-From the repository root, use the repository virtual environment and a new
+For the local browser interface, run:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\run_package_assurance_local_explorer.py
+```
+
+The launcher opens `http://127.0.0.1:8765/`. Select one of the five reviewed
+scenarios and run the audit. The dashboard shows the stored package state,
+release hold, all eight gates, all eleven relationship checks, findings, the
+newly staged structured inputs, and the four immutable outputs. Each click
+creates a new non-overwriting evidence directory under
+`runs/package-assurance-audit-explorer/`.
+
+The explorer accepts no package path, upload, client artifact, protected
+benchmark content, or external connection. It is a local synthetic
+demonstration, not a client portal or engineering approval system.
+
+For the terminal version, use the repository virtual environment and a new
 output directory:
 
 ```powershell

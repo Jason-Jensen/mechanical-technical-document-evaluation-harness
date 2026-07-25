@@ -218,6 +218,7 @@
       "purpose": "Independently evaluate structured package artifacts, preserve evidence, and constrain unsupported AI or human claims.",
       "intended_users": [
         "Project maintainers",
+        "Internal demonstration reviewers",
         "Qualified engineering reviewers",
         "Future bounded audit-service users"
       ],
@@ -228,7 +229,8 @@
       "outputs": [
         "Immutable package result",
         "Evidence-linked issue register",
-        "Release-readiness summary"
+        "Release-readiness summary",
+        "Local read-only synthetic audit views"
       ],
       "data_classes": [
         "public",
@@ -239,7 +241,8 @@
         "Representation as an AI model",
         "Engineering sign-off or code-compliance opinion",
         "Release when mandatory authority or evidence is missing",
-        "Semantic claims from extraction or publication failure"
+        "Semantic claims from extraction or publication failure",
+        "Client or protected artifact access through the local explorer"
       ],
       "human_oversight_required": true,
       "impact_assessment_ref": "docs/governance/ai_impact_assessment_v0.3.0.md",
@@ -247,10 +250,13 @@
         "AIR-001",
         "AIR-003",
         "AIR-004",
+        "AIR-005",
         "AIR-008",
         "AIR-009",
         "AIR-010",
-        "AIR-011"
+        "AIR-011",
+        "AIR-012",
+        "AIR-013"
       ]
     },
     {
@@ -468,6 +474,7 @@
       "risk_id": "AIR-005",
       "system_ids": [
         "AIS-001",
+        "AIS-002",
         "AIS-003"
       ],
       "category": "data_rights",
@@ -501,7 +508,9 @@
         "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
         "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
         "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
-        "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md"
+        "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     },
     {
@@ -658,7 +667,9 @@
         "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
         "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
         "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
-        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md"
+        "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     },
     {
@@ -755,6 +766,7 @@
       "risk_id": "AIR-012",
       "system_ids": [
         "AIS-001",
+        "AIS-002",
         "AIS-003"
       ],
       "category": "security",
@@ -785,13 +797,16 @@
       "evidence_refs": [
         ".github/workflows/ci.yml",
         "AGENTS.md",
-        "docs/governance/ai_quality_control_manual_v0.3.0.md"
+        "docs/governance/ai_quality_control_manual_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     },
     {
       "risk_id": "AIR-013",
       "system_ids": [
         "AIS-001",
+        "AIS-002",
         "AIS-003"
       ],
       "category": "stakeholder_impact",
@@ -823,7 +838,9 @@
       "evidence_refs": [
         "docs/governance/ai_impact_assessment_v0.3.0.md",
         "docs/governance/iso_iec_42001_alignment_and_gap_assessment_v0.3.0.md",
-        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md"
+        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     }
   ],
@@ -987,7 +1004,9 @@
         "README.md",
         "AGENTS.md",
         "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
-        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md"
+        "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     },
     {
@@ -1062,7 +1081,9 @@
         "docs/package_assurance/p5_2_controlled_pilot_entry_checklist_v0.3.0.md",
         "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
         "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json",
-        "scripts/run_pilot_custody_dry_run.py"
+        "scripts/run_pilot_custody_dry_run.py",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     },
     {
@@ -1149,7 +1170,9 @@
         "docs/package_assurance/p4_2_external_first_run_result_review_v0.3.0.md",
         "docs/governance/ai_management_system_policy_v0.3.0.md",
         "docs/package_assurance/p5_2_bounded_service_offer_v0.3.0.md",
-        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md"
+        "docs/package_assurance/p5_2_service_definition_review_and_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     },
     {
@@ -1200,7 +1223,9 @@
       "evidence_refs": [
         "AGENTS.md",
         "gantt.xlsx",
-        ".github/workflows/ci.yml"
+        ".github/workflows/ci.yml",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     },
     {
@@ -1353,7 +1378,8 @@
       "failure_action": "qualified_review",
       "evidence_refs": [
         "docs/quality/improvement_register.md",
-        "docs/governance/ai_impact_assessment_v0.3.0.md"
+        "docs/governance/ai_impact_assessment_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md"
       ]
     }
   ],
@@ -1498,7 +1524,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "P5.2 is integrated through PR #75 at exact main 323563c and D-123 is accepted. P5.3 closeout passes 32/32 focused governance and custody tests and 374 protected-safe regression tests with one expected Windows skip. Repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, and portfolio demo 2/2 pass. PR #76 initial revision a389fb1 passes 2/2 hosted Linux CI jobs. Strict governance correctly retains AIR-003 and blocked D-124.",
+      "current_result": "P5.3 is integrated through PR #76 at exact main 04eb41b. D-125 authorizes the P5.4 local synthetic presentation adapter. Local P5.4 verification passes 6/6 focused tests, 15/15 integrated explorer/demo tests, 374 protected-safe regression tests with one expected Windows skip at 87.36 percent coverage, repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, portfolio demo 2/2, terminal package demo 5/5, and the publication sentinel. Strict governance correctly retains AIR-003 and blocked D-124. P5.4 hosted CI and owner review remain pending.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1507,6 +1533,8 @@
         "tests/test_pilot_custody_dry_run.py",
         "tests/test_package_assurance_terminal_demo.py",
         "tests/test_package_development_benchmark.py",
+        "tests/test_package_assurance_explorer.py",
+        "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json",
         ".github/workflows/ci.yml"
       ]
     },
@@ -1515,7 +1543,7 @@
       "objective": "Maintain reproducible evidence for every accepted material claim.",
       "measure": "Accepted claims with traceable and reproducible evidence.",
       "target": "100 percent",
-      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 demonstrates the accepted workflow on five fixed development and synthetic cases: 5/5 cases, 10/10 audits, 40/40 outputs, exact repetitions, and exact frozen oracles. D-122 accepts that demonstration. D-123 accepts the P5.2 service definition and authorizes P5.3 readiness work without client contact or artifact access. P5.3 records a passed synthetic custody rehearsal separately from the provider's `not_ready` state. D-124 is blocked; client artifacts, real-world execution, engineering-correctness, and release claims remain excluded.",
+      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 demonstrates five fixed development and synthetic cases with exact repetitions and oracles. D-123 accepts the bounded service definition, while P5.3 records a passed custody rehearsal separately from the provider's `not_ready` state. D-125 authorizes only a loopback P5.4 presentation adapter. Local evidence proves pass and hold rendering, exact stored-result views, registered files, and fail-closed access without creating a client, real-world, engineering-correctness, or release claim. D-124 remains blocked.",
       "status": "met",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1536,6 +1564,9 @@
         "docs/package_assurance/p5_3_provider_readiness_assessment_v0.3.0.md",
         "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json",
         "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json",
         "docs/quality/improvement_register.md"
       ]
     },
@@ -1561,13 +1592,15 @@
       "objective": "Convert material failures and corrections into preventive controls and proof.",
       "measure": "Open improvement items with prevention and repeatable proof.",
       "target": "Every material issue recorded; closure only after proof.",
-      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. During P5.1, the review loop found and corrected a nonworking public Python command and missing evidence parity between Markdown and JSON before acceptance; IMP-041 preserves those controls. P5.2 adds IMP-042 for gated client readiness and controlled corrections. P5.3 adds IMP-043 so a successful synthetic custody rehearsal cannot be mistaken for provider readiness; the provider remains `not_ready` and D-124 remains blocked. AIR-003 remains the qualified-human and real-world release hold.",
+      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. IMP-041 protects command and evidence parity, IMP-042 gates client readiness and corrections, and IMP-043 separates custody rehearsal from provider readiness. P5.4 adds IMP-044 so a polished interface cannot reinterpret results, browse arbitrary files, hide human authority, or imply client readiness. Two failed full-suite verification runs were preserved and corrected at the test-harness boundary before the final 374/1 pass. The provider remains `not_ready`, D-124 remains blocked, and AIR-003 remains the qualified-human and real-world release hold.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
         "docs/quality/improvement_register.md",
         "docs/governance/internal_audit_2026-07-22.md",
-        "docs/governance/internal_audit_d117_benchmark_authoring_2026-07-23.md"
+        "docs/governance/internal_audit_d117_benchmark_authoring_2026-07-23.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md",
+        "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json"
       ]
     }
   ],
@@ -1701,7 +1734,11 @@
     "docs/package_assurance/p5_3_controlled_pilot_engagement_template_v0.3.0.md",
     "docs/package_assurance/p5_3_candidate_qualification_and_d124_gate_v0.3.0.md",
     "docs/package_assurance/p5_3_readiness_evidence_v0.3.0.json",
+    "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
+    "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md",
+    "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json",
     "scripts/run_benchmark_authoring_control_proof.py",
+    "scripts/run_package_assurance_local_explorer.py",
     "scripts/run_package_assurance_publication_sentinel.py",
     "scripts/run_pilot_custody_dry_run.py"
   ],

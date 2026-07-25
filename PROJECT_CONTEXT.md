@@ -2,7 +2,7 @@
 
 **Updated:** 2026-07-24
 **Repository:** `C:\Projects\mechanical-technical-document-evaluation-harness`
-**Current branch:** `codex/p5.3-provider-readiness`
+**Current branch:** `codex/p5.4-local-audit-explorer`
 
 ## Executive Summary
 
@@ -30,8 +30,8 @@ Do not rewrite this kernel or alter its protected evidence without an approved i
 ## Active Work
 
 - **Release:** v0.3.0 Package Assurance Pilot
-- **Active WBS:** P5.3 provider readiness
-- **Status:** D-123 is accepted and P5.2 is integrated through PR #75 at exact `main` `323563c`. P5.3 has completed a provider-readiness assessment and a synthetic custody rehearsal. The rehearsal passed its local mechanics, but the provider remains `not_ready`; D-124 is defined and blocked. `AIR-003` remains the sole release hold
+- **Active WBS:** P5.4 local audit explorer
+- **Status:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. D-125 authorizes a loopback-only, synthetic local presentation adapter over the five accepted P5.1 scenarios. D-124 remains blocked, the provider remains `not_ready`, and `AIR-003` remains the sole release hold
 - **Implementation state:** Eight ordered gates and eleven ordered relationship checks feed the canonical result and report views through one bounded `audit-package` command. P2.3 is complete for that exact scope; quantity, part/material, BOM-item/drawing, equipment/specification, datasheet-revision, and controlled technical-value reconciliation are excluded from v0.3.0 claims
 
 The highest-level internal project controls are
@@ -610,6 +610,14 @@ facts, competent agreement review, named control owners, a candidate, and a
 client-designated qualified reviewer also remain unresolved. The provider is
 therefore `not_ready`, and D-124 is blocked.
 
+P5.4 is a deliberately narrow usability layer over the accepted evaluator.
+It runs only the five fixed development and synthetic P5.1 scenarios, creates
+new immutable evidence under `runs/`, and lets an internal reviewer inspect the
+newly staged producer-visible inputs plus the four outputs. The server binds
+only to `127.0.0.1`, accepts no package path or upload, keeps an in-memory run
+registry, and fails closed on unregistered or protected paths. It does not
+change any evaluator rule, schema, fixture, oracle, state, or release hold.
+
 ## Intended Outcome
 
 The pilot audits structured relationships among:
@@ -651,15 +659,17 @@ Files under `docs/archive/` and dated modernization records are historical prove
 
 ## Current Authorized Action
 
-PR #75 is integrated at exact `main` `323563c`. D-123 is accepted. P5.3
-provider-readiness work is active on `codex/p5.3-provider-readiness`.
-D-124 is defined but blocked and is not ready for owner review.
+PR #76 is integrated at exact `main` `04eb41b`. D-125 is accepted for
+implementation. P5.4 local Audit Explorer work is active on
+`codex/p5.4-local-audit-explorer`. D-124 remains blocked and is not ready for
+owner review.
 
 Do not access or import the isolated family, raw evidence, protected targets,
 or expected values; repair, rerun, or reuse a consumed family; tune evaluator
-behavior; begin P4.3, client artifact intake, real-world execution, public
-service delivery, or release; or make an engineering-correctness or broader
-performance claim. Before D-124 can be offered for acceptance, every provider,
+behavior; add arbitrary package intake or public hosting; begin P4.3, client
+artifact intake, real-world execution, public service delivery, or release; or
+make an engineering-correctness or broader performance claim. Before D-124 can
+be offered for acceptance, every provider,
 security, professional-practice, insurance, agreement, candidate, rights,
 technical-fit, qualified-review, and closeout condition in the P5.3 gate must
 pass. A later accepted D-124 is required before any client artifact is
