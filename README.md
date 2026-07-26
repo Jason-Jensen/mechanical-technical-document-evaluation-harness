@@ -15,7 +15,7 @@ holds, and continual improvement mandatory above feature work and schedule.
 
 - **Released and frozen:** v0.2.0 at accepted commit `45336a2`, with 121 tests, baseline 9/9, demo 2/2, and an annotated release tag.
 - **Active release:** v0.3.0 Package Assurance Pilot, a structured Mechanical Package Consistency Audit.
-- **Current gate:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. The loopback-only local Audit Explorer is implemented at `d4971f8` and passes local verification plus 2/2 hosted Linux jobs on PR #77. D-126 and owner review remain pending. The provider remains `not_ready`; D-124 is blocked and `AIR-003` remains the sole release hold.
+- **Current gate:** D-126 accepts the loopback-only local Audit Explorer, and PR #77 is integrated at exact `main` `966b2b7`. D-127 authorizes P6.0 definition of a manufacturer-first BOM/drawing multimodal product. The P6.0 product thesis, self-authored demonstrator, redline and review-lens direction, architecture, benchmark, and improvement loop are ready for owner review under proposed D-128. No multimodal implementation is authorized. The provider remains `not_ready`; D-124 is blocked and `AIR-003` remains the sole release hold.
 - **AI governance:** D-115 adopts an internal ISO/IEC 42001-aligned and NIST-informed AI management system. It inventories three systems, thirteen risks, twenty controls, eight lifecycle gates, six objectives, two closed nonconformities, and an explicit held release state. This is not an ISO conformity or certification claim.
 - **Implementation boundary:** Eight ordered gates and eleven ordered relationship checks feed the canonical package result with fail-closed completeness, exact state precedence, declared-input fingerprints, schema validation, and immutable persistence. P2.3 is complete for this exact scope. Six unsupported authority/source claims are explicitly deferred and excluded from v0.3.0 release claims.
 
@@ -38,6 +38,14 @@ Check 11 requires every release-required specification-metadata revision to matc
 The v0.3.0 pilot will reconcile drawing registers, drawing metadata, BOM/equipment lists, datasheet/specification metadata, revision history, and controlled file references. Its intended outputs are an immutable package result, an evidence-linked issue register, and a release-readiness summary for qualified human review.
 
 Current execution status is controlled in `gantt.xlsx`. Product behavior is defined in the [workflow contract](docs/package_assurance/workflow_contract_v0.3.0.md), [acceptance plan](docs/package_assurance/acceptance_plan_v0.3.0.md), and accepted [P2.3 relationship expansion definition](docs/package_assurance/p2_3_relationship_expansion_definition_v0.3.0.md). The two public-package observations and their mapping records remain historical evidence; they are not authority for new engineering claims. Reusable lessons and permanent controls are tracked in the [improvement register](docs/quality/improvement_register.md).
+
+The proposed multimodal direction is documented in the [manufacturer product
+discovery](docs/multimodal/p6_0_manufacturer_product_discovery_v0.4.0.md),
+[Jensen demonstrator specification](docs/multimodal/jensen_guarded_drive_demonstrator_spec_v0.4.0.md),
+[architecture](docs/multimodal/multimodal_assurance_architecture_v0.4.0.md),
+and [benchmark and improvement plan](docs/multimodal/multimodal_benchmark_and_improvement_plan_v0.4.0.md).
+These are product and control definitions, not implemented PDF, image, CAD,
+redline, DFM, code, standards, or model capabilities.
 
 The controlling P2.3 closeout is the [completion and claim boundary](docs/package_assurance/p2_3_completion_and_claim_boundary_v0.3.0.md). P4.1 may build and verify the development benchmark machinery; protected held-out semantic execution remains a separate P4.2 gate.
 

@@ -261,19 +261,19 @@
     },
     {
       "system_id": "AIS-003",
-      "name": "Future model-based extraction and agent capabilities",
+      "name": "Future multimodal observation, review, and agent capabilities",
       "classification": "future_ai_capability",
       "lifecycle_status": "blocked_not_authorized",
       "owner_role_id": "ROLE-OWNER",
-      "purpose": "Reserve a governed record for future multimodal extraction, recommendation, or agent use without authorizing implementation.",
+      "purpose": "Reserve a governed record for future multimodal extraction, evidence-linked draft redlines, bounded review lenses, recommendations, or agent use without authorizing implementation. P6.0 defines the manufacturer use case, contracts, and benchmark only.",
       "intended_users": [
         "Not authorized"
       ],
       "inputs": [
-        "Potential future engineering documents and controlled data"
+        "Potential future self-authored, authorized engineering documents and controlled data"
       ],
       "outputs": [
-        "Potential future extracted or proposed structured artifacts"
+        "Potential future candidate observations, draft redlines, and proposed structured artifacts"
       ],
       "data_classes": [
         "restricted_not_authorized"
@@ -281,6 +281,9 @@
       "prohibited_uses": [
         "Any implementation or execution before a new owner gate",
         "Autonomous engineering decisions",
+        "Presenting AI review lenses as qualified or independent human review",
+        "Changing authoritative drawings or accepted redlines without qualified human control",
+        "Code or standards conclusions without licensed exact requirements, declared applicability, and competent review",
         "Production or confidential-data use without security, privacy, supplier, and impact review"
       ],
       "human_oversight_required": true,
@@ -1524,7 +1527,7 @@
       "objective": "Keep governance records complete, cross-referenced, and machine valid.",
       "measure": "Governance validator and focused test result.",
       "target": "All checks pass in local and hosted CI.",
-      "current_result": "P5.3 is integrated through PR #76 at exact main 04eb41b. D-125 is implemented at d4971f82e4cee6573e2fc534eef3929c8b0a2fab as the P5.4 local synthetic presentation adapter. Local P5.4 verification passes 6/6 focused tests, 15/15 integrated explorer/demo tests, 374 protected-safe regression tests with one expected Windows skip at 87.36 percent coverage, repository validation 5/5, Ruff, normal governance, frozen baseline 9/9, portfolio demo 2/2, terminal package demo 5/5, and the publication sentinel. PR #77 revision a98d65e60b62b8c6172fcebc74da8f1e4a2093d9 passes 2/2 hosted Linux jobs in runs 30141190994 and 30141216565. Strict governance correctly retains AIR-003 and blocked D-124. P5.4 owner review remains pending.",
+      "current_result": "P5.4 passed its accepted local and hosted verification, D-126 was accepted by the owner, and PR #77 is integrated at exact main 966b2b7. D-127 selects a manufacturer reviewing a BOM and mechanical drawing and authorizes P6.0 definition. P6.0 records the product thesis, high-cost mistake taxonomy, self-authored Jensen demonstrator, evidence-linked draft-redline direction, bounded review lenses, provider-independent architecture, benchmark, and controlled improvement loop without implementing or executing AIS-003. Verification passes 22/22 focused governance tests, 374 protected-safe regression tests with one expected Windows skip and 87.36 percent coverage, repository validation 5/5, Ruff over Python roots, frozen baseline 9/9, portfolio demo 2/2, terminal package demo 5/5 with 10 audits and 40 outputs, and normal governance. Strict governance retains AIR-003 and blocked D-124.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1535,6 +1538,8 @@
         "tests/test_package_development_benchmark.py",
         "tests/test_package_assurance_explorer.py",
         "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json",
+        "docs/multimodal/p6_0_manufacturer_product_discovery_v0.4.0.md",
+        "docs/multimodal/p6_0_discovery_evidence_v0.4.0.json",
         ".github/workflows/ci.yml"
       ]
     },
@@ -1543,7 +1548,7 @@
       "objective": "Maintain reproducible evidence for every accepted material claim.",
       "measure": "Accepted claims with traceable and reproducible evidence.",
       "target": "100 percent",
-      "current_result": "Current accepted claims retain evidence. D-113 remains operational failure evidence, D-117 remains consumed fail-closed evidence, and D-121 accepts the exact-family D-120 result. P5.1 demonstrates five fixed development and synthetic cases with exact repetitions and oracles. D-123 accepts the bounded service definition, while P5.3 records a passed custody rehearsal separately from the provider's `not_ready` state. D-125 authorizes only a loopback P5.4 presentation adapter. Local evidence proves pass and hold rendering, exact stored-result views, registered files, and fail-closed access without creating a client, real-world, engineering-correctness, or release claim. D-124 remains blocked.",
+      "current_result": "Current accepted claims retain evidence. D-121 accepts the exact-family D-120 result; P5.1 demonstrates five fixed development and synthetic cases with exact repetitions and oracles; P5.3 records a passed custody rehearsal separately from the provider's `not_ready` state; and D-126 accepts the loopback-only P5.4 presentation adapter integrated through PR #77. D-127 authorizes definition, not implementation, of a manufacturer BOM/drawing product. P6.0 preserves the market evidence level, source rights, redline and review-lens claim boundaries, architecture invariants, benchmark floor, and explicit D-128/D-129 gates. No model call, external artifact ingestion, evaluator change, independent-review claim, or product release is recorded. D-124 remains blocked.",
       "status": "met",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1567,6 +1572,11 @@
         "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
         "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md",
         "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json",
+        "docs/multimodal/p6_0_manufacturer_product_discovery_v0.4.0.md",
+        "docs/multimodal/jensen_guarded_drive_demonstrator_spec_v0.4.0.md",
+        "docs/multimodal/multimodal_assurance_architecture_v0.4.0.md",
+        "docs/multimodal/multimodal_benchmark_and_improvement_plan_v0.4.0.md",
+        "docs/multimodal/p6_0_discovery_evidence_v0.4.0.json",
         "docs/quality/improvement_register.md"
       ]
     },
@@ -1592,7 +1602,7 @@
       "objective": "Convert material failures and corrections into preventive controls and proof.",
       "measure": "Open improvement items with prevention and repeatable proof.",
       "target": "Every material issue recorded; closure only after proof.",
-      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. IMP-041 protects command and evidence parity, IMP-042 gates client readiness and corrections, and IMP-043 separates custody rehearsal from provider readiness. P5.4 adds IMP-044 so a polished interface cannot reinterpret results, browse arbitrary files, hide human authority, or imply client readiness. Two failed full-suite verification runs were preserved and corrected at the test-harness boundary before the final 374/1 pass. The provider remains `not_ready`, D-124 remains blocked, and AIR-003 remains the qualified-human and real-world release hold.",
+      "current_result": "D-119 proved the D-118 authoring controls before execution. D-120 achieved exact-family benchmark success and D-121 closed NC-002. IMP-041 protects command and evidence parity, IMP-042 gates client readiness and corrections, IMP-043 separates custody rehearsal from provider readiness, and IMP-044 governs presentation adapters. P6.0 adds IMP-045 so the desire for a visual multimodal demonstration cannot bypass product-object, mistake, authority, evidence, redline, benchmark, and human-review definitions. The provider remains `not_ready`, AIS-003 remains blocked, D-124 remains blocked, and AIR-003 remains the qualified-human and real-world release hold.",
       "status": "monitoring",
       "owner_role_id": "ROLE-MGMT",
       "evidence_refs": [
@@ -1600,7 +1610,9 @@
         "docs/governance/internal_audit_2026-07-22.md",
         "docs/governance/internal_audit_d117_benchmark_authoring_2026-07-23.md",
         "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md",
-        "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json"
+        "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json",
+        "docs/multimodal/multimodal_benchmark_and_improvement_plan_v0.4.0.md",
+        "docs/multimodal/p6_0_discovery_evidence_v0.4.0.json"
       ]
     }
   ],
@@ -1737,6 +1749,11 @@
     "docs/package_assurance/p5_4_local_audit_explorer_gate_v0.3.0.md",
     "docs/package_assurance/p5_4_local_audit_explorer_review_v0.3.0.md",
     "docs/package_assurance/p5_4_local_audit_explorer_evidence_v0.3.0.json",
+    "docs/multimodal/p6_0_manufacturer_product_discovery_v0.4.0.md",
+    "docs/multimodal/jensen_guarded_drive_demonstrator_spec_v0.4.0.md",
+    "docs/multimodal/multimodal_assurance_architecture_v0.4.0.md",
+    "docs/multimodal/multimodal_benchmark_and_improvement_plan_v0.4.0.md",
+    "docs/multimodal/p6_0_discovery_evidence_v0.4.0.json",
     "scripts/run_benchmark_authoring_control_proof.py",
     "scripts/run_package_assurance_local_explorer.py",
     "scripts/run_package_assurance_publication_sentinel.py",
