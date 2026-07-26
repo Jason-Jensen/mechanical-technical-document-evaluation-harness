@@ -1,0 +1,14 @@
+revision_record_id,document_id,owner_identifier_type,owner_identifier,revision_id,revision_scheme,sequence_index,revision_status,release_status,effective_date
+REVREC-GDA-1000-A,DOC-DWG-GDA-1000,drawing_number,JE-GDA-1000,A,alpha_upper,1,superseded,issued,2026-07-26
+REVREC-GDA-1000-B,DOC-DWG-GDA-1000,drawing_number,JE-GDA-1000,B,alpha_upper,2,superseded,issued,2026-07-26
+REVREC-GDA-1000-C,DOC-DWG-GDA-1000,drawing_number,JE-GDA-1000,C,alpha_upper,3,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-1101-A,DOC-DWG-GDA-1101,drawing_number,JE-GDA-1101,A,alpha_upper,1,superseded,issued,2026-07-26
+REVREC-GDA-1101-B,DOC-DWG-GDA-1101,drawing_number,JE-GDA-1101,B,alpha_upper,2,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-1102-A,DOC-DWG-GDA-1102,drawing_number,JE-GDA-1102,A,alpha_upper,1,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-1103-A,DOC-DWG-GDA-1103,drawing_number,JE-GDA-1103,A,alpha_upper,1,superseded,issued,2026-07-26
+REVREC-GDA-1103-B,DOC-DWG-GDA-1103,drawing_number,JE-GDA-1103,B,alpha_upper,2,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-1104-A,DOC-DWG-GDA-1104,drawing_number,JE-GDA-1104,A,alpha_upper,1,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-1105-A,DOC-DWG-GDA-1105,drawing_number,JE-GDA-1105,A,alpha_upper,1,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-INDEX-1,DOC-GDA-INDEX,document_id,DOC-GDA-INDEX,1,numeric_integer,1,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-BOM-1,DOC-GDA-BOM,document_id,DOC-GDA-BOM,1,numeric_integer,1,current,issued_for_demonstrator_review,2026-07-26
+REVREC-GDA-REV-1,DOC-GDA-REV,document_id,DOC-GDA-REV,1,numeric_integer,1,current,issued_for_demonstrator_review,2026-07-26

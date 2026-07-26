@@ -1,0 +1,1238 @@
+{
+  "schema_version": "0.4.0",
+  "truth_id": "TRUTH-PKG-JE-GDA-001-V1",
+  "package_id": "PKG-JE-GDA-001",
+  "status": "author_reviewed_pending_owner_acceptance",
+  "truth_class": "development_only_not_held_out",
+  "candidate_access_rule": "Candidate extraction and evaluation may read package/ only. truth/ and scenario expected outcomes are excluded.",
+  "input_hashes": [
+    {
+      "path": "authority/authority_map.json",
+      "sha256": "0cd76a5269df9d43aaa1c4809bbef257d9feb50f912084f20e0e7636c7b228e5",
+      "bytes": 17189
+    },
+    {
+      "path": "files/control/bom.xlsx",
+      "sha256": "467fe864ebfaee2c23de47de76f399069df6846af3ef93279e499fd9f1336f4d",
+      "bytes": 7521
+    },
+    {
+      "path": "files/control/document_register.csv",
+      "sha256": "6980cb176225b038e804b4cee2c5358860c1f16e1661ad2183e47a727163a3ea",
+      "bytes": 908
+    },
+    {
+      "path": "files/control/revision_history.csv",
+      "sha256": "ee1dff3b20d9cf11c9a88e0382260740600bcc4ed7e6465bdb6d4e751edfe54b",
+      "bytes": 570
+    },
+    {
+      "path": "files/drawings/JE-GDA-1000.pdf",
+      "sha256": "ccd1dcda0960f490f01bde6007ca2b6706137e9787daf8ba7e6b948bc7f7f3c1",
+      "bytes": 890167
+    },
+    {
+      "path": "files/drawings/JE-GDA-1101.pdf",
+      "sha256": "6acdd8a8f175d87275684b783f82be8ed44b03a9779758b749e4f968f3b4d904",
+      "bytes": 267045
+    },
+    {
+      "path": "files/drawings/JE-GDA-1102.pdf",
+      "sha256": "3450e1e88e2a864e777151569e20cba58a9f7083a1d2b4806cc383ddee2d403a",
+      "bytes": 295228
+    },
+    {
+      "path": "files/drawings/JE-GDA-1103.pdf",
+      "sha256": "88823f3713f1c26a812cda2fc134e0220bfe411c4a8e66d9155919c637cc84eb",
+      "bytes": 268080
+    },
+    {
+      "path": "files/drawings/JE-GDA-1104.pdf",
+      "sha256": "e8e39f7f2a87531eb2a4370e1f42092f707970859571162071447c1403f736e8",
+      "bytes": 270525
+    },
+    {
+      "path": "files/drawings/JE-GDA-1105.pdf",
+      "sha256": "99a8684e46ca284244c28baefa36b9b709bd0dfc3d543be74eae2adb40f886d7",
+      "bytes": 292327
+    },
+    {
+      "path": "inputs/bom_or_equipment_list.csv",
+      "sha256": "b573857ff5cf3eaed795d1dc1472f020793143512ab86c822d4509bf48dfe70d",
+      "bytes": 2528
+    },
+    {
+      "path": "inputs/datasheet_spec_metadata.json",
+      "sha256": "b7f11da65a27ad075f982c587e8aaf63a5b897c37ace81f707715e8daaf538ef",
+      "bytes": 3156
+    },
+    {
+      "path": "inputs/drawing_metadata.json",
+      "sha256": "a26b1c932bcbf15663561e596e300cd9a619d073e7656673343544e9d48e825c",
+      "bytes": 5959
+    },
+    {
+      "path": "inputs/drawing_register.csv",
+      "sha256": "a7d7d50af751a16981b451e9efee82dc5688595bbce49367730f1b28c5f02001",
+      "bytes": 991
+    },
+    {
+      "path": "inputs/revision_history.csv",
+      "sha256": "83fa35ea8ea2f151dadbd3521090012bc0df93979705ef9fc4fb972767c0d207",
+      "bytes": 1744
+    },
+    {
+      "path": "package_manifest.json",
+      "sha256": "4e0b6745897e63380f23a6fb3b928fa668cd29430c7bbac1a539c016ee7c1a62",
+      "bytes": 23912
+    }
+  ],
+  "clean_expected_package_state": "automatic_pass",
+  "clean_state_qualification": "Applies only after complete repeatable extraction, authority resolution, and deterministic evaluation. No run is authorized by P6.1.",
+  "document_expectations": [
+    {
+      "document_id": "DOC-DWG-GDA-1000",
+      "drawing_number": "JE-GDA-1000",
+      "title": "Guarded Drive Assembly",
+      "revision": "C",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "file_path": "files/drawings/JE-GDA-1000.pdf"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1101",
+      "drawing_number": "JE-GDA-1101",
+      "title": "Base Plate",
+      "revision": "B",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "file_path": "files/drawings/JE-GDA-1101.pdf"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1102",
+      "drawing_number": "JE-GDA-1102",
+      "title": "Adjustable Motor Plate",
+      "revision": "A",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "file_path": "files/drawings/JE-GDA-1102.pdf"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1103",
+      "drawing_number": "JE-GDA-1103",
+      "title": "Driven Shaft",
+      "revision": "B",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "file_path": "files/drawings/JE-GDA-1103.pdf"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1104",
+      "drawing_number": "JE-GDA-1104",
+      "title": "Guard Body",
+      "revision": "A",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "file_path": "files/drawings/JE-GDA-1104.pdf"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1105",
+      "drawing_number": "JE-GDA-1105",
+      "title": "Guard Bracket",
+      "revision": "A",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "file_path": "files/drawings/JE-GDA-1105.pdf"
+    }
+  ],
+  "assembly_regions": [
+    {
+      "region_id": "assembly_title_block",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.61,
+          0.75
+        ],
+        [
+          0.985,
+          0.75
+        ],
+        [
+          0.985,
+          0.985
+        ],
+        [
+          0.61,
+          0.985
+        ]
+      ],
+      "expected_fields": {
+        "drawing_number": "JE-GDA-1000",
+        "revision": "C",
+        "sheet": "1 OF 1",
+        "title": "GUARDED DRIVE ASSEMBLY",
+        "status": "DEMONSTRATOR RELEASE"
+      }
+    },
+    {
+      "region_id": "assembly_title_revision",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.958,
+          0.885
+        ],
+        [
+          0.985,
+          0.885
+        ],
+        [
+          0.985,
+          0.955
+        ],
+        [
+          0.958,
+          0.955
+        ]
+      ],
+      "expected_text": "C"
+    },
+    {
+      "region_id": "assembly_revision_table",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.7,
+          0.04
+        ],
+        [
+          0.88,
+          0.04
+        ],
+        [
+          0.88,
+          0.2
+        ],
+        [
+          0.7,
+          0.2
+        ]
+      ],
+      "expected_revisions": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "region_id": "assembly_parts_list",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.7,
+          0.23
+        ],
+        [
+          0.89,
+          0.23
+        ],
+        [
+          0.89,
+          0.68
+        ],
+        [
+          0.7,
+          0.68
+        ]
+      ],
+      "expected_item_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "region_id": "assembly_exploded_view",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.1,
+          0.12
+        ],
+        [
+          0.57,
+          0.12
+        ],
+        [
+          0.57,
+          0.61
+        ],
+        [
+          0.1,
+          0.61
+        ]
+      ],
+      "expected_representation": "all BOM items represented"
+    },
+    {
+      "region_id": "assembly_top_view",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.11,
+          0.61
+        ],
+        [
+          0.46,
+          0.61
+        ],
+        [
+          0.46,
+          0.91
+        ],
+        [
+          0.11,
+          0.91
+        ]
+      ],
+      "expected_representation": "assembled top view"
+    },
+    {
+      "region_id": "assembly_detail_reference_1105",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.17,
+          0.91
+        ],
+        [
+          0.52,
+          0.91
+        ],
+        [
+          0.52,
+          0.945
+        ],
+        [
+          0.17,
+          0.945
+        ]
+      ],
+      "expected_text": "JE-GDA-1101 THROUGH JE-GDA-1105"
+    },
+    {
+      "region_id": "assembly_fastener_callout_item_11",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.17,
+          0.935
+        ],
+        [
+          0.56,
+          0.935
+        ],
+        [
+          0.56,
+          0.965
+        ],
+        [
+          0.17,
+          0.965
+        ]
+      ],
+      "expected_text": "ITEM 11: 8X M8 x 25 HEX BOLT WITH ITEM 12 WASHER"
+    },
+    {
+      "region_id": "assembly_balloon_1",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.038212,
+          0.192913
+        ],
+        [
+          0.063687,
+          0.192913
+        ],
+        [
+          0.063687,
+          0.232283
+        ],
+        [
+          0.038212,
+          0.232283
+        ]
+      ],
+      "expected_text": "1",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_2",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.038212,
+          0.264495
+        ],
+        [
+          0.063687,
+          0.264495
+        ],
+        [
+          0.063687,
+          0.303865
+        ],
+        [
+          0.038212,
+          0.303865
+        ]
+      ],
+      "expected_text": "2",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_3",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.038212,
+          0.336077
+        ],
+        [
+          0.063687,
+          0.336077
+        ],
+        [
+          0.063687,
+          0.375447
+        ],
+        [
+          0.038212,
+          0.375447
+        ]
+      ],
+      "expected_text": "3",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_4",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.038212,
+          0.407659
+        ],
+        [
+          0.063687,
+          0.407659
+        ],
+        [
+          0.063687,
+          0.447029
+        ],
+        [
+          0.038212,
+          0.447029
+        ]
+      ],
+      "expected_text": "4",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_5",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.038212,
+          0.479241
+        ],
+        [
+          0.063687,
+          0.479241
+        ],
+        [
+          0.063687,
+          0.518611
+        ],
+        [
+          0.038212,
+          0.518611
+        ]
+      ],
+      "expected_text": "5",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_6",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.038212,
+          0.550823
+        ],
+        [
+          0.063687,
+          0.550823
+        ],
+        [
+          0.063687,
+          0.590193
+        ],
+        [
+          0.038212,
+          0.590193
+        ]
+      ],
+      "expected_text": "6",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_7",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.038212,
+          0.622405
+        ],
+        [
+          0.063687,
+          0.622405
+        ],
+        [
+          0.063687,
+          0.661775
+        ],
+        [
+          0.038212,
+          0.661775
+        ]
+      ],
+      "expected_text": "7",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_8",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.192913
+        ],
+        [
+          0.642659,
+          0.192913
+        ],
+        [
+          0.642659,
+          0.232283
+        ],
+        [
+          0.617184,
+          0.232283
+        ]
+      ],
+      "expected_text": "8",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_9",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.264495
+        ],
+        [
+          0.642659,
+          0.264495
+        ],
+        [
+          0.642659,
+          0.303865
+        ],
+        [
+          0.617184,
+          0.303865
+        ]
+      ],
+      "expected_text": "9",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_10",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.336077
+        ],
+        [
+          0.642659,
+          0.336077
+        ],
+        [
+          0.642659,
+          0.375447
+        ],
+        [
+          0.617184,
+          0.375447
+        ]
+      ],
+      "expected_text": "10",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_11",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.407659
+        ],
+        [
+          0.642659,
+          0.407659
+        ],
+        [
+          0.642659,
+          0.447029
+        ],
+        [
+          0.617184,
+          0.447029
+        ]
+      ],
+      "expected_text": "11",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_12",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.479241
+        ],
+        [
+          0.642659,
+          0.479241
+        ],
+        [
+          0.642659,
+          0.518611
+        ],
+        [
+          0.617184,
+          0.518611
+        ]
+      ],
+      "expected_text": "12",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_13",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.550823
+        ],
+        [
+          0.642659,
+          0.550823
+        ],
+        [
+          0.642659,
+          0.590193
+        ],
+        [
+          0.617184,
+          0.590193
+        ]
+      ],
+      "expected_text": "13",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_14",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.622405
+        ],
+        [
+          0.642659,
+          0.622405
+        ],
+        [
+          0.642659,
+          0.661775
+        ],
+        [
+          0.617184,
+          0.661775
+        ]
+      ],
+      "expected_text": "14",
+      "clean_package_expected": true,
+      "scenario_only": null
+    },
+    {
+      "region_id": "assembly_balloon_15",
+      "document_id": "DOC-DWG-GDA-1000",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.617184,
+          0.686829
+        ],
+        [
+          0.642659,
+          0.686829
+        ],
+        [
+          0.642659,
+          0.726199
+        ],
+        [
+          0.617184,
+          0.726199
+        ]
+      ],
+      "expected_text": "15",
+      "clean_package_expected": false,
+      "scenario_only": "GDA-S03-BALLOON-NO-BOM"
+    }
+  ],
+  "detail_regions": [
+    {
+      "region_id": "shaft_material_note",
+      "document_id": "DOC-DWG-GDA-1103",
+      "page_number": 1,
+      "polygon_normalized_top_left": [
+        [
+          0.12,
+          0.8
+        ],
+        [
+          0.37,
+          0.8
+        ],
+        [
+          0.37,
+          0.91
+        ],
+        [
+          0.12,
+          0.91
+        ]
+      ],
+      "expected_text": "MATERIAL: AISI 1045 - DECLARED DEMONSTRATOR VALUE ONLY"
+    }
+  ],
+  "bom_expectations": [
+    {
+      "item": 1,
+      "item_id": "ITEM-GDA-001",
+      "part_number": "JE-GDA-1101",
+      "quantity": 1,
+      "material_or_specification": "ASTM A36 - declared demonstrator value only",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A6:H6",
+        "quantity_cell": "D6",
+        "material_cell": "F6"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 2,
+        "row_key": "ITEM-GDA-001"
+      }
+    },
+    {
+      "item": 2,
+      "item_id": "ITEM-GDA-002",
+      "part_number": "JE-GDA-1102",
+      "quantity": 1,
+      "material_or_specification": "ASTM A36 - declared demonstrator value only",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A7:H7",
+        "quantity_cell": "D7",
+        "material_cell": "F7"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 3,
+        "row_key": "ITEM-GDA-002"
+      }
+    },
+    {
+      "item": 3,
+      "item_id": "ITEM-GDA-003",
+      "part_number": "JE-GDA-1103",
+      "quantity": 1,
+      "material_or_specification": "AISI 1045 - declared demonstrator value only",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A8:H8",
+        "quantity_cell": "D8",
+        "material_cell": "F8"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 4,
+        "row_key": "ITEM-GDA-003"
+      }
+    },
+    {
+      "item": 4,
+      "item_id": "ITEM-GDA-004",
+      "part_number": "JE-GDA-2101",
+      "quantity": 1,
+      "material_or_specification": "Synthetic catalog value",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A9:H9",
+        "quantity_cell": "D9",
+        "material_cell": "F9"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 5,
+        "row_key": "ITEM-GDA-004"
+      }
+    },
+    {
+      "item": 5,
+      "item_id": "ITEM-GDA-005",
+      "part_number": "JE-GDA-2102",
+      "quantity": 1,
+      "material_or_specification": "Synthetic catalog value",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A10:H10",
+        "quantity_cell": "D10",
+        "material_cell": "F10"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 6,
+        "row_key": "ITEM-GDA-005"
+      }
+    },
+    {
+      "item": 6,
+      "item_id": "ITEM-GDA-006",
+      "part_number": "JE-GDA-2103",
+      "quantity": 2,
+      "material_or_specification": "25 mm bore - synthetic catalog value",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A11:H11",
+        "quantity_cell": "D11",
+        "material_cell": "F11"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 7,
+        "row_key": "ITEM-GDA-006"
+      }
+    },
+    {
+      "item": 7,
+      "item_id": "ITEM-GDA-007",
+      "part_number": "JE-GDA-2104",
+      "quantity": 1,
+      "material_or_specification": "Synthetic catalog value",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A12:H12",
+        "quantity_cell": "D12",
+        "material_cell": "F12"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 8,
+        "row_key": "ITEM-GDA-007"
+      }
+    },
+    {
+      "item": 8,
+      "item_id": "ITEM-GDA-008",
+      "part_number": "JE-GDA-1104",
+      "quantity": 1,
+      "material_or_specification": "1.5 mm mild steel - demonstrator value",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A13:H13",
+        "quantity_cell": "D13",
+        "material_cell": "F13"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 9,
+        "row_key": "ITEM-GDA-008"
+      }
+    },
+    {
+      "item": 9,
+      "item_id": "ITEM-GDA-009",
+      "part_number": "JE-GDA-1105",
+      "quantity": 2,
+      "material_or_specification": "ASTM A36 - declared demonstrator value only",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A14:H14",
+        "quantity_cell": "D14",
+        "material_cell": "F14"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 10,
+        "row_key": "ITEM-GDA-009"
+      }
+    },
+    {
+      "item": 10,
+      "item_id": "ITEM-GDA-010",
+      "part_number": "JE-GDA-2105",
+      "quantity": 1,
+      "material_or_specification": "0.75 kW TEFC-style - synthetic catalog value",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A15:H15",
+        "quantity_cell": "D15",
+        "material_cell": "F15"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 11,
+        "row_key": "ITEM-GDA-010"
+      }
+    },
+    {
+      "item": 11,
+      "item_id": "ITEM-GDA-011",
+      "part_number": "JE-GDA-3101",
+      "quantity": 8,
+      "material_or_specification": "Synthetic specification",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A16:H16",
+        "quantity_cell": "D16",
+        "material_cell": "F16"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 12,
+        "row_key": "ITEM-GDA-011"
+      }
+    },
+    {
+      "item": 12,
+      "item_id": "ITEM-GDA-012",
+      "part_number": "JE-GDA-3102",
+      "quantity": 8,
+      "material_or_specification": "Synthetic specification",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A17:H17",
+        "quantity_cell": "D17",
+        "material_cell": "F17"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 13,
+        "row_key": "ITEM-GDA-012"
+      }
+    },
+    {
+      "item": 13,
+      "item_id": "ITEM-GDA-013",
+      "part_number": "JE-GDA-3103",
+      "quantity": 4,
+      "material_or_specification": "Synthetic specification",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A18:H18",
+        "quantity_cell": "D18",
+        "material_cell": "F18"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 14,
+        "row_key": "ITEM-GDA-013"
+      }
+    },
+    {
+      "item": 14,
+      "item_id": "ITEM-GDA-014",
+      "part_number": "JE-GDA-3104",
+      "quantity": 2,
+      "material_or_specification": "6 x 6 x 28 mm - synthetic specification",
+      "workbook_locator": {
+        "source_file": "files/control/bom.xlsx",
+        "sheet_name": "BOM",
+        "row_range": "A19:H19",
+        "quantity_cell": "D19",
+        "material_cell": "F19"
+      },
+      "csv_locator": {
+        "source_file": "inputs/bom_or_equipment_list.csv",
+        "row_number": 15,
+        "row_key": "ITEM-GDA-014"
+      }
+    }
+  ],
+  "expected_relationships": [
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-001",
+      "item_id": "ITEM-GDA-001",
+      "item_number": 1,
+      "part_number": "JE-GDA-1101",
+      "balloon_region_id": "assembly_balloon_1",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-002",
+      "item_id": "ITEM-GDA-002",
+      "item_number": 2,
+      "part_number": "JE-GDA-1102",
+      "balloon_region_id": "assembly_balloon_2",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-003",
+      "item_id": "ITEM-GDA-003",
+      "item_number": 3,
+      "part_number": "JE-GDA-1103",
+      "balloon_region_id": "assembly_balloon_3",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-004",
+      "item_id": "ITEM-GDA-004",
+      "item_number": 4,
+      "part_number": "JE-GDA-2101",
+      "balloon_region_id": "assembly_balloon_4",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-005",
+      "item_id": "ITEM-GDA-005",
+      "item_number": 5,
+      "part_number": "JE-GDA-2102",
+      "balloon_region_id": "assembly_balloon_5",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-006",
+      "item_id": "ITEM-GDA-006",
+      "item_number": 6,
+      "part_number": "JE-GDA-2103",
+      "balloon_region_id": "assembly_balloon_6",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-007",
+      "item_id": "ITEM-GDA-007",
+      "item_number": 7,
+      "part_number": "JE-GDA-2104",
+      "balloon_region_id": "assembly_balloon_7",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-008",
+      "item_id": "ITEM-GDA-008",
+      "item_number": 8,
+      "part_number": "JE-GDA-1104",
+      "balloon_region_id": "assembly_balloon_8",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-009",
+      "item_id": "ITEM-GDA-009",
+      "item_number": 9,
+      "part_number": "JE-GDA-1105",
+      "balloon_region_id": "assembly_balloon_9",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-010",
+      "item_id": "ITEM-GDA-010",
+      "item_number": 10,
+      "part_number": "JE-GDA-2105",
+      "balloon_region_id": "assembly_balloon_10",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-011",
+      "item_id": "ITEM-GDA-011",
+      "item_number": 11,
+      "part_number": "JE-GDA-3101",
+      "balloon_region_id": "assembly_balloon_11",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-012",
+      "item_id": "ITEM-GDA-012",
+      "item_number": 12,
+      "part_number": "JE-GDA-3102",
+      "balloon_region_id": "assembly_balloon_12",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-013",
+      "item_id": "ITEM-GDA-013",
+      "item_number": 13,
+      "part_number": "JE-GDA-3103",
+      "balloon_region_id": "assembly_balloon_13",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    },
+    {
+      "relationship_id": "TRUTH-ITEM-BALLOON-014",
+      "item_id": "ITEM-GDA-014",
+      "item_number": 14,
+      "part_number": "JE-GDA-3104",
+      "balloon_region_id": "assembly_balloon_14",
+      "assembly_drawing": "JE-GDA-1000",
+      "required": true
+    }
+  ],
+  "scenario_expected_states": [
+    {
+      "scenario_id": "GDA-S00-CLEAN",
+      "expected_package_state": "automatic_pass",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S01-REVISION",
+      "expected_package_state": "automatic_fail",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S02-BOM-NO-BALLOON",
+      "expected_package_state": "automatic_fail",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S03-BALLOON-NO-BOM",
+      "expected_package_state": "automatic_fail",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S04-QUANTITY",
+      "expected_package_state": "automatic_fail",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S05-MATERIAL",
+      "expected_package_state": "automatic_fail",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S06-FASTENER",
+      "expected_package_state": "automatic_fail",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S07-MISSING-DETAIL",
+      "expected_package_state": "automatic_fail",
+      "expected_package_state_options": null
+    },
+    {
+      "scenario_id": "GDA-S08-DEGRADED-SCAN",
+      "expected_package_state": null,
+      "expected_package_state_options": [
+        "extraction_or_tool_failure",
+        "evaluator_uncertainty"
+      ]
+    }
+  ],
+  "authority_map_ref": "../package/authority/authority_map.json",
+  "change_history": [
+    {
+      "truth_revision": "1",
+      "date": "2026-07-26",
+      "description": "Initial development truth authored from the accepted P6.0 demonstrator specification and deterministic P6.1 source.",
+      "review_status": "author_reviewed_pending_owner_acceptance"
+    }
+  ]
+}

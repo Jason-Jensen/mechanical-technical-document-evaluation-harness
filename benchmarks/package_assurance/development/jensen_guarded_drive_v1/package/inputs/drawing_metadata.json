@@ -1,0 +1,187 @@
+{
+  "schema_version": "0.3.0-fixture-example",
+  "source_type": "drawing_metadata",
+  "records": [
+    {
+      "record_id": "DWMETA-GDA-1000",
+      "document_id": "DOC-DWG-GDA-1000",
+      "drawing_number": "JE-GDA-1000",
+      "title": "Guarded Drive Assembly",
+      "revision_id": "C",
+      "revision_scheme": "alpha_upper",
+      "document_status": "issued_for_demonstrator_review",
+      "discipline": "mechanical",
+      "owner": "jensen_engineering",
+      "equipment_tags": [
+        "GDA-ITEM-001",
+        "GDA-ITEM-002",
+        "GDA-ITEM-003",
+        "GDA-ITEM-004",
+        "GDA-ITEM-005",
+        "GDA-ITEM-006",
+        "GDA-ITEM-007",
+        "GDA-ITEM-008",
+        "GDA-ITEM-009",
+        "GDA-ITEM-010",
+        "GDA-ITEM-011",
+        "GDA-ITEM-012",
+        "GDA-ITEM-013",
+        "GDA-ITEM-014"
+      ],
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1000",
+      "sheet": "1 OF 1",
+      "sheet_size": "ANSI B",
+      "scale": "1:2",
+      "file_path": "files/drawings/JE-GDA-1000.pdf",
+      "title_block_fields": {
+        "drawing_number": "JE-GDA-1000",
+        "revision": "C",
+        "sheet": "1 OF 1",
+        "title": "GUARDED DRIVE ASSEMBLY",
+        "status": "DEMONSTRATOR RELEASE",
+        "restriction": "SYNTHETIC - NOT FOR FABRICATION"
+      }
+    },
+    {
+      "record_id": "DWMETA-GDA-1101",
+      "document_id": "DOC-DWG-GDA-1101",
+      "drawing_number": "JE-GDA-1101",
+      "title": "Base Plate",
+      "revision_id": "B",
+      "revision_scheme": "alpha_upper",
+      "document_status": "issued_for_demonstrator_review",
+      "discipline": "mechanical",
+      "owner": "jensen_engineering",
+      "equipment_tags": [
+        "GDA-ITEM-001"
+      ],
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1101",
+      "sheet": "1 OF 1",
+      "sheet_size": "ANSI B",
+      "scale": "1:2",
+      "file_path": "files/drawings/JE-GDA-1101.pdf",
+      "title_block_fields": {
+        "drawing_number": "JE-GDA-1101",
+        "revision": "B",
+        "sheet": "1 OF 1",
+        "title": "BASE PLATE",
+        "status": "DEMONSTRATOR RELEASE",
+        "restriction": "SYNTHETIC - NOT FOR FABRICATION"
+      }
+    },
+    {
+      "record_id": "DWMETA-GDA-1102",
+      "document_id": "DOC-DWG-GDA-1102",
+      "drawing_number": "JE-GDA-1102",
+      "title": "Adjustable Motor Plate",
+      "revision_id": "A",
+      "revision_scheme": "alpha_upper",
+      "document_status": "issued_for_demonstrator_review",
+      "discipline": "mechanical",
+      "owner": "jensen_engineering",
+      "equipment_tags": [
+        "GDA-ITEM-002"
+      ],
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1102",
+      "sheet": "1 OF 1",
+      "sheet_size": "ANSI A",
+      "scale": "1:1",
+      "file_path": "files/drawings/JE-GDA-1102.pdf",
+      "title_block_fields": {
+        "drawing_number": "JE-GDA-1102",
+        "revision": "A",
+        "sheet": "1 OF 1",
+        "title": "ADJUSTABLE MOTOR PLATE",
+        "status": "DEMONSTRATOR RELEASE",
+        "restriction": "SYNTHETIC - NOT FOR FABRICATION"
+      }
+    },
+    {
+      "record_id": "DWMETA-GDA-1103",
+      "document_id": "DOC-DWG-GDA-1103",
+      "drawing_number": "JE-GDA-1103",
+      "title": "Driven Shaft",
+      "revision_id": "B",
+      "revision_scheme": "alpha_upper",
+      "document_status": "issued_for_demonstrator_review",
+      "discipline": "mechanical",
+      "owner": "jensen_engineering",
+      "equipment_tags": [
+        "GDA-ITEM-003"
+      ],
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1103",
+      "sheet": "1 OF 1",
+      "sheet_size": "ANSI B",
+      "scale": "1:1",
+      "file_path": "files/drawings/JE-GDA-1103.pdf",
+      "title_block_fields": {
+        "drawing_number": "JE-GDA-1103",
+        "revision": "B",
+        "sheet": "1 OF 1",
+        "title": "DRIVEN SHAFT",
+        "status": "DEMONSTRATOR RELEASE",
+        "restriction": "SYNTHETIC - NOT FOR FABRICATION"
+      }
+    },
+    {
+      "record_id": "DWMETA-GDA-1104",
+      "document_id": "DOC-DWG-GDA-1104",
+      "drawing_number": "JE-GDA-1104",
+      "title": "Guard Body",
+      "revision_id": "A",
+      "revision_scheme": "alpha_upper",
+      "document_status": "issued_for_demonstrator_review",
+      "discipline": "mechanical",
+      "owner": "jensen_engineering",
+      "equipment_tags": [
+        "GDA-ITEM-008"
+      ],
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1104",
+      "sheet": "1 OF 1",
+      "sheet_size": "ANSI B",
+      "scale": "1:2",
+      "file_path": "files/drawings/JE-GDA-1104.pdf",
+      "title_block_fields": {
+        "drawing_number": "JE-GDA-1104",
+        "revision": "A",
+        "sheet": "1 OF 1",
+        "title": "GUARD BODY",
+        "status": "DEMONSTRATOR RELEASE",
+        "restriction": "SYNTHETIC - NOT FOR FABRICATION"
+      }
+    },
+    {
+      "record_id": "DWMETA-GDA-1105",
+      "document_id": "DOC-DWG-GDA-1105",
+      "drawing_number": "JE-GDA-1105",
+      "title": "Guard Bracket",
+      "revision_id": "A",
+      "revision_scheme": "alpha_upper",
+      "document_status": "issued_for_demonstrator_review",
+      "discipline": "mechanical",
+      "owner": "jensen_engineering",
+      "equipment_tags": [
+        "GDA-ITEM-009"
+      ],
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1105",
+      "sheet": "1 OF 1",
+      "sheet_size": "ANSI A",
+      "scale": "2:1",
+      "file_path": "files/drawings/JE-GDA-1105.pdf",
+      "title_block_fields": {
+        "drawing_number": "JE-GDA-1105",
+        "revision": "A",
+        "sheet": "1 OF 1",
+        "title": "GUARD BRACKET",
+        "status": "DEMONSTRATOR RELEASE",
+        "restriction": "SYNTHETIC - NOT FOR FABRICATION"
+      }
+    }
+  ]
+}

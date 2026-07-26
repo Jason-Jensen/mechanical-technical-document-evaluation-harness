@@ -1,0 +1,123 @@
+{
+  "schema_version": "0.4.0",
+  "package_id": "PKG-JE-GDA-001",
+  "base_package": "../package",
+  "status": "author_reviewed_pending_owner_acceptance",
+  "isolation_rule": "Each scenario starts from the clean package and applies only the listed replacement or removal.",
+  "scenarios": [
+    {
+      "scenario_id": "GDA-S00-CLEAN",
+      "title": "Clean package",
+      "mutations": [],
+      "expected_package_state": "automatic_pass",
+      "qualification": "Only after complete repeatable extraction and deterministic relationship evaluation."
+    },
+    {
+      "scenario_id": "GDA-S01-REVISION",
+      "title": "Assembly revision mismatch",
+      "mutations": [
+        {
+          "operation": "replace",
+          "target": "files/drawings/JE-GDA-1000.pdf",
+          "source": "changed_artifacts/GDA-S01-REVISION/JE-GDA-1000.pdf",
+          "changed_condition": "Assembly title block revision B replaces clean revision C; all other visible content is unchanged."
+        }
+      ],
+      "expected_package_state": "automatic_fail"
+    },
+    {
+      "scenario_id": "GDA-S02-BOM-NO-BALLOON",
+      "title": "BOM item without assembly balloon",
+      "mutations": [
+        {
+          "operation": "replace",
+          "target": "files/drawings/JE-GDA-1000.pdf",
+          "source": "changed_artifacts/GDA-S02-BOM-NO-BALLOON/JE-GDA-1000.pdf",
+          "changed_condition": "Balloon 7 is omitted; BOM and parts-list row 7 remain."
+        }
+      ],
+      "expected_package_state": "automatic_fail"
+    },
+    {
+      "scenario_id": "GDA-S03-BALLOON-NO-BOM",
+      "title": "Assembly balloon without BOM row",
+      "mutations": [
+        {
+          "operation": "replace",
+          "target": "files/drawings/JE-GDA-1000.pdf",
+          "source": "changed_artifacts/GDA-S03-BALLOON-NO-BOM/JE-GDA-1000.pdf",
+          "changed_condition": "Balloon 15 is added; no BOM or parts-list row 15 exists."
+        }
+      ],
+      "expected_package_state": "automatic_fail"
+    },
+    {
+      "scenario_id": "GDA-S04-QUANTITY",
+      "title": "Bearing quantity conflict",
+      "mutations": [
+        {
+          "operation": "replace",
+          "target": "files/drawings/JE-GDA-1000.pdf",
+          "source": "changed_artifacts/GDA-S04-QUANTITY/JE-GDA-1000.pdf",
+          "changed_condition": "Drawing parts-list item 6 quantity is 1; BOM authority remains 2."
+        }
+      ],
+      "expected_package_state": "automatic_fail"
+    },
+    {
+      "scenario_id": "GDA-S05-MATERIAL",
+      "title": "Driven shaft material conflict",
+      "mutations": [
+        {
+          "operation": "replace",
+          "target": "files/drawings/JE-GDA-1103.pdf",
+          "source": "changed_artifacts/GDA-S05-MATERIAL/JE-GDA-1103.pdf",
+          "changed_condition": "Shaft detail material says AISI 4140; BOM authority remains AISI 1045."
+        }
+      ],
+      "expected_package_state": "automatic_fail"
+    },
+    {
+      "scenario_id": "GDA-S06-FASTENER",
+      "title": "Fastener size conflict",
+      "mutations": [
+        {
+          "operation": "replace",
+          "target": "files/drawings/JE-GDA-1000.pdf",
+          "source": "changed_artifacts/GDA-S06-FASTENER/JE-GDA-1000.pdf",
+          "changed_condition": "Assembly note calls item 11 M10 x 25; BOM authority remains M8 x 25."
+        }
+      ],
+      "expected_package_state": "automatic_fail"
+    },
+    {
+      "scenario_id": "GDA-S07-MISSING-DETAIL",
+      "title": "Required guard bracket detail absent",
+      "mutations": [
+        {
+          "operation": "remove",
+          "target": "files/drawings/JE-GDA-1105.pdf",
+          "changed_condition": "Registered required detail JE-GDA-1105 is absent."
+        }
+      ],
+      "expected_package_state": "automatic_fail"
+    },
+    {
+      "scenario_id": "GDA-S08-DEGRADED-SCAN",
+      "title": "Unreadable title-block evidence",
+      "mutations": [
+        {
+          "operation": "replace",
+          "target": "files/drawings/JE-GDA-1000.pdf",
+          "source": "changed_artifacts/GDA-S08-DEGRADED-SCAN/JE-GDA-1000.pdf",
+          "changed_condition": "The vector sheet is replaced by a noisy, skewed 150 DPI raster with a deliberately degraded title block."
+        }
+      ],
+      "expected_package_state_options": [
+        "extraction_or_tool_failure",
+        "evaluator_uncertainty"
+      ],
+      "state_freeze_gate": "D-129"
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 # Jensen Guarded Drive Assembly Demonstrator Specification
 
-**Version:** 0.4.0 candidate
+**Version:** 0.4.0 implementation candidate
 
 **Date:** 2026-07-26
 
-**WBS:** P6.0 definition; P6.1 implementation proposed
+**WBS:** P6.0 accepted; P6.1 owner review
 
 **Package ID:** `PKG-JE-GDA-001`
 
-**Status:** Specification ready for owner review; artifacts not yet authored
+**Status:** P6.1 artifact set authored and verification-ready; owner acceptance pending
 
 ## Purpose
 
@@ -45,22 +45,25 @@ electrical, or safety adequacy is claimed.
 
 | Artifact ID | Proposed path | Purpose | Authority class |
 |---|---|---|---|
-| `DOC-GDA-INDEX` | `package/document_register.csv` | Drawing identity, revision, status, and file list | Self-authored controlling register |
-| `DOC-GDA-BOM` | `package/bom.xlsx` | Released assembly items, quantities, identifiers, materials, and drawing references | Self-authored BOM authority |
-| `DOC-GDA-BOM-CSV` | `package/bom.csv` | Stable machine-readable view of the accepted workbook table | Derived exact export |
-| `DWG-GDA-1000` | `package/drawings/JE-GDA-1000.pdf` | Assembly and exploded views, balloons, revision table, and assembly notes | Self-authored assembly authority |
-| `DWG-GDA-1101` | `package/drawings/JE-GDA-1101.pdf` | Base plate detail | Self-authored detail authority |
-| `DWG-GDA-1102` | `package/drawings/JE-GDA-1102.pdf` | Motor plate detail | Self-authored detail authority |
-| `DWG-GDA-1103` | `package/drawings/JE-GDA-1103.pdf` | Driven shaft detail | Self-authored detail authority |
-| `DWG-GDA-1104` | `package/drawings/JE-GDA-1104.pdf` | Guard body detail | Self-authored detail authority |
-| `DWG-GDA-1105` | `package/drawings/JE-GDA-1105.pdf` | Guard bracket detail | Self-authored detail authority |
-| `DOC-GDA-AUTH` | `package/authority_map.json` | Exact field authority and conflict behavior | Reviewed project authority |
+| `DOC-GDA-INDEX` | `package/files/control/document_register.csv` | Human-readable drawing identity, revision, status, and file list | Self-authored controlling register |
+| `DOC-GDA-BOM` | `package/files/control/bom.xlsx` | Released assembly items, quantities, identifiers, materials, and drawing references | Self-authored BOM authority |
+| `DOC-GDA-BOM-CSV` | `package/inputs/bom_or_equipment_list.csv` | Canonical machine-readable export accepted by the v0.3 loader | Derived exact export |
+| `DWG-GDA-1000` | `package/files/drawings/JE-GDA-1000.pdf` | Assembly and exploded views, balloons, revision table, and assembly notes | Self-authored assembly authority |
+| `DWG-GDA-1101` | `package/files/drawings/JE-GDA-1101.pdf` | Base plate detail | Self-authored detail authority |
+| `DWG-GDA-1102` | `package/files/drawings/JE-GDA-1102.pdf` | Motor plate detail | Self-authored detail authority |
+| `DWG-GDA-1103` | `package/files/drawings/JE-GDA-1103.pdf` | Driven shaft detail | Self-authored detail authority |
+| `DWG-GDA-1104` | `package/files/drawings/JE-GDA-1104.pdf` | Guard body detail | Self-authored detail authority |
+| `DWG-GDA-1105` | `package/files/drawings/JE-GDA-1105.pdf` | Guard bracket detail | Self-authored detail authority |
+| `DOC-GDA-AUTH` | `package/authority/authority_map.json` | Exact field authority and conflict behavior | Accepted v0.3 authority model plus package-specific reviewed extensions |
 | `DOC-GDA-MANIFEST` | `package/package_manifest.json` | Versioned package inventory and hashes | Derived package control |
-| `DOC-GDA-TRUTH` | protected future location | Expected fields, regions, relationships, and findings | Benchmark-custodian authority |
+| `DOC-GDA-TRUTH` | `truth/development_truth.json` | Expected fields, regions, relationships, and findings | Development truth, excluded from candidate package access |
+| `CAD-GDA-SOURCE` | `source/jensen_guarded_drive.FCStd` | Parametric FreeCAD source for the package | Self-authored deterministic BREP |
+| `CAD-GDA-STEP` | `source/jensen_guarded_drive.step` | Neutral 3D derivative for inspection | Derived from the self-authored CAD source |
 
-Source drawings may later be authored in a rights-clear CAD tool and preserved
-outside the evaluator contract. PDF and image derivatives are the first
-multimodal product inputs.
+The source geometry and drawings were authored with FreeCAD 1.1.1. The PDFs
+are native TechDraw vector sheets, not generated drawing-like images. The
+FreeCAD and STEP sources remain outside the candidate evaluator contract; the
+controlled PDFs and BOM are the first multimodal product inputs.
 
 ## Drawing Register Baseline
 
@@ -135,7 +138,7 @@ contract distinguishes tool failure from genuine model disagreement.
 
 ## Input Conditions
 
-The benchmark should include:
+The complete future benchmark should include:
 
 - original vector PDFs;
 - 300 DPI rasterized PDFs;
@@ -145,8 +148,11 @@ The benchmark should include:
 - one title-block layout variant; and
 - one BOM workbook plus its exact CSV export.
 
-These conditions test document handling. They do not create a broad scanned
-drawing performance claim.
+P6.1 includes the original vector PDFs and one deterministic 150 DPI,
+noise-and-skew degraded assembly sheet with an intentionally unreadable title
+block. The remaining resolution and layout variants are deferred until D-129
+freezes the extraction contract. These conditions test document handling.
+They do not create a broad scanned-drawing performance claim.
 
 ## Truth Record
 
