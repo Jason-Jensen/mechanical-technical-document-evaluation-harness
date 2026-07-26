@@ -4,7 +4,7 @@
 
 **Version:** 0.3.0
 
-**Date:** 2026-07-24
+**Date:** 2026-07-26
 
 ## 1. Scope and Systems
 
@@ -52,6 +52,9 @@ No current output is authorized to make an autonomous safety-critical decision.
 | Unequal or inaccessible treatment | Review priority or future model behavior disadvantages a group | Stakeholder review requirement, fairness/accessibility assessment before external use |
 | Evidence exposure or mutation through a review interface | Arbitrary paths, old runs, external content, or write actions enter a presentation layer | Fixed synthetic scenarios, in-memory run registry, containment and allowlists, read-only views, loopback binding |
 | Stored evidence is presented incorrectly | A user interface recomputes, hides, or reinterprets the evaluator state or hold | UI derives from the immutable result, displays control counts and evidence, and keeps the human boundary visible |
+| Draft redline is mistaken for an approved drawing change | A persuasive annotation is applied without accepted evidence or qualified review | Original drawing remains immutable; redline is a versioned sidecar linked to a finding, lens, evidence region, method, and reviewer disposition |
+| Review-lens label implies competence or independence that does not exist | Several prompts or one model are presented as senior, quality, or independent engineering review | Each lens has a declared authority and benchmark; independence requires documented provider, configuration, evidence, evaluator, and qualified-reviewer separation |
+| Standards review invents or misapplies a requirement | Restricted text, wrong edition, missing jurisdiction, or model inference is treated as a code check | Licensed exact requirements, declared applicability, deterministic comparison, competent review, and a separate gate are mandatory |
 
 ## 5. System Decisions
 
@@ -95,6 +98,24 @@ PDF/CAD extraction, generic agents, RAG, hosted APIs, databases, autonomous
 redlining, reward models, and production model use remain outside v0.3.0.
 Authorization requires a new impact assessment, threat model, data and supplier
 review, benchmark, monitoring plan, and owner decision.
+
+### P6.0 manufacturer multimodal definition
+
+D-127 selects a manufacturer reviewing a BOM and mechanical drawing as the
+initial product hypothesis and authorizes definition work only. The intended
+first job is to identify costly package inconsistencies before purchasing,
+fabrication, or assembly acts and to show the exact drawing and BOM evidence.
+
+P6.0 defines a self-authored guarded-drive demonstrator, candidate-observation
+contract, deterministic authority boundary, benchmark, improvement loop, and
+draft-redline sidecar. Package assurance is the first review lens.
+Manufacturability, engineering consistency, senior mechanical design, quality
+and inspection, and code or standards review are later separately gated
+lenses. A lens label does not establish competence or independent assurance.
+
+No model call, PDF or CAD parser, external artifact ingestion, evaluator rule,
+public upload, client-data use, automatic drawing change, or release authority
+is added by P6.0. `AIS-003` therefore remains `blocked_not_authorized`.
 
 ## 6. Residual Impact Decision
 

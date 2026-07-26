@@ -1,0 +1,187 @@
+{
+  "evidence_id": "P6.0-MULTIMODAL-PRODUCT-DISCOVERY-1",
+  "version": "0.4.0-candidate",
+  "date": "2026-07-26",
+  "status": "definition_review_ready",
+  "branch": "codex/p6.0-multimodal-product-discovery",
+  "base_commit": "966b2b7",
+  "authority": {
+    "accepted_decisions": [
+      {
+        "decision_id": "D-126",
+        "decision": "Accept P5.4 as the internal loopback-only synthetic Audit Explorer.",
+        "basis": "Owner reviewed the explorer, stated that the result was liked, and explicitly authorized the next block."
+      },
+      {
+        "decision_id": "D-127",
+        "decision": "Select a manufacturer reviewing a BOM and mechanical drawing as the initial multimodal user and authorize P6.0 discovery.",
+        "basis": "Owner instruction on 2026-07-26."
+      }
+    ],
+    "proposed_decisions": [
+      {
+        "decision_id": "D-128",
+        "decision": "Accept P6.0 and authorize self-authored Jensen demonstrator artifact creation only."
+      },
+      {
+        "decision_id": "D-129",
+        "decision": "After P6.1 review, authorize one bounded local multimodal extraction spike."
+      }
+    ]
+  },
+  "initial_user": {
+    "organization_type": "manufacturer",
+    "primary_package": "mechanical drawing plus BOM",
+    "primary_job": "catch expensive or time-wasting package inconsistencies before purchasing, fabrication, or assembly acts",
+    "market_evidence_level": "owner design-partner hypothesis",
+    "external_market_validation_complete": false
+  },
+  "product_thesis": "Evidence-grade pre-release assurance for manufacturers exchanging mechanical drawings and BOMs as files.",
+  "target_experience": {
+    "primary_capability": "evidence-linked drawing and BOM discrepancy review",
+    "visual_capability": "draft redline sidecars anchored to unchanged source drawings",
+    "initial_review_lens": "package_assurance",
+    "future_review_lenses": [
+      "manufacturability_review",
+      "engineering_consistency_review",
+      "senior_mechanical_design_review",
+      "quality_inspection_review",
+      "code_standard_review"
+    ],
+    "independence_claim": "prohibited unless provider, configuration, evidence, evaluator, and qualified-reviewer separation is documented"
+  },
+  "first_checks": [
+    "drawing and BOM revision agreement",
+    "BOM row and drawing-balloon reciprocity",
+    "BOM and drawing quantity agreement"
+  ],
+  "demonstrator": {
+    "name": "Jensen Guarded Drive Assembly",
+    "package_id": "PKG-JE-GDA-001",
+    "rights_class": "self-authored synthetic",
+    "artifact_status": "not_yet_authored",
+    "scenario_count_proposed": 9
+  },
+  "architecture_invariants": [
+    "multimodal providers produce candidate observations, not authoritative facts",
+    "every material candidate carries document, page, region, and provider provenance",
+    "missing, failed, or disagreeing extraction cannot route to automatic pass",
+    "authority and relationship comparison remain deterministic and versioned",
+    "qualified humans retain final release and engineering authority",
+    "original results and reviewer corrections remain separate and immutable",
+    "redlines remain versioned sidecars and cannot modify authoritative drawings",
+    "review lenses cannot imply qualified or independent human review",
+    "core evaluator contracts remain provider independent"
+  ],
+  "benchmark_acceptance_floor": [
+    "100 percent input hash parity and zero source mutation",
+    "exact required clean-package title-block, BOM, and balloon extraction on the fixed development package",
+    "zero unexpected release-blocking clean-package findings",
+    "all seeded Tier 1 development faults detected with exact visual evidence",
+    "zero automatic passes on seeded release-blocking faults",
+    "explicit uncertainty on required repeated-run disagreement",
+    "exact redline-to-finding, region, and review-lens linkage",
+    "model, prompt, tool, renderer, code, and input versions recorded"
+  ],
+  "deliverables": [
+    "docs/multimodal/p6_0_manufacturer_product_discovery_v0.4.0.md",
+    "docs/multimodal/jensen_guarded_drive_demonstrator_spec_v0.4.0.md",
+    "docs/multimodal/multimodal_assurance_architecture_v0.4.0.md",
+    "docs/multimodal/multimodal_benchmark_and_improvement_plan_v0.4.0.md",
+    "docs/multimodal/p6_0_discovery_evidence_v0.4.0.json"
+  ],
+  "verification": {
+    "focused_governance_tests": "22 passed",
+    "protected_safe_regression": "374 passed, 1 expected Windows skip, 87.36 percent coverage",
+    "repository_validation": "5 of 5 cases passed",
+    "lint": "Ruff passed over src, tests, and scripts",
+    "frozen_baseline": "9 of 9 expected outcomes passed",
+    "portfolio_demo": "2 of 2 scenarios passed",
+    "terminal_package_demo": "5 of 5 cases, 10 audits, and 40 outputs passed",
+    "normal_governance": "PASS with release correctly held by AIR-003 and pending D-124",
+    "generated_evidence": [
+      "runs/f60a",
+      "runs/p60-baseline",
+      "runs/p60-baseline-evidence",
+      "runs/p60-portfolio",
+      "runs/p60-portfolio-report.md",
+      "runs/p60-terminal"
+    ],
+    "preserved_command_correction": "An overly broad Ruff invocation included Markdown and JSON and reported JSON booleans as Python names. The command scope was corrected to the Python roots; no source defect or product behavior change resulted."
+  },
+  "research_sources": [
+    {
+      "source": "Owner market evidence",
+      "url": null,
+      "role": "initial user and workflow selection"
+    },
+    {
+      "source": "CoLab AutoReview",
+      "url": "https://www.colabsoftware.com/product/autoreview",
+      "role": "manufacturer-focused competitive capability"
+    },
+    {
+      "source": "Bluebeam Smart Review",
+      "url": "https://support.bluebeam.com/revu/how-to/use-smart-review.html",
+      "role": "visual drawing review and issue workflow"
+    },
+    {
+      "source": "Autodesk AI for Construction",
+      "url": "https://construction.autodesk.com/workflows/artificial-intelligence-construction/",
+      "role": "document extraction and risk workflow"
+    },
+    {
+      "source": "Siemens design and BOM alignment",
+      "url": "https://blogs.sw.siemens.com/teamcenter/why-cad-bom-separation/",
+      "role": "design/BOM object and alignment model"
+    },
+    {
+      "source": "OpenBOM business-object workflow",
+      "url": "https://www.openbom.com/blog/plm-and-bom-management/ai-workflows-plm-business-objects",
+      "role": "BOM object and relationship model"
+    },
+    {
+      "source": "DrawingVQA",
+      "url": "https://arxiv.org/abs/2607.15418",
+      "role": "engineering drawing multimodal limitation evidence"
+    },
+    {
+      "source": "Hybrid 2D engineering drawing parsing",
+      "url": "https://arxiv.org/abs/2506.17374",
+      "role": "region-first multimodal architecture evidence"
+    },
+    {
+      "source": "Microsoft Document Intelligence layout",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/prebuilt/layout",
+      "role": "OCR/layout candidate capability"
+    },
+    {
+      "source": "Google Document AI layout parser",
+      "url": "https://docs.cloud.google.com/document-ai/docs/layout-parse-chunk",
+      "role": "OCR/layout candidate capability"
+    },
+    {
+      "source": "OpenAI image and PDF input overview",
+      "url": "https://platform.openai.com/docs/quickstart/make-your-first-api-request",
+      "role": "vision-language candidate capability"
+    },
+    {
+      "source": "CERN Open Hardware",
+      "url": "https://openscience.web.cern.ch/hardware",
+      "role": "future rights-reviewed artifact source pool"
+    }
+  ],
+  "implementation_authorized": false,
+  "network_model_calls_performed": false,
+  "external_artifacts_ingested": false,
+  "client_data_accessed": false,
+  "protected_benchmark_accessed": false,
+  "evaluator_behavior_changed": false,
+  "release_authorized": false,
+  "holds": [
+    "AIR-003 remains the v0.3.0 release hold",
+    "D-124 remains blocked",
+    "D-128 owner review is required before P6.1",
+    "D-129 owner review is required before any multimodal extraction spike"
+  ]
+}

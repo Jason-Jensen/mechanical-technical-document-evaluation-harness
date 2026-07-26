@@ -1,8 +1,8 @@
 # Project Context
 
-**Updated:** 2026-07-24
+**Updated:** 2026-07-26
 **Repository:** `C:\Projects\mechanical-technical-document-evaluation-harness`
-**Current branch:** `codex/p5.4-local-audit-explorer`
+**Current branch:** `codex/p6.0-multimodal-product-discovery`
 
 ## Executive Summary
 
@@ -30,8 +30,8 @@ Do not rewrite this kernel or alter its protected evidence without an approved i
 ## Active Work
 
 - **Release:** v0.3.0 Package Assurance Pilot
-- **Active WBS:** P5.4 local audit explorer
-- **Status:** P5.3 is integrated through PR #76 at exact `main` `04eb41b`. P5.4 implementation `d4971f8` and review handoff `a98d65e` pass local verification and both hosted Linux jobs on PR #77. Owner review of proposed D-126 remains. D-124 is blocked, the provider remains `not_ready`, and `AIR-003` remains the sole release hold
+- **Active WBS:** P6.0 manufacturer multimodal product discovery
+- **Status:** D-126 accepts P5.4 and PR #77 is integrated at exact `main` `966b2b7`. D-127 selects a manufacturer reviewing a BOM plus mechanical drawing and authorizes definition work. P6.0 is review-ready under proposed D-128; no multimodal implementation is authorized. D-124 is blocked, the provider remains `not_ready`, and `AIR-003` remains the sole release hold
 - **Implementation state:** Eight ordered gates and eleven ordered relationship checks feed the canonical result and report views through one bounded `audit-package` command. P2.3 is complete for that exact scope; quantity, part/material, BOM-item/drawing, equipment/specification, datasheet-revision, and controlled technical-value reconciliation are excluded from v0.3.0 claims
 
 The highest-level internal project controls are
@@ -618,6 +618,22 @@ only to `127.0.0.1`, accepts no package path or upload, keeps an in-memory run
 registry, and fails closed on unregistered or protected paths. It does not
 change any evaluator rule, schema, fixture, oracle, state, or release hold.
 
+P6.0 defines the next product direction without implementing it. The initial
+manufacturer job is to catch costly inconsistencies between a BOM and
+mechanical drawings before purchasing, fabrication, or assembly acts. The
+first three proposed checks are revision agreement, BOM-row/drawing-balloon
+reciprocity, and quantity agreement. The self-authored Jensen Guarded Drive
+Assembly will provide a clean package and controlled faults.
+
+The target experience visually links drawing regions, BOM cells,
+relationships, findings, and draft redline sidecars. Package assurance is the
+first review lens. Manufacturability, engineering consistency, senior
+mechanical design, quality and inspection, and code or standards review are
+later separately gated lenses. They do not imply qualified or independent
+human review. Source drawings remain immutable, every material observation
+requires exact provenance, and models may propose observations but cannot
+select authority or release a package.
+
 ## Intended Outcome
 
 The pilot audits structured relationships among:
@@ -659,16 +675,21 @@ Files under `docs/archive/` and dated modernization records are historical prove
 
 ## Current Authorized Action
 
-PR #76 is integrated at exact `main` `04eb41b`. D-125 is implemented at
-`d4971f8` on `codex/p5.4-local-audit-explorer`. P5.4 passes local verification
-and 2/2 hosted Linux jobs on PR #77 revision `a98d65e`; owner review of proposed
-D-126 remains. D-124 remains blocked and is not ready for owner review.
+PR #77 is integrated at exact `main` `966b2b7`, and D-126 accepts P5.4.
+D-127 authorizes P6.0 product, architecture, benchmark, and gate definition.
+The current branch may prepare those definitions and the controlling Gantt.
+Proposed D-128 requires owner review before P6.1 authors the self-authored
+Jensen package. Proposed D-129 requires later review before any model or
+multimodal extraction spike. D-124 remains blocked and is not ready for owner
+review.
 
 Do not access or import the isolated family, raw evidence, protected targets,
 or expected values; repair, rerun, or reuse a consumed family; tune evaluator
 behavior; add arbitrary package intake or public hosting; begin P4.3, client
 artifact intake, real-world execution, public service delivery, or release; or
-make an engineering-correctness or broader performance claim. Before D-124 can
+implement PDF/CAD/OCR/VLM extraction, authoritative redline editing, DFM,
+standards judgment, or make an engineering-correctness or broader performance
+claim. Before D-124 can
 be offered for acceptance, every provider,
 security, professional-practice, insurance, agreement, candidate, rights,
 technical-fit, qualified-review, and closeout condition in the P5.3 gate must
