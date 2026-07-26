@@ -1,0 +1,129 @@
+{
+  "evidence_id": "P5.4-LOCAL-AUDIT-EXPLORER-1",
+  "version": "0.3.0",
+  "date": "2026-07-24",
+  "status": "hosted_verification_passed_owner_review_pending",
+  "authority_decision_id": "D-125",
+  "proposed_acceptance_decision_id": "D-126",
+  "branch": "codex/p5.4-local-audit-explorer",
+  "base_commit": "04eb41b",
+  "implementation_commit": "d4971f82e4cee6573e2fc534eef3929c8b0a2fab",
+  "review_handoff_commit": "a98d65e60b62b8c6172fcebc74da8f1e4a2093d9",
+  "scope": {
+    "scenario_count": 5,
+    "scenario_source": "P5.1-TERMINAL-DEMO-1",
+    "split": "development",
+    "loopback_host": "127.0.0.1",
+    "inputs": "newly staged producer-visible synthetic package only",
+    "outputs": [
+      "package_result.json",
+      "issue_register.csv",
+      "issue_register.md",
+      "release_readiness.md"
+    ]
+  },
+  "focused_verification": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest tests\\test_package_assurance_explorer.py -q",
+    "result": "6 passed",
+    "covered_behavior": [
+      "exact fixed scenario catalog",
+      "real two-repetition clean audit",
+      "stored result and exact four-output registration",
+      "registered input and output reads",
+      "loopback and host restrictions",
+      "same-origin security headers",
+      "traversal and protected-path rejection",
+      "unknown and unsupported file rejection",
+      "oversized file rejection",
+      "concurrent-run rejection",
+      "malformed request rejection",
+      "no inline script execution surface"
+    ]
+  },
+  "integrated_verification": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest tests\\test_package_assurance_explorer.py tests\\test_package_assurance_terminal_demo.py tests\\test_package_development_benchmark.py -q",
+    "result": "15 passed"
+  },
+  "protected_safe_regression": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest --ignore=tests/test_held_out_package_fixtures.py --basetemp runs/t54f023342 --cov=mech_eval_harness --cov-report=term-missing --cov-fail-under=80",
+    "result": "374 passed, 1 skipped",
+    "coverage_percent": 87.36,
+    "evidence_root": "runs/t54f023342"
+  },
+  "failed_verification_evidence": [
+    {
+      "evidence_root": "runs/t54f022551",
+      "result": "372 passed, 2 failed, 1 skipped",
+      "cause": "New tests nested explorer evidence beneath a long pytest test-name path and exceeded the known Windows publication-path budget.",
+      "correction": "Use short unique generated evidence roots directly beneath repository runs; product behavior unchanged."
+    },
+    {
+      "evidence_root": "runs/t54f023218",
+      "result": "373 passed, 1 failed, 1 skipped",
+      "cause": "The outside-output-root test used pytest tmp_path, which the controlled suite intentionally places inside repository runs.",
+      "correction": "Use a fixed non-created path outside the repository for the rejection assertion; product behavior unchanged."
+    }
+  ],
+  "supporting_verification": {
+    "repository_validation": "5/5 passed",
+    "ruff": "passed",
+    "normal_governance": "passed; release held by AIR-003; D-124 pending",
+    "strict_governance": "expected nonzero exit 1 with AIR-003 hold",
+    "publication_sentinel": "passed; 4 outputs; 193-character runs path; runs/package-assurance-publication-sentinel/SENTINEL-20260725T022912Z-5b6ed722/sentinel_summary.json",
+    "frozen_baseline": "9/9 passed; runs/b54e022939",
+    "portfolio_demo": "2/2 passed; runs/d54e022946/report.md",
+    "terminal_package_demo": "5/5 cases; 10 audits; 40 outputs; runs/p54d022951"
+  },
+  "browser_verification": {
+    "surface": "local browser",
+    "desktop": {
+      "initial_view": "passed",
+      "clean_audit": "automatic_pass; hold false; gates 8/8; checks 11/11; findings 0; exact 2/2",
+      "fault_audit": "automatic_fail; hold true; gates 8/8; checks 10/11; DRAWING_REVISION_MISMATCH 1; exact 2/2",
+      "evidence_viewer": "release_readiness.md loaded from the registered immutable output"
+    },
+    "mobile": {
+      "viewport": "390x844",
+      "horizontal_overflow": false,
+      "first_viewport": "readable",
+      "result_view": "readable"
+    },
+    "browser_warnings_or_errors": 0
+  },
+  "security_and_safety": {
+    "arbitrary_paths_accepted": false,
+    "uploads_accepted": false,
+    "existing_run_discovery": false,
+    "protected_or_held_out_content_used": false,
+    "client_artifacts_used": false,
+    "external_transmission": false,
+    "inputs_mutated": false,
+    "evaluator_semantics_changed": false,
+    "qualified_human_boundary_visible": true
+  },
+  "hosted_verification": {
+    "pull_request": 77,
+    "revision": "a98d65e60b62b8c6172fcebc74da8f1e4a2093d9",
+    "result": "2/2 Validate and test jobs passed",
+    "run_ids": [
+      30141190994,
+      30141216565
+    ]
+  },
+  "pending_verification": [
+    "owner review"
+  ],
+  "review_status": {
+    "decision_id": "D-126",
+    "status": "proposed_not_accepted"
+  },
+  "release_status": {
+    "release_authorized": false,
+    "hold_risk_ids": [
+      "AIR-003"
+    ],
+    "pending_decision_ids": [
+      "D-124"
+    ]
+  }
+}
