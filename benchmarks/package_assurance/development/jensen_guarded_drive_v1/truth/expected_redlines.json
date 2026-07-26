@@ -1,0 +1,89 @@
+{
+  "schema_version": "0.4.0",
+  "package_id": "PKG-JE-GDA-001",
+  "status": "author_reviewed_pending_owner_acceptance",
+  "source_drawing_policy": "never_modify_source_pdf",
+  "review_lens": "package_assurance",
+  "redlines": [
+    {
+      "redline_id": "REDLINE-GDA-S01-REVISION",
+      "scenario_id": "GDA-S01-REVISION",
+      "anchor_region_id": "assembly_title_revision",
+      "markup_text": "REVISION CONFLICT: DRAWING B / REGISTER C. VERIFY CURRENT RELEASE.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "hold_release_and_resolve_revision",
+      "human_authority_required": true
+    },
+    {
+      "redline_id": "REDLINE-GDA-S02-BOM-NO-BALLOON",
+      "scenario_id": "GDA-S02-BOM-NO-BALLOON",
+      "anchor_region_id": "assembly_balloon_7",
+      "markup_text": "BOM ITEM 7 HAS NO ACCEPTED ASSEMBLY BALLOON.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "hold_release_and_confirm_item_representation",
+      "human_authority_required": true
+    },
+    {
+      "redline_id": "REDLINE-GDA-S03-BALLOON-NO-BOM",
+      "scenario_id": "GDA-S03-BALLOON-NO-BOM",
+      "anchor_region_id": "assembly_balloon_15",
+      "markup_text": "BALLOON 15 DOES NOT RESOLVE TO A BOM ROW.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "hold_release_and_resolve_undocumented_item",
+      "human_authority_required": true
+    },
+    {
+      "redline_id": "REDLINE-GDA-S04-QUANTITY",
+      "scenario_id": "GDA-S04-QUANTITY",
+      "anchor_region_id": "assembly_parts_list",
+      "markup_text": "ITEM 6 QUANTITY CONFLICT: DRAWING 1 / BOM 2.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "hold_release_and_resolve_quantity",
+      "human_authority_required": true
+    },
+    {
+      "redline_id": "REDLINE-GDA-S05-MATERIAL",
+      "scenario_id": "GDA-S05-MATERIAL",
+      "anchor_region_id": "shaft_material_note",
+      "markup_text": "SHAFT MATERIAL CONFLICT: DETAIL 4140 / BOM 1045.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "hold_release_and_resolve_material",
+      "human_authority_required": true
+    },
+    {
+      "redline_id": "REDLINE-GDA-S06-FASTENER",
+      "scenario_id": "GDA-S06-FASTENER",
+      "anchor_region_id": "assembly_fastener_callout_item_11",
+      "markup_text": "ITEM 11 SIZE CONFLICT: DRAWING M10 / BOM M8.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "hold_release_and_resolve_fastener",
+      "human_authority_required": true
+    },
+    {
+      "redline_id": "REDLINE-GDA-S07-MISSING-DETAIL",
+      "scenario_id": "GDA-S07-MISSING-DETAIL",
+      "anchor_region_id": "assembly_detail_reference_1105",
+      "markup_text": "REQUIRED DETAIL JE-GDA-1105 IS MISSING FROM THE PACKAGE.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "hold_release_and_restore_or_remove_reference",
+      "human_authority_required": true
+    },
+    {
+      "redline_id": "REDLINE-GDA-S08-DEGRADED-SCAN",
+      "scenario_id": "GDA-S08-DEGRADED-SCAN",
+      "anchor_region_id": "assembly_title_block",
+      "markup_text": "TITLE-BLOCK EVIDENCE IS NOT RELIABLY READABLE. HUMAN REVIEW REQUIRED.",
+      "authoring_method": "reviewed_expected_sidecar",
+      "status": "candidate_expected_redline",
+      "expected_reviewer_action": "abstain_and_request_readable_source",
+      "human_authority_required": true
+    }
+  ]
+}

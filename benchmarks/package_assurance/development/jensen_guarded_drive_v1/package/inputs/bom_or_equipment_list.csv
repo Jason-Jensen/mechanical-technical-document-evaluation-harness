@@ -1,0 +1,15 @@
+item_id,equipment_tag,item_type,description,quantity,quantity_unit,part_or_material_id,drawing_number,datasheet_id,specification_id,required_for_release,item_number,part_number,material_or_specification,assembly_revision,status
+ITEM-GDA-001,GDA-ITEM-001,fabricated,Base plate,1,EA,JE-GDA-1101,JE-GDA-1101,,,true,1,JE-GDA-1101,ASTM A36 - declared demonstrator value only,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-002,GDA-ITEM-002,fabricated,Adjustable motor plate,1,EA,JE-GDA-1102,JE-GDA-1102,,,true,2,JE-GDA-1102,ASTM A36 - declared demonstrator value only,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-003,GDA-ITEM-003,fabricated,Driven shaft,1,EA,JE-GDA-1103,JE-GDA-1103,,,true,3,JE-GDA-1103,AISI 1045 - declared demonstrator value only,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-004,GDA-ITEM-004,purchased,Driver pulley,1,EA,JE-GDA-2101,JE-GDA-1000,,,true,4,JE-GDA-2101,Synthetic catalog value,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-005,GDA-ITEM-005,purchased,Driven pulley,1,EA,JE-GDA-2102,JE-GDA-1000,,,true,5,JE-GDA-2102,Synthetic catalog value,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-006,GDA-ITEM-006,purchased,Mounted bearing,2,EA,JE-GDA-2103,JE-GDA-1000,,,true,6,JE-GDA-2103,25 mm bore - synthetic catalog value,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-007,GDA-ITEM-007,purchased,V-belt,1,EA,JE-GDA-2104,JE-GDA-1000,,,true,7,JE-GDA-2104,Synthetic catalog value,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-008,GDA-ITEM-008,fabricated,Guard body,1,EA,JE-GDA-1104,JE-GDA-1104,,,true,8,JE-GDA-1104,1.5 mm mild steel - demonstrator value,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-009,GDA-ITEM-009,fabricated,Guard bracket,2,EA,JE-GDA-1105,JE-GDA-1105,,,true,9,JE-GDA-1105,ASTM A36 - declared demonstrator value only,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-010,GDA-ITEM-010,purchased,Electric motor,1,EA,JE-GDA-2105,JE-GDA-1000,,,true,10,JE-GDA-2105,0.75 kW TEFC-style - synthetic catalog value,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-011,GDA-ITEM-011,hardware,M8 x 25 hex bolt,8,EA,JE-GDA-3101,JE-GDA-1000,,,true,11,JE-GDA-3101,Synthetic specification,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-012,GDA-ITEM-012,hardware,M8 flat washer,8,EA,JE-GDA-3102,JE-GDA-1000,,,true,12,JE-GDA-3102,Synthetic specification,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-013,GDA-ITEM-013,hardware,M10 x 35 hex bolt,4,EA,JE-GDA-3103,JE-GDA-1000,,,true,13,JE-GDA-3103,Synthetic specification,C,RELEASED FOR DEMONSTRATOR
+ITEM-GDA-014,GDA-ITEM-014,hardware,Parallel key,2,EA,JE-GDA-3104,JE-GDA-1000,,,true,14,JE-GDA-3104,6 x 6 x 28 mm - synthetic specification,C,RELEASED FOR DEMONSTRATOR

@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.4.0",
+  "package_id": "PKG-JE-GDA-001",
+  "status": "author_reviewed_pending_owner_acceptance",
+  "artifact_rights": {
+    "design_basis": "self-authored",
+    "cad_geometry": "self-authored deterministic scripted BREP",
+    "drawing_content": "self-authored",
+    "bom_and_control_data": "self-authored",
+    "fault_scenarios": "self-authored",
+    "freecad_templates": "Used through the installed FreeCAD 1.1.1 runtime; template source is not copied into this repository."
+  },
+  "prohibited_content_checks": {
+    "client_or_confidential_data": false,
+    "proprietary_third_party_design": false,
+    "restricted_standard_text": false,
+    "external_vendor_drawing_or_datasheet": false,
+    "image_generation_model": false,
+    "ocr_or_multimodal_model": false
+  },
+  "declared_reference_strings": [
+    "ASTM A36",
+    "AISI 1045"
+  ],
+  "reference_string_policy": "Names are development values only. No controlled requirements, tables, limits, clauses, or standard text are copied or asserted.",
+  "intended_use": "Development and demonstration of visual BOM and drawing package assurance.",
+  "use_restriction": "SYNTHETIC DEVELOPMENT ARTIFACT - NOT FOR FABRICATION"
+}

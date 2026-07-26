@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.4.0",
+  "package_id": "PKG-JE-GDA-001",
+  "generator": "scripts/generate_jensen_guarded_drive_cad.py",
+  "freecad_version": "1.1.1",
+  "freecad_revision": "20260414 (Git shallow)",
+  "drawing_method": "FreeCAD TechDraw native vector PDF export",
+  "templates": [
+    "C:\\Program Files\\FreeCAD 1.1\\data\\Mod\\TechDraw\\Templates\\ASME\\ANSIA_Landscape.svg",
+    "C:\\Program Files\\FreeCAD 1.1\\data\\Mod\\TechDraw\\Templates\\ASME\\ANSIB_Landscape.svg"
+  ],
+  "image_generation_model_used": false,
+  "multimodal_model_used": false,
+  "rights_basis": "Self-authored design; FreeCAD runtime templates used under installed software distribution.",
+  "limitations": [
+    "No load, speed, fatigue, guard, electrical, tolerance, or safety adequacy analysis.",
+    "Purchased components are synthetic catalog-style geometry.",
+    "Source geometry is a deterministic scripted BREP, not a production CAD release."
+  ]
+}

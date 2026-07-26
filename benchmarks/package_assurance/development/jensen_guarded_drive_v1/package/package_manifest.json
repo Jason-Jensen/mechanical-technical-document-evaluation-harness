@@ -1,0 +1,837 @@
+{
+  "schema_version": "0.3.0",
+  "package_id": "PKG-JE-GDA-001",
+  "package_title": "Jensen Guarded Drive Assembly",
+  "created_date": "2026-07-26",
+  "synthetic": true,
+  "source_inventory": [
+    {
+      "source_type": "package_manifest",
+      "path": "package_manifest.json",
+      "format": "json",
+      "required_for_release": true
+    },
+    {
+      "source_type": "drawing_register",
+      "path": "inputs/drawing_register.csv",
+      "format": "csv",
+      "required_for_release": true
+    },
+    {
+      "source_type": "drawing_metadata",
+      "path": "inputs/drawing_metadata.json",
+      "format": "json",
+      "required_for_release": true
+    },
+    {
+      "source_type": "bom_or_equipment_list",
+      "path": "inputs/bom_or_equipment_list.csv",
+      "format": "csv",
+      "required_for_release": true
+    },
+    {
+      "source_type": "datasheet_spec_metadata",
+      "path": "inputs/datasheet_spec_metadata.json",
+      "format": "json",
+      "required_for_release": true
+    },
+    {
+      "source_type": "revision_history",
+      "path": "inputs/revision_history.csv",
+      "format": "csv",
+      "required_for_release": true
+    },
+    {
+      "source_type": "authority_map",
+      "path": "authority/authority_map.json",
+      "format": "json",
+      "required_for_release": true
+    }
+  ],
+  "authority_map_ref": "authority/authority_map.json",
+  "allowed_file_reference_roots": [
+    "files"
+  ],
+  "document_inventory": [
+    {
+      "document_id": "DOC-DWG-GDA-1000",
+      "document_type": "drawing",
+      "drawing_number": "JE-GDA-1000",
+      "title": "Guarded Drive Assembly",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "C",
+        "scheme": "alpha_upper",
+        "max_letters": 1
+      },
+      "file_ref_id": "FILE-DWG-GDA-1000"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1101",
+      "document_type": "drawing",
+      "drawing_number": "JE-GDA-1101",
+      "title": "Base Plate",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "B",
+        "scheme": "alpha_upper",
+        "max_letters": 1
+      },
+      "file_ref_id": "FILE-DWG-GDA-1101"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1102",
+      "document_type": "drawing",
+      "drawing_number": "JE-GDA-1102",
+      "title": "Adjustable Motor Plate",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "A",
+        "scheme": "alpha_upper",
+        "max_letters": 1
+      },
+      "file_ref_id": "FILE-DWG-GDA-1102"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1103",
+      "document_type": "drawing",
+      "drawing_number": "JE-GDA-1103",
+      "title": "Driven Shaft",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "B",
+        "scheme": "alpha_upper",
+        "max_letters": 1
+      },
+      "file_ref_id": "FILE-DWG-GDA-1103"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1104",
+      "document_type": "drawing",
+      "drawing_number": "JE-GDA-1104",
+      "title": "Guard Body",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "A",
+        "scheme": "alpha_upper",
+        "max_letters": 1
+      },
+      "file_ref_id": "FILE-DWG-GDA-1104"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1105",
+      "document_type": "drawing",
+      "drawing_number": "JE-GDA-1105",
+      "title": "Guard Bracket",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "A",
+        "scheme": "alpha_upper",
+        "max_letters": 1
+      },
+      "file_ref_id": "FILE-DWG-GDA-1105"
+    },
+    {
+      "document_id": "DOC-GDA-INDEX",
+      "document_type": "register",
+      "title": "Jensen Guarded Drive Document Register",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "1",
+        "scheme": "numeric_integer"
+      },
+      "file_ref_id": "FILE-GDA-INDEX"
+    },
+    {
+      "document_id": "DOC-GDA-BOM",
+      "document_type": "equipment_list",
+      "title": "Jensen Guarded Drive Controlled BOM",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "1",
+        "scheme": "numeric_integer"
+      },
+      "file_ref_id": "FILE-GDA-BOM"
+    },
+    {
+      "document_id": "DOC-GDA-REV",
+      "document_type": "revision_record",
+      "title": "Jensen Guarded Drive Revision History",
+      "required_for_release": true,
+      "current_revision": {
+        "revision_id": "1",
+        "scheme": "numeric_integer"
+      },
+      "file_ref_id": "FILE-GDA-REV"
+    }
+  ],
+  "file_references": [
+    {
+      "file_ref_id": "FILE-DWG-GDA-1000",
+      "path": "files/drawings/JE-GDA-1000.pdf",
+      "artifact_type": "drawing_pdf",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-DWG-GDA-1101",
+      "path": "files/drawings/JE-GDA-1101.pdf",
+      "artifact_type": "drawing_pdf",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-DWG-GDA-1102",
+      "path": "files/drawings/JE-GDA-1102.pdf",
+      "artifact_type": "drawing_pdf",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-DWG-GDA-1103",
+      "path": "files/drawings/JE-GDA-1103.pdf",
+      "artifact_type": "drawing_pdf",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-DWG-GDA-1104",
+      "path": "files/drawings/JE-GDA-1104.pdf",
+      "artifact_type": "drawing_pdf",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-DWG-GDA-1105",
+      "path": "files/drawings/JE-GDA-1105.pdf",
+      "artifact_type": "drawing_pdf",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-GDA-INDEX",
+      "path": "files/control/document_register.csv",
+      "artifact_type": "document_register",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-GDA-BOM",
+      "path": "files/control/bom.xlsx",
+      "artifact_type": "bom_workbook",
+      "required_for_release": true
+    },
+    {
+      "file_ref_id": "FILE-GDA-REV",
+      "path": "files/control/revision_history.csv",
+      "artifact_type": "revision_history",
+      "required_for_release": true
+    }
+  ],
+  "relationship_declarations": [
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-001",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-DWG-GDA-1000"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-DWG-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-002",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-DWG-GDA-1101"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-DWG-GDA-1101"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-003",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-DWG-GDA-1102"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-DWG-GDA-1102"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-004",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-DWG-GDA-1103"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-DWG-GDA-1103"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-005",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-DWG-GDA-1104"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-DWG-GDA-1104"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-006",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-DWG-GDA-1105"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-DWG-GDA-1105"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-007",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-GDA-INDEX"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-GDA-INDEX"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-008",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-GDA-BOM"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-GDA-BOM"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-DOC-FILE-009",
+      "relationship_type": "document_to_file",
+      "source": {
+        "identifier_type": "document_id",
+        "identifier": "DOC-GDA-REV"
+      },
+      "target": {
+        "identifier_type": "file_ref_id",
+        "identifier": "FILE-GDA-REV"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-001",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-001"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-001",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-001"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-001"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-002",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-002"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-002",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-002"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-002"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-003",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-003"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-003",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-003"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-003"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-004",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-004"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-004",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-004"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-004"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-005",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-005"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-005",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-005"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-005"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-006",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-006"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-006",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-006"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-006"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-007",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-007"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-007",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-007"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-007"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-008",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-008"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-008",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-008"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-008"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-009",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-009"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-009",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-009"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-009"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-010",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-010"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-010",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-010"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-010"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-011",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-011"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-011",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-011"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-011"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-012",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-012"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-012",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-012"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-012"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-013",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-013"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-013",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-013"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-013"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-ASM-014",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-014"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-EQUIP-014",
+      "relationship_type": "item_to_equipment",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-014"
+      },
+      "target": {
+        "identifier_type": "equipment_tag",
+        "identifier": "GDA-ITEM-014"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-DETAIL-001",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-001"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1101"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ASM-DETAIL-001",
+      "relationship_type": "drawing_to_drawing_reference",
+      "source": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1101"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-DETAIL-002",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-002"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1102"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ASM-DETAIL-002",
+      "relationship_type": "drawing_to_drawing_reference",
+      "source": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1102"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-DETAIL-003",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-003"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1103"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ASM-DETAIL-003",
+      "relationship_type": "drawing_to_drawing_reference",
+      "source": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1103"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-DETAIL-008",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-008"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1104"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ASM-DETAIL-008",
+      "relationship_type": "drawing_to_drawing_reference",
+      "source": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1104"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ITEM-DETAIL-009",
+      "relationship_type": "item_to_drawing",
+      "source": {
+        "identifier_type": "item_id",
+        "identifier": "ITEM-GDA-009"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1105"
+      },
+      "required_for_release": true
+    },
+    {
+      "relationship_id": "REL-GDA-ASM-DETAIL-009",
+      "relationship_type": "drawing_to_drawing_reference",
+      "source": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1000"
+      },
+      "target": {
+        "identifier_type": "drawing_number",
+        "identifier": "JE-GDA-1105"
+      },
+      "required_for_release": true
+    }
+  ]
+}

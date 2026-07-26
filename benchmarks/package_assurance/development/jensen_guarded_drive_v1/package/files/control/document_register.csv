@@ -1,0 +1,7 @@
+document_id,drawing_number,title,revision,sheet,status,required_for_release,file_ref_id,file_path
+DOC-DWG-GDA-1000,JE-GDA-1000,Guarded Drive Assembly,C,1 OF 1,RELEASED FOR DEMONSTRATOR,true,FILE-DWG-GDA-1000,files/drawings/JE-GDA-1000.pdf
+DOC-DWG-GDA-1101,JE-GDA-1101,Base Plate,B,1 OF 1,RELEASED FOR DEMONSTRATOR,true,FILE-DWG-GDA-1101,files/drawings/JE-GDA-1101.pdf
+DOC-DWG-GDA-1102,JE-GDA-1102,Adjustable Motor Plate,A,1 OF 1,RELEASED FOR DEMONSTRATOR,true,FILE-DWG-GDA-1102,files/drawings/JE-GDA-1102.pdf
+DOC-DWG-GDA-1103,JE-GDA-1103,Driven Shaft,B,1 OF 1,RELEASED FOR DEMONSTRATOR,true,FILE-DWG-GDA-1103,files/drawings/JE-GDA-1103.pdf
+DOC-DWG-GDA-1104,JE-GDA-1104,Guard Body,A,1 OF 1,RELEASED FOR DEMONSTRATOR,true,FILE-DWG-GDA-1104,files/drawings/JE-GDA-1104.pdf
+DOC-DWG-GDA-1105,JE-GDA-1105,Guard Bracket,A,1 OF 1,RELEASED FOR DEMONSTRATOR,true,FILE-DWG-GDA-1105,files/drawings/JE-GDA-1105.pdf

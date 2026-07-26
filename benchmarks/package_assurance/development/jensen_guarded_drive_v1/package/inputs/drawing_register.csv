@@ -1,0 +1,7 @@
+document_id,drawing_number,title,revision_id,revision_scheme,document_status,discipline,owner,required_for_release,file_ref_id
+DOC-DWG-GDA-1000,JE-GDA-1000,Guarded Drive Assembly,C,alpha_upper,issued_for_demonstrator_review,mechanical,jensen_engineering,true,FILE-DWG-GDA-1000
+DOC-DWG-GDA-1101,JE-GDA-1101,Base Plate,B,alpha_upper,issued_for_demonstrator_review,mechanical,jensen_engineering,true,FILE-DWG-GDA-1101
+DOC-DWG-GDA-1102,JE-GDA-1102,Adjustable Motor Plate,A,alpha_upper,issued_for_demonstrator_review,mechanical,jensen_engineering,true,FILE-DWG-GDA-1102
+DOC-DWG-GDA-1103,JE-GDA-1103,Driven Shaft,B,alpha_upper,issued_for_demonstrator_review,mechanical,jensen_engineering,true,FILE-DWG-GDA-1103
+DOC-DWG-GDA-1104,JE-GDA-1104,Guard Body,A,alpha_upper,issued_for_demonstrator_review,mechanical,jensen_engineering,true,FILE-DWG-GDA-1104
+DOC-DWG-GDA-1105,JE-GDA-1105,Guard Bracket,A,alpha_upper,issued_for_demonstrator_review,mechanical,jensen_engineering,true,FILE-DWG-GDA-1105

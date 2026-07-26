@@ -1,0 +1,184 @@
+{
+  "schema_version": "0.4.0",
+  "package_id": "PKG-JE-GDA-001",
+  "algorithm": "sha256",
+  "path_style": "case-relative POSIX",
+  "self_exclusion": "provenance/artifact_hashes.json is excluded to avoid recursive hashing.",
+  "artifacts": [
+    {
+      "path": "package/authority/authority_map.json",
+      "bytes": 17189,
+      "sha256": "0cd76a5269df9d43aaa1c4809bbef257d9feb50f912084f20e0e7636c7b228e5"
+    },
+    {
+      "path": "package/files/control/bom.xlsx",
+      "bytes": 7521,
+      "sha256": "467fe864ebfaee2c23de47de76f399069df6846af3ef93279e499fd9f1336f4d"
+    },
+    {
+      "path": "package/files/control/document_register.csv",
+      "bytes": 908,
+      "sha256": "6980cb176225b038e804b4cee2c5358860c1f16e1661ad2183e47a727163a3ea"
+    },
+    {
+      "path": "package/files/control/revision_history.csv",
+      "bytes": 570,
+      "sha256": "ee1dff3b20d9cf11c9a88e0382260740600bcc4ed7e6465bdb6d4e751edfe54b"
+    },
+    {
+      "path": "package/files/drawings/JE-GDA-1000.pdf",
+      "bytes": 890167,
+      "sha256": "ccd1dcda0960f490f01bde6007ca2b6706137e9787daf8ba7e6b948bc7f7f3c1"
+    },
+    {
+      "path": "package/files/drawings/JE-GDA-1101.pdf",
+      "bytes": 267045,
+      "sha256": "6acdd8a8f175d87275684b783f82be8ed44b03a9779758b749e4f968f3b4d904"
+    },
+    {
+      "path": "package/files/drawings/JE-GDA-1102.pdf",
+      "bytes": 295228,
+      "sha256": "3450e1e88e2a864e777151569e20cba58a9f7083a1d2b4806cc383ddee2d403a"
+    },
+    {
+      "path": "package/files/drawings/JE-GDA-1103.pdf",
+      "bytes": 268080,
+      "sha256": "88823f3713f1c26a812cda2fc134e0220bfe411c4a8e66d9155919c637cc84eb"
+    },
+    {
+      "path": "package/files/drawings/JE-GDA-1104.pdf",
+      "bytes": 270525,
+      "sha256": "e8e39f7f2a87531eb2a4370e1f42092f707970859571162071447c1403f736e8"
+    },
+    {
+      "path": "package/files/drawings/JE-GDA-1105.pdf",
+      "bytes": 292327,
+      "sha256": "99a8684e46ca284244c28baefa36b9b709bd0dfc3d543be74eae2adb40f886d7"
+    },
+    {
+      "path": "package/inputs/bom_or_equipment_list.csv",
+      "bytes": 2528,
+      "sha256": "b573857ff5cf3eaed795d1dc1472f020793143512ab86c822d4509bf48dfe70d"
+    },
+    {
+      "path": "package/inputs/datasheet_spec_metadata.json",
+      "bytes": 3156,
+      "sha256": "b7f11da65a27ad075f982c587e8aaf63a5b897c37ace81f707715e8daaf538ef"
+    },
+    {
+      "path": "package/inputs/drawing_metadata.json",
+      "bytes": 5959,
+      "sha256": "a26b1c932bcbf15663561e596e300cd9a619d073e7656673343544e9d48e825c"
+    },
+    {
+      "path": "package/inputs/drawing_register.csv",
+      "bytes": 991,
+      "sha256": "a7d7d50af751a16981b451e9efee82dc5688595bbce49367730f1b28c5f02001"
+    },
+    {
+      "path": "package/inputs/revision_history.csv",
+      "bytes": 1744,
+      "sha256": "83fa35ea8ea2f151dadbd3521090012bc0df93979705ef9fc4fb972767c0d207"
+    },
+    {
+      "path": "package/package_manifest.json",
+      "bytes": 23912,
+      "sha256": "4e0b6745897e63380f23a6fb3b928fa668cd29430c7bbac1a539c016ee7c1a62"
+    },
+    {
+      "path": "provenance/cad_generation_metadata.json",
+      "bytes": 961,
+      "sha256": "17e433dfa4b6a9a1c26f44ba652d3b63673e59cf05a600bf8e769628c63b4218"
+    },
+    {
+      "path": "provenance/rights_and_tooling.json",
+      "bytes": 1228,
+      "sha256": "5b63da76eb904eef42ef11b1244319042a9ee9e1e8570705a4599226754f8079"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1557,
+      "sha256": "cca8c7f470a36683a85b7e6c8804aca987c99d06d7495c3b51f8f5496d4fb30c"
+    },
+    {
+      "path": "renders/assembled_isometric.png",
+      "bytes": 80409,
+      "sha256": "9791708e500f0b467be466ad9ea91ba7e4b1e2f008355e60dd2fb51c74481cc9"
+    },
+    {
+      "path": "renders/degraded_scan_preview.jpg",
+      "bytes": 512979,
+      "sha256": "3250475d0b0128a6440784ea59ba717f448ee1518c7ac090e408b9442843a5bf"
+    },
+    {
+      "path": "renders/exploded_isometric.png",
+      "bytes": 77094,
+      "sha256": "4a91d6e589532f72f35af55586d9049695a8250f0fd8e2647ea64ea480d39f1d"
+    },
+    {
+      "path": "scenarios/changed_artifacts/GDA-S01-REVISION/JE-GDA-1000.pdf",
+      "bytes": 889905,
+      "sha256": "582de61a3837a3e178bdf205ebc2edbb8a5c2009d5d983deedcbeb075dbbc383"
+    },
+    {
+      "path": "scenarios/changed_artifacts/GDA-S02-BOM-NO-BALLOON/JE-GDA-1000.pdf",
+      "bytes": 889745,
+      "sha256": "8c7b1013d0b58260bc53cded5962b8b93e7018a3e20988c9b6b6d5e20ebb37be"
+    },
+    {
+      "path": "scenarios/changed_artifacts/GDA-S03-BALLOON-NO-BOM/JE-GDA-1000.pdf",
+      "bytes": 891050,
+      "sha256": "e7ee4ca9416968a56b006de77c55b442b6f2ff4a4e8d820fe85f2e86d4f9ab33"
+    },
+    {
+      "path": "scenarios/changed_artifacts/GDA-S04-QUANTITY/JE-GDA-1000.pdf",
+      "bytes": 889360,
+      "sha256": "c85c62b1d2037fc52f6218b9955298b9df3a553b65243b420e0e9914a1f2ca4d"
+    },
+    {
+      "path": "scenarios/changed_artifacts/GDA-S05-MATERIAL/JE-GDA-1103.pdf",
+      "bytes": 268086,
+      "sha256": "3b3891633246b8d8e2c21bd8346a5ddc61d6404d4157490ccfdbb7292ce10966"
+    },
+    {
+      "path": "scenarios/changed_artifacts/GDA-S06-FASTENER/JE-GDA-1000.pdf",
+      "bytes": 890176,
+      "sha256": "d418cc637642216adefe82ba68685dae32e95ec944b533727b63baca0f9d5a0a"
+    },
+    {
+      "path": "scenarios/changed_artifacts/GDA-S08-DEGRADED-SCAN/JE-GDA-1000.pdf",
+      "bytes": 642949,
+      "sha256": "3b0eb272cbc4f616c6646bb202fe87a177f6c5117177d8991da90f479b964d2f"
+    },
+    {
+      "path": "scenarios/scenario_definitions.json",
+      "bytes": 4498,
+      "sha256": "dd93a0973c3188d2ea73befb64f289a44791c9bd136dca1d9613430511f0c66b"
+    },
+    {
+      "path": "source/design_basis.json",
+      "bytes": 11826,
+      "sha256": "93db05b12febc7ed2d480fd26720f8eddcf34e4fa0dd96e4d44ae2d7ced40721"
+    },
+    {
+      "path": "source/jensen_guarded_drive.FCStd",
+      "bytes": 202242,
+      "sha256": "0970f2286d9be8ca83fb9bec544183a2caee7ec5a30eff9105c287f343059e6e"
+    },
+    {
+      "path": "source/jensen_guarded_drive.step",
+      "bytes": 463355,
+      "sha256": "6daffd9d394be59530ab4e69072efa745c051c2d10d69a890f643227ab99ac18"
+    },
+    {
+      "path": "truth/development_truth.json",
+      "bytes": 31380,
+      "sha256": "02624ac80cc017091429721be7cce6610c384f5a48721c74e85493aa70ce56db"
+    },
+    {
+      "path": "truth/expected_redlines.json",
+      "bytes": 3939,
+      "sha256": "de431438f24940865123db7e1b2255476cbd94715d65f18ccefbe5d3cc5f722b"
+    }
+  ]
+}

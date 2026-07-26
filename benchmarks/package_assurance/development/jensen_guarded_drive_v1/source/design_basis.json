@@ -1,0 +1,397 @@
+{
+  "schema_version": "0.4.0",
+  "package_id": "PKG-JE-GDA-001",
+  "package_title": "Jensen Guarded Drive Assembly",
+  "development_revision": "1",
+  "created_date": "2026-07-26",
+  "units": "mm",
+  "synthetic": true,
+  "status": "development_owner_review_required",
+  "intended_use": "Development and demonstration of visual BOM and drawing package assurance.",
+  "disclaimer": "SYNTHETIC DEVELOPMENT ARTIFACT - NOT FOR FABRICATION",
+  "coordinate_system": {
+    "x": "base length, driver to driven",
+    "y": "shaft axis, front to rear",
+    "z": "vertical from base underside"
+  },
+  "authorship": {
+    "owner": "Jensen Engineering project",
+    "method": "Self-authored deterministic parametric BREP and native vector drawing generation",
+    "third_party_design_content": false,
+    "restricted_standard_text": false,
+    "multimodal_model_used": false
+  },
+  "drawing_register": [
+    {
+      "document_id": "DOC-DWG-GDA-1000",
+      "drawing_number": "JE-GDA-1000",
+      "title": "Guarded Drive Assembly",
+      "revision": "C",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1000",
+      "file_path": "files/drawings/JE-GDA-1000.pdf",
+      "sheet_size": "ANSI B",
+      "scale": "1:2"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1101",
+      "drawing_number": "JE-GDA-1101",
+      "title": "Base Plate",
+      "revision": "B",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1101",
+      "file_path": "files/drawings/JE-GDA-1101.pdf",
+      "sheet_size": "ANSI B",
+      "scale": "1:2"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1102",
+      "drawing_number": "JE-GDA-1102",
+      "title": "Adjustable Motor Plate",
+      "revision": "A",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1102",
+      "file_path": "files/drawings/JE-GDA-1102.pdf",
+      "sheet_size": "ANSI A",
+      "scale": "1:1"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1103",
+      "drawing_number": "JE-GDA-1103",
+      "title": "Driven Shaft",
+      "revision": "B",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1103",
+      "file_path": "files/drawings/JE-GDA-1103.pdf",
+      "sheet_size": "ANSI B",
+      "scale": "1:1"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1104",
+      "drawing_number": "JE-GDA-1104",
+      "title": "Guard Body",
+      "revision": "A",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1104",
+      "file_path": "files/drawings/JE-GDA-1104.pdf",
+      "sheet_size": "ANSI B",
+      "scale": "1:2"
+    },
+    {
+      "document_id": "DOC-DWG-GDA-1105",
+      "drawing_number": "JE-GDA-1105",
+      "title": "Guard Bracket",
+      "revision": "A",
+      "sheet": "1 OF 1",
+      "status": "RELEASED FOR DEMONSTRATOR",
+      "required_for_release": true,
+      "file_ref_id": "FILE-DWG-GDA-1105",
+      "file_path": "files/drawings/JE-GDA-1105.pdf",
+      "sheet_size": "ANSI A",
+      "scale": "2:1"
+    }
+  ],
+  "revision_history": [
+    {
+      "drawing_number": "JE-GDA-1000",
+      "revision": "A",
+      "date": "2026-07-26",
+      "description": "INITIAL DEVELOPMENT LAYOUT",
+      "status": "SUPERSEDED"
+    },
+    {
+      "drawing_number": "JE-GDA-1000",
+      "revision": "B",
+      "date": "2026-07-26",
+      "description": "ADDED GUARD AND DETAIL REFERENCES",
+      "status": "SUPERSEDED"
+    },
+    {
+      "drawing_number": "JE-GDA-1000",
+      "revision": "C",
+      "date": "2026-07-26",
+      "description": "FROZE DEMONSTRATOR BOM RELATIONSHIPS",
+      "status": "CURRENT"
+    }
+  ],
+  "geometry": {
+    "base_plate": {
+      "part_number": "JE-GDA-1101",
+      "length": 500.0,
+      "width": 300.0,
+      "thickness": 12.0,
+      "corner_hole_diameter": 14.0,
+      "corner_hole_centers": [
+        [25.0, 25.0],
+        [475.0, 25.0],
+        [25.0, 275.0],
+        [475.0, 275.0]
+      ],
+      "motor_anchor_hole_diameter": 11.0,
+      "motor_anchor_hole_centers": [
+        [85.0, 80.0],
+        [195.0, 80.0],
+        [85.0, 220.0],
+        [195.0, 220.0]
+      ],
+      "bearing_hole_diameter": 9.0,
+      "bearing_hole_centers": [
+        [355.0, 70.0],
+        [415.0, 70.0],
+        [355.0, 230.0],
+        [415.0, 230.0]
+      ],
+      "material": "ASTM A36 - DECLARED DEMONSTRATOR VALUE ONLY"
+    },
+    "motor_plate": {
+      "part_number": "JE-GDA-1102",
+      "length": 220.0,
+      "width": 180.0,
+      "thickness": 10.0,
+      "assembly_origin": [40.0, 60.0, 12.0],
+      "slot_length": 60.0,
+      "slot_width": 14.0,
+      "slot_centers": [
+        [45.0, 20.0],
+        [155.0, 20.0],
+        [45.0, 160.0],
+        [155.0, 160.0]
+      ],
+      "motor_hole_diameter": 9.0,
+      "motor_hole_centers": [
+        [80.0, 60.0],
+        [160.0, 60.0],
+        [80.0, 120.0],
+        [160.0, 120.0]
+      ],
+      "material": "ASTM A36 - DECLARED DEMONSTRATOR VALUE ONLY"
+    },
+    "driven_shaft": {
+      "part_number": "JE-GDA-1103",
+      "total_length": 310.0,
+      "sections": [
+        {"start": 0.0, "length": 30.0, "diameter": 20.0},
+        {"start": 30.0, "length": 45.0, "diameter": 25.0},
+        {"start": 75.0, "length": 160.0, "diameter": 30.0},
+        {"start": 235.0, "length": 45.0, "diameter": 25.0},
+        {"start": 280.0, "length": 30.0, "diameter": 20.0}
+      ],
+      "keyway_width": 6.0,
+      "keyway_depth": 3.0,
+      "material": "AISI 1045 - DECLARED DEMONSTRATOR VALUE ONLY",
+      "assembly_axis_origin": [385.0, -5.0, 105.0]
+    },
+    "guard_body": {
+      "part_number": "JE-GDA-1104",
+      "length": 380.0,
+      "depth": 80.0,
+      "height": 190.0,
+      "thickness": 1.5,
+      "assembly_origin": [80.0, -45.0, 18.0],
+      "material": "1.5 mm MILD STEEL - DEMONSTRATOR VALUE"
+    },
+    "guard_bracket": {
+      "part_number": "JE-GDA-1105",
+      "length": 50.0,
+      "leg_a": 40.0,
+      "leg_b": 40.0,
+      "thickness": 5.0,
+      "hole_diameter": 9.0,
+      "assembly_origins": [
+        [92.0, 20.0, 12.0],
+        [438.0, 20.0, 12.0]
+      ],
+      "material": "ASTM A36 - DECLARED DEMONSTRATOR VALUE ONLY"
+    },
+    "motor": {
+      "part_number": "JE-GDA-2105",
+      "axis_center": [150.0, 150.0, 105.0],
+      "body_length": 130.0,
+      "body_diameter": 110.0,
+      "shaft_diameter": 20.0,
+      "description": "0.75 kW TEFC-style motor, synthetic catalog geometry"
+    },
+    "driver_pulley": {
+      "part_number": "JE-GDA-2101",
+      "axis_center": [150.0, -4.0, 105.0],
+      "outside_diameter": 90.0,
+      "width": 32.0,
+      "bore_diameter": 20.0
+    },
+    "driven_pulley": {
+      "part_number": "JE-GDA-2102",
+      "axis_center": [385.0, -4.0, 105.0],
+      "outside_diameter": 150.0,
+      "width": 32.0,
+      "bore_diameter": 20.0
+    },
+    "mounted_bearing": {
+      "part_number": "JE-GDA-2103",
+      "quantity": 2,
+      "shaft_diameter": 25.0,
+      "centers": [
+        [385.0, 70.0, 105.0],
+        [385.0, 230.0, 105.0]
+      ],
+      "description": "25 mm two-bolt mounted bearing, synthetic catalog geometry"
+    },
+    "belt": {
+      "part_number": "JE-GDA-2104",
+      "width": 14.0,
+      "radial_thickness": 7.0,
+      "description": "Illustrative single V-belt, synthetic catalog geometry"
+    }
+  },
+  "bom": [
+    {
+      "item": 1,
+      "item_id": "ITEM-GDA-001",
+      "part_number": "JE-GDA-1101",
+      "description": "Base plate",
+      "quantity": 1,
+      "item_type": "fabricated",
+      "material_or_specification": "ASTM A36 - declared demonstrator value only",
+      "drawing_reference": "JE-GDA-1101"
+    },
+    {
+      "item": 2,
+      "item_id": "ITEM-GDA-002",
+      "part_number": "JE-GDA-1102",
+      "description": "Adjustable motor plate",
+      "quantity": 1,
+      "item_type": "fabricated",
+      "material_or_specification": "ASTM A36 - declared demonstrator value only",
+      "drawing_reference": "JE-GDA-1102"
+    },
+    {
+      "item": 3,
+      "item_id": "ITEM-GDA-003",
+      "part_number": "JE-GDA-1103",
+      "description": "Driven shaft",
+      "quantity": 1,
+      "item_type": "fabricated",
+      "material_or_specification": "AISI 1045 - declared demonstrator value only",
+      "drawing_reference": "JE-GDA-1103"
+    },
+    {
+      "item": 4,
+      "item_id": "ITEM-GDA-004",
+      "part_number": "JE-GDA-2101",
+      "description": "Driver pulley",
+      "quantity": 1,
+      "item_type": "purchased",
+      "material_or_specification": "Synthetic catalog value",
+      "drawing_reference": "REFERENCE ONLY"
+    },
+    {
+      "item": 5,
+      "item_id": "ITEM-GDA-005",
+      "part_number": "JE-GDA-2102",
+      "description": "Driven pulley",
+      "quantity": 1,
+      "item_type": "purchased",
+      "material_or_specification": "Synthetic catalog value",
+      "drawing_reference": "REFERENCE ONLY"
+    },
+    {
+      "item": 6,
+      "item_id": "ITEM-GDA-006",
+      "part_number": "JE-GDA-2103",
+      "description": "Mounted bearing",
+      "quantity": 2,
+      "item_type": "purchased",
+      "material_or_specification": "25 mm bore - synthetic catalog value",
+      "drawing_reference": "REFERENCE ONLY"
+    },
+    {
+      "item": 7,
+      "item_id": "ITEM-GDA-007",
+      "part_number": "JE-GDA-2104",
+      "description": "V-belt",
+      "quantity": 1,
+      "item_type": "purchased",
+      "material_or_specification": "Synthetic catalog value",
+      "drawing_reference": "REFERENCE ONLY"
+    },
+    {
+      "item": 8,
+      "item_id": "ITEM-GDA-008",
+      "part_number": "JE-GDA-1104",
+      "description": "Guard body",
+      "quantity": 1,
+      "item_type": "fabricated",
+      "material_or_specification": "1.5 mm mild steel - demonstrator value",
+      "drawing_reference": "JE-GDA-1104"
+    },
+    {
+      "item": 9,
+      "item_id": "ITEM-GDA-009",
+      "part_number": "JE-GDA-1105",
+      "description": "Guard bracket",
+      "quantity": 2,
+      "item_type": "fabricated",
+      "material_or_specification": "ASTM A36 - declared demonstrator value only",
+      "drawing_reference": "JE-GDA-1105"
+    },
+    {
+      "item": 10,
+      "item_id": "ITEM-GDA-010",
+      "part_number": "JE-GDA-2105",
+      "description": "Electric motor",
+      "quantity": 1,
+      "item_type": "purchased",
+      "material_or_specification": "0.75 kW TEFC-style - synthetic catalog value",
+      "drawing_reference": "REFERENCE ONLY"
+    },
+    {
+      "item": 11,
+      "item_id": "ITEM-GDA-011",
+      "part_number": "JE-GDA-3101",
+      "description": "M8 x 25 hex bolt",
+      "quantity": 8,
+      "item_type": "hardware",
+      "material_or_specification": "Synthetic specification",
+      "drawing_reference": "JE-GDA-1000"
+    },
+    {
+      "item": 12,
+      "item_id": "ITEM-GDA-012",
+      "part_number": "JE-GDA-3102",
+      "description": "M8 flat washer",
+      "quantity": 8,
+      "item_type": "hardware",
+      "material_or_specification": "Synthetic specification",
+      "drawing_reference": "JE-GDA-1000"
+    },
+    {
+      "item": 13,
+      "item_id": "ITEM-GDA-013",
+      "part_number": "JE-GDA-3103",
+      "description": "M10 x 35 hex bolt",
+      "quantity": 4,
+      "item_type": "hardware",
+      "material_or_specification": "Synthetic specification",
+      "drawing_reference": "JE-GDA-1000"
+    },
+    {
+      "item": 14,
+      "item_id": "ITEM-GDA-014",
+      "part_number": "JE-GDA-3104",
+      "description": "Parallel key",
+      "quantity": 2,
+      "item_type": "hardware",
+      "material_or_specification": "6 x 6 x 28 mm - synthetic specification",
+      "drawing_reference": "JE-GDA-1000 / JE-GDA-1103"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "0.3.0-fixture-example",
+  "source_type": "datasheet_spec_metadata",
+  "datasheets": [],
+  "specifications": [],
+  "synthetic_purchased_item_note": "Synthetic purchased-item and hardware metadata used in place of vendor datasheets or controlled specifications.",
+  "external_datasheets_present": false,
+  "external_specifications_present": false,
+  "items": [
+    {
+      "item_id": "ITEM-GDA-004",
+      "part_number": "JE-GDA-2101",
+      "description": "Driver pulley",
+      "quantity": 1,
+      "item_type": "purchased",
+      "declared_value": "Synthetic catalog value",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-005",
+      "part_number": "JE-GDA-2102",
+      "description": "Driven pulley",
+      "quantity": 1,
+      "item_type": "purchased",
+      "declared_value": "Synthetic catalog value",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-006",
+      "part_number": "JE-GDA-2103",
+      "description": "Mounted bearing",
+      "quantity": 2,
+      "item_type": "purchased",
+      "declared_value": "25 mm bore - synthetic catalog value",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-007",
+      "part_number": "JE-GDA-2104",
+      "description": "V-belt",
+      "quantity": 1,
+      "item_type": "purchased",
+      "declared_value": "Synthetic catalog value",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-010",
+      "part_number": "JE-GDA-2105",
+      "description": "Electric motor",
+      "quantity": 1,
+      "item_type": "purchased",
+      "declared_value": "0.75 kW TEFC-style - synthetic catalog value",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-011",
+      "part_number": "JE-GDA-3101",
+      "description": "M8 x 25 hex bolt",
+      "quantity": 8,
+      "item_type": "hardware",
+      "declared_value": "Synthetic specification",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-012",
+      "part_number": "JE-GDA-3102",
+      "description": "M8 flat washer",
+      "quantity": 8,
+      "item_type": "hardware",
+      "declared_value": "Synthetic specification",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-013",
+      "part_number": "JE-GDA-3103",
+      "description": "M10 x 35 hex bolt",
+      "quantity": 4,
+      "item_type": "hardware",
+      "declared_value": "Synthetic specification",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    },
+    {
+      "item_id": "ITEM-GDA-014",
+      "part_number": "JE-GDA-3104",
+      "description": "Parallel key",
+      "quantity": 2,
+      "item_type": "hardware",
+      "declared_value": "6 x 6 x 28 mm - synthetic specification",
+      "rights_basis": "self-authored synthetic catalog-style value"
+    }
+  ]
+}
